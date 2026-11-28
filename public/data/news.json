@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 03:00",
+  "updated_at": "2026-11-29 03:37",
   "items": [
     {
       "id": "1fuehmi",
@@ -123,6 +123,17 @@
       "published": "2026-11-28 07:00"
     },
     {
+      "id": "1de4jm3",
+      "title": "Corn and soybeans rally in Chicago as Brazil looms over global grain markets",
+      "title_vi": "Ngô và đậu nành tăng giá ở Chicago khi Brazil lấn át thị trường ngũ cốc toàn cầu",
+      "summary_vi": "Giá ngô và đậu tương kỳ hạn tại Chicago phục hồi do nhu cầu xuất khẩu, dự trữ đậu tương thắt chặt và Brazil",
+      "image": "https://www.agrolatam.com/files/image/84/84690/6b09e7e92dfd4_600_315!.jpg?s=2745244e99e269b34b8295ef6fdf0563&d=1795811428",
+      "link": "https://www.agrolatam.com/usa/news/corn-and-soybeans-rally-in-chicago-as-brazil-looms-over-global-grain-markets/",
+      "source": "AgroLatam",
+      "category": "agri",
+      "published": "2026-11-28 05:56"
+    },
+    {
       "id": "15jgnvx",
       "title": "Global Oil Output to Return to Pre-Iran War Level by Year’s End, US EIA Says",
       "title_vi": "EIA Hoa Kỳ cho biết sản lượng dầu toàn cầu sẽ trở lại mức trước chiến tranh Iran vào cuối năm",
@@ -143,6 +154,17 @@
       "source": "Brave New Coin",
       "category": "metal",
       "published": "2026-11-28 03:30"
+    },
+    {
+      "id": "a0xee9",
+      "title": "Soybean Gene GmBSK7 Boosts Salt Stress Tolerance in Early Development",
+      "title_vi": "Gen đậu nành GmBSK7 tăng cường khả năng chịu mặn trong giai đoạn phát triển ban đầu",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://bioengineer.org/soybean-gene-gmbsk7-boosts-salt-stress-tolerance-in-early-development/",
+      "source": "Bioengineer.org",
+      "category": "agri",
+      "published": "2026-11-28 03:22"
     },
     {
       "id": "1m7zp7c",
@@ -528,28 +550,6 @@
       "source": "GoldSilver",
       "category": "metal",
       "published": "2026-11-26 23:24"
-    },
-    {
-      "id": "1g91hqf",
-      "title": "Dry through Friday, then stormy on Saturday | Copper Mountain Daily Snow Forecast",
-      "title_vi": "Khô ráo đến thứ Sáu, sau đó giông bão vào thứ Bảy | Dự báo tuyết hàng ngày trên núi Copper",
-      "summary_vi": "Thứ Năm và Thứ Sáu sẽ ấm áp và khô ráo, sau đó sẽ có bão vào Thứ Bảy và có cảm giác giống như mùa đông vào Chủ Nhật.",
-      "image": "https://lift.opensnow.com/summary/20261126/1795702060-IRCpWg5FK9VwXpr4BmSWWoqjojeB0DsWI9ElXYSi.jpg",
-      "link": "https://opensnow.com/dailysnow/copper/post/45164",
-      "source": "OpenSnow",
-      "category": "metal",
-      "published": "2026-11-26 21:42"
-    },
-    {
-      "id": "v7kcwm",
-      "title": "China’s Copper Crunch Hides a Fragile Demand Outlook",
-      "title_vi": "Cuộc khủng hoảng đồng của Trung Quốc che giấu triển vọng nhu cầu mong manh",
-      "summary_vi": "Việc thắt chặt nguồn cung trong ngắn hạn có thể dễ dàng khắc phục hơn so với tốc độ tăng trưởng kinh tế yếu hơn.",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iYmrwcvw58QM/v0/1200x704.jpg",
-      "link": "https://www.bloomberg.com/news/newsletters/2026-11-26/china-s-copper-crunch-hides-a-fragile-demand-outlook",
-      "source": "Bloomberg.com",
-      "category": "metal",
-      "published": "2026-11-26 19:15"
     }
   ]
 }

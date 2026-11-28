@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 03:37",
+  "updated_at": "2026-11-29 04:00",
   "items": [
     {
       "id": "1fuehmi",
@@ -132,6 +132,17 @@
       "source": "AgroLatam",
       "category": "agri",
       "published": "2026-11-28 05:56"
+    },
+    {
+      "id": "1orp0v0",
+      "title": "Copper price jumps most since January as short sellers retreat",
+      "title_vi": "Giá đồng tăng mạnh nhất kể từ tháng 1 khi người bán khống rút lui",
+      "summary_vi": "Các nhà giao dịch đặt cược vào sự sụt giảm tiếp theo đã buộc phải mua lại đồng khi sự phục hồi của cổ phiếu Mỹ đã nâng cao tâm lý.",
+      "image": "https://www.mining.com/wp-content/uploads/2023/10/London-Metal-Exchange.jpg",
+      "link": "https://www.mining.com/copper-price-jumps-most-since-january-as-short-sellers-retreat/",
+      "source": "Mining.com",
+      "category": "metal",
+      "published": "2026-11-28 04:56"
     },
     {
       "id": "15jgnvx",
@@ -539,17 +550,6 @@
       "source": "EnergyNow.com",
       "category": "energy",
       "published": "2026-11-26 23:43"
-    },
-    {
-      "id": "98w1e7",
-      "title": "Silver Price Outlook November 2026: Can a Recovery Take Hold?",
-      "title_vi": "Triển vọng giá bạc tháng 11 năm 2026: Sự phục hồi có thể giữ vững được không?",
-      "summary_vi": "Xem biến động giá trong tháng 11, nhu cầu đầu tư và lợi suất thực tế gợi ý gì về triển vọng phục hồi của bạc đối với những người sở hữu bạc vật chất dài hạn.",
-      "image": "https://goldsilver.com/wp-content/uploads/2026/11/silver-price-outlook-november-2026.jpeg",
-      "link": "https://goldsilver.com/industry-news/article/silver-price-outlook-november-2026/",
-      "source": "GoldSilver",
-      "category": "metal",
-      "published": "2026-11-26 23:24"
     }
   ]
 }

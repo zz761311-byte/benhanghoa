@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 12:00",
+  "updated_at": "2026-11-29 13:00",
   "items": [
     {
       "id": "1j2jxes",
@@ -79,6 +79,17 @@
       "published": "2026-11-28 19:42"
     },
     {
+      "id": "1xmztgd",
+      "title": "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz",
+      "title_vi": "Goldman hạ dự báo giá dầu về thỏa thuận mở lại eo biển Hormuz",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/06/goldman-lowers-oil-price-forecasts-on-deal-to-reopen-strait-of-hormuz/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-11-28 19:32"
+    },
+    {
       "id": "n207ij",
       "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
       "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
@@ -110,6 +121,17 @@
       "source": "StoneX",
       "category": "metal",
       "published": "2026-11-28 12:21"
+    },
+    {
+      "id": "1vf24l",
+      "title": "Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says",
+      "title_vi": "Bộ Quốc phòng Ukraine cho biết Ukraine tấn công nhà máy lọc dầu ở tỉnh Rostov, trung tâm đường ống quan trọng cách tiền tuyến hơn 1.300 km.",
+      "summary_vi": "Bộ Quốc phòng cho biết hôm 28/11: “Nguồn nhiên liệu cung cấp năng lượng cho cuộc chiến của Nga đang bị cạn kiệt một cách có hệ thống”.",
+      "image": "https://assets.kyivindependent.com/content/images/2026/11/map_20261128-191137_20261128-191141.png",
+      "link": "https://kyivindependent.com/fire-reported-near-oil-refinery-in-russias-rostov-oblast-amid-ukrainian-drone-attack/",
+      "source": "The Kyiv Independent",
+      "category": "energy",
+      "published": "2026-11-28 11:06"
     },
     {
       "id": "yzsb20",
@@ -528,28 +550,6 @@
       "source": "FXStreet",
       "category": "metal",
       "published": "2026-11-27 02:04"
-    },
-    {
-      "id": "15uuqdi",
-      "title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News",
-      "title_vi": "Ukraine dùng hơn 1.000 máy bay không người lái tấn công Nga, tấn công kho dầu ở St. Petersburg - ABC News",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://abcnews.com/International/ukraine-targets-russia-1000-drones-striking-oil-terminal/story?id",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "category": "energy",
-      "published": "2026-11-27 00:35"
-    },
-    {
-      "id": "vkt8yl",
-      "title": "How popular is Donald Trump?",
-      "title_vi": "Donald Trump được yêu thích đến mức nào?",
-      "summary_vi": "Xếp hạng phê duyệt của Silver Bulletin dành cho Tổng thống Trump - và tất cả các tổng thống kể từ Truman.",
-      "image": "https://substackcdn.com/image/fetch/$s_!Xfx5!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb47c9842-cfbc-4300-8bea-3c73291e02c3_1200x634.jpeg",
-      "link": "https://www.natesilver.net/p/trump-approval-ratings-nate-silver-bulletin",
-      "source": "Silver Bulletin",
-      "category": "metal",
-      "published": "2026-11-27 00:01"
     }
   ]
 }

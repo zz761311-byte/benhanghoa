@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 04:00",
+  "updated_at": "2026-11-30 05:00",
   "items": [
     {
       "id": "lll2zq",
@@ -442,6 +442,17 @@
       "published": "2026-11-28 03:22"
     },
     {
+      "id": "108r479",
+      "title": "US Dollar, Gold, Silver Outlook: 2026 Extremes and Key Levels to Watch",
+      "title_vi": "Triển vọng về Đô la Mỹ, Vàng, Bạc: Các mức cực đoan và mức quan trọng cần theo dõi vào năm 2026",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.forex.com/en-sg/news-and-analysis/us-dollar-gold-silver-outlook-2026-extremes-and-key-levels-to-watch/",
+      "source": "FOREX.com",
+      "category": "metal",
+      "published": "2026-11-28 03:16"
+    },
+    {
       "id": "1m7zp7c",
       "title": "Weekly Coffee News: Coffee Barometer Germany + The Lefty Pourover",
       "title_vi": "Tin tức cà phê hàng tuần: Phong vũ biểu cà phê Đức + Tràn trái",
@@ -539,17 +550,6 @@
       "source": "High Plains Journal",
       "category": "agri",
       "published": "2026-11-27 20:33"
-    },
-    {
-      "id": "dkddft",
-      "title": "Wheat Yellow Rust Effector AvrYr7 Implicates Allele-Specific Expression in Virulence Variation",
-      "title_vi": "Tác nhân gây bệnh gỉ sắt lúa mì AvrYr7 cho thấy sự biểu hiện đặc hiệu của alen trong sự biến đổi độc lực",
-      "summary_vi": "Các nhà nghiên cứu đã xác định tác nhân gây bệnh gỉ sắt vàng lúa mì AvrYr7 là một locus dị hợp tử, liên kết biểu hiện đặc trưng của alen với biến thể độc lực ở Puccinia striiformis f. sp. tritici.",
-      "image": "https://bioengineer.org/wp-content/uploads/2026/11/stackrss-featured-8729.jpg",
-      "link": "https://bioengineer.org/wheat-yellow-rust-effector-avryr7-implicates-allele-specific-expression-in-virulence-variation/",
-      "source": "Bioengineer.org",
-      "category": "agri",
-      "published": "2026-11-27 20:02"
     }
   ]
 }

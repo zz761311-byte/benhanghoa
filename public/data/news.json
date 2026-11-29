@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 10:00",
+  "updated_at": "2026-11-29 11:00",
   "items": [
     {
       "id": "1j2jxes",
@@ -277,6 +277,17 @@
       "published": "2026-11-27 22:55"
     },
     {
+      "id": "10gmahc",
+      "title": "US dollar outlook: Fed hike priced | FOREX Friday",
+      "title_vi": "Triển vọng đồng đô la Mỹ: Fed tăng giá | NGOẠI HỐI Thứ Sáu",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.stonex.com/en-gb/news-and-analysis/us-dollar-outlook-fed-hike-priced-forex-friday/",
+      "source": "StoneX",
+      "category": "macro",
+      "published": "2026-11-27 21:41"
+    },
+    {
       "id": "1bt3mwz",
       "title": "Copper Price Volatility Clouds Peru’s El Niño Relief Spending",
       "title_vi": "Biến động giá đồng cản trở chi tiêu cứu trợ El Niño của Peru",
@@ -539,17 +550,6 @@
       "source": "EnergyNow.com",
       "category": "energy",
       "published": "2026-11-26 23:50"
-    },
-    {
-      "id": "n207ij",
-      "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
-      "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/09/what-commodity-markets-can-expect-from-the-trump-xi-summit/",
-      "source": "EnergyNow.com",
-      "category": "macro",
-      "published": "2026-11-26 23:49"
     }
   ]
 }

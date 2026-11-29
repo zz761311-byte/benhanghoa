@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 08:00",
+  "updated_at": "2026-11-29 08:41",
   "items": [
     {
       "id": "1j2jxes",
@@ -165,6 +165,17 @@
       "source": "EnergyNow.com",
       "category": "energy",
       "published": "2026-11-28 04:33"
+    },
+    {
+      "id": "10kfjg",
+      "title": "Oil Futures Settle Lower Ahead of OPEC+ Policy Meeting",
+      "title_vi": "Giá dầu kỳ hạn giảm trước cuộc họp chính sách của OPEC+",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlk0cWFXc1dCWFZnYlZPbnBBNGtndk1USE5BM3dhd1RYNzNZdkJiYlNxWmtsLVoxa3FSR0FmNkdKaEVsaVZjYnYwaHl3QjVUbnpLcFpfUDRyenNXMjVFOVNEY083SG9rSTBLeHd4ZENhb1hBc0gtS3kyYzRQUU8xM1duaG51WHZjRFhRcXh5Y1FrdEk3WTIyMXFhdGw3ZzliWjc3RkJDVGZYT252YXRZRTd2Y3RXY2wwbWVVNEREWQ?oc=5",
+      "source": "WSJ",
+      "category": "energy",
+      "published": "2026-11-28 03:31"
     },
     {
       "id": "1ubgsy3",
@@ -539,17 +550,6 @@
       "source": "EnergyNow.com",
       "category": "macro",
       "published": "2026-11-26 23:49"
-    },
-    {
-      "id": "1lrkwix",
-      "title": "US Natural Gas Supply Outlook Hinges on Three Key Shale Basins: Maguire",
-      "title_vi": "Triển vọng cung cấp khí đốt tự nhiên của Hoa Kỳ phụ thuộc vào ba lưu vực đá phiến chính: Maguire",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/04/us-natural-gas-supply-outlook-hinges-on-three-key-shale-basins-maguire/",
-      "source": "EnergyNow.com",
-      "category": "energy",
-      "published": "2026-11-26 23:43"
     }
   ]
 }

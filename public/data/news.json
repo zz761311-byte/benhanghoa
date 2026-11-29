@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-30 02:00",
+  "updated_at": "2026-11-30 03:00",
   "items": [
+    {
+      "id": "lll2zq",
+      "title": "Falklands Oil Boom Reignites Tensions Between Britain and Argentina",
+      "title_vi": "Sự bùng nổ dầu mỏ ở Falklands khơi dậy căng thẳng giữa Anh và Argentina",
+      "summary_vi": "Vương quốc Anh và Argentina đã khơi lại cuộc tranh chấp lâu dài về Quần đảo Falkland sau thông báo về thỏa thuận giữa Israel và Anh. liên doanh tiến hành thăm dò dầu ngoài khơi bờ biển của hòn đảo. Argentina đã khởi động hành động pháp lý chống lại dự án về vấn đề hợp tác môi trường",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-27_wn9jtv5wdb.jpg",
+      "link": "https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-11-30 03:00"
+    },
     {
       "id": "aedhln",
       "title": "After Flopping in Cars, Hydrogen Gets a Second Shot on German Farms",
@@ -277,6 +288,17 @@
       "published": "2026-11-28 10:30"
     },
     {
+      "id": "z7mgbq",
+      "title": "Natural Gas, WTI Oil, Brent Oil Forecasts – WTI Oil Pulls Back As Iraq Wants To Boost Production",
+      "title_vi": "Dự báo về khí đốt tự nhiên, dầu WTI, dầu Brent - Dầu WTI giảm trở lại khi Iraq muốn tăng cường sản xuất",
+      "summary_vi": "Dầu WTI đang mất điểm khi các nhà giao dịch tập trung vào nguồn cung ngày càng tăng.",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/11/crude-oil-market-illustration-13-7.jpg?width=1201",
+      "link": "https://www.fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-wti-oil-pulls-back-as-iraq-wants-to-boost-production-1647911",
+      "source": "FXEmpire",
+      "category": "energy",
+      "published": "2026-11-28 09:45"
+    },
+    {
       "id": "6teh89",
       "title": "What Blood Sugar Testing Machines Price Is and Who It Fits Best",
       "title_vi": "Giá máy kiểm tra đường huyết là bao nhiêu và phù hợp với ai nhất",
@@ -286,6 +308,17 @@
       "source": "Comité Asesor de Vacunas de la AEP",
       "category": "soft",
       "published": "2026-11-28 08:08"
+    },
+    {
+      "id": "sylmag",
+      "title": "FORECAST: Chance of showers on the way",
+      "title_vi": "DỰ BÁO: Có thể có mưa rào trên đường đi",
+      "summary_vi": "Để luôn cập nhật các điều kiện thời tiết thay đổi, hãy nhớ tải xuống ứng dụng Thời tiết WSOC-TV miễn phí của chúng tôi.",
+      "image": "https://cmg-cmg-tv-10030-prod.cdn.arcpublishing.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F11-27-2026%2Ft_f1712da6e9f642369131b0ac5904a4cd_name_file_1920x1080_5400_v4_.jpg?auth=0cef4bb0d56215ffcb86f32af30af82ec8531297b7a848ab8c78834e73727b57&width=1200&height=630&smart=true",
+      "link": "https://www.wsoctv.com/weather/forecasts/forecast-chance-showers-way/EZ6T27KJUFHXVCROXXN4STMNFY/",
+      "source": "WSOC TV",
+      "category": "soft",
+      "published": "2026-11-28 07:24"
     },
     {
       "id": "idg9hh",
@@ -442,17 +475,6 @@
       "published": "2026-11-28 02:24"
     },
     {
-      "id": "d4xw09",
-      "title": "Georgia Voters to Decide Fate of $17 Billion Data Center Megaproject",
-      "title_vi": "Cử tri Georgia quyết định số phận của siêu dự án trung tâm dữ liệu trị giá 17 tỷ USD",
-      "summary_vi": "Các cử tri của Quận Coweta sẽ quyết định trong cuộc bầu cử đặc biệt vào ngày 12 tháng 1 xem có nên bãi bỏ việc tái phân vùng cho Project Sail, một khuôn viên trung tâm dữ liệu trị giá 17 tỷ USD trên hơn 800 mẫu nông thôn cách Atlanta khoảng 45 dặm về phía tây nam mà các ủy viên quận đã thông qua ngày 2-3 vào tháng Tư. Thẩm phán chứng thực di chúc Carrie",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-27_qarewqdhmx.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/Georgia-Voters-to-Decide-Fate-of-17-Billion-Data-Center-Megaproject.html",
-      "source": "OilPrice",
-      "category": "macro",
-      "published": "2026-11-28 02:00"
-    },
-    {
       "id": "z3ho33",
       "title": "MSI's 1000W Platinum power supply with a native 12V-2x6 cable drops to $119.99 for Black Friday",
       "title_vi": "Bộ nguồn 1000W Platinum của MSI với cáp 12V-2x6 gốc giảm xuống còn 119,99 USD cho Thứ Sáu Đen",
@@ -528,28 +550,6 @@
       "source": "marketscreener.com",
       "category": "soft",
       "published": "2026-11-27 20:00"
-    },
-    {
-      "id": "1xzrjcy",
-      "title": "Oil Prices Mixed Ahead of OPEC+ Meeting as Middle East Supply Risks Persist",
-      "title_vi": "Giá dầu hỗn hợp trước cuộc họp của OPEC+ khi rủi ro nguồn cung ở Trung Đông vẫn tồn tại",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550",
-      "source": "WSJ",
-      "category": "energy",
-      "published": "2026-11-27 19:50"
-    },
-    {
-      "id": "c78903",
-      "title": "Silver, palladium and platinum: why have prices fallen and what is the investment outlook for the coming months?",
-      "title_vi": "Bạc, palladium và bạch kim: tại sao giá giảm và triển vọng đầu tư trong những tháng tới là gì?",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZzE0RzFkYVpqSDRHQWNvZHRMcFQwM19tOVh6VWhWaWdPTnllUFlhelJKZU4zUE1BZTh3am5tS0tFd01Kc2lDUC05V2FBVXIzWUhMTHJaRjRwU0FSVzJyYThjdEh2Y0NLeVItc3F0NDZDSm9vZzA3UG1wMXFuZEplN2dnZldpa1JaOHBSa1llZEpVTEhBSkd1TXpGNDJWcFBjeFJvNjlPdTJkLWlMSWhXYko2b1d1NkE1VW9vTXZid0x2RHduUkloc19SMGhkOWQtcFRES29LaDdNdEVo?oc=5",
-      "source": "RankiaPro",
-      "category": "metal",
-      "published": "2026-11-27 18:57"
     }
   ]
 }

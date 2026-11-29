@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-29 21:00",
+  "updated_at": "2026-11-29 22:00",
   "items": [
+    {
+      "id": "1w94fbk",
+      "title": "Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices - ABC News",
+      "title_vi": "Vì sao bất ổn ở eo biển Hormuz khiến giá dầu, xăng tăng cao - ABC News",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://abcnews.com/Business/unrest-strait-hormuz-leading-rising-oil-gasoline-prices/story?id",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "category": "energy",
+      "published": "2026-11-29 18:07"
+    },
     {
       "id": "1t4zp24",
       "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
@@ -88,6 +99,28 @@
       "source": "Thunder Bay News - TBNewsWatch.com",
       "category": "metal",
       "published": "2026-11-28 20:03"
+    },
+    {
+      "id": "3gjfse",
+      "title": "AMERICAN ENERGY SNAPSHOT: Why Gasoline Prices Don’t Always Move in Lockstep with Crude Oil Prices",
+      "title_vi": "TỔNG HỢP NĂNG LƯỢNG MỸ: Tại sao giá xăng không phải lúc nào cũng biến động theo giá dầu thô",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/07/american-energy-snapshot-why-gasoline-prices-dont-always-move-in-lockstep-with-crude-oil-prices/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-11-28 19:49"
+    },
+    {
+      "id": "x0k0ti",
+      "title": "US Crude Output to Fall Next Decade on Sub-$70 Brent Price Forecast, EIA Says",
+      "title_vi": "EIA cho biết sản lượng dầu thô của Mỹ sẽ giảm trong thập kỷ tới do dự báo giá dầu Brent dưới 70 USD",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/04/us-crude-output-to-fall-next-decade-on-sub-70-brent-price-forecast-eia-says/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-11-28 19:49"
     },
     {
       "id": "1d2q2ls",
@@ -517,39 +550,6 @@
       "source": "Reuters",
       "category": "metal",
       "published": "2026-11-27 18:10"
-    },
-    {
-      "id": "18ne39q",
-      "title": "EU wheat exports jump 45% as supplies tighten",
-      "title_vi": "Xuất khẩu lúa mì của EU tăng 45% do nguồn cung thắt chặt",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.foodagribusiness.world/feed/eu-wheat-exports-surge-as-supplies-tighten",
-      "source": "All about feed",
-      "category": "agri",
-      "published": "2026-11-27 17:00"
-    },
-    {
-      "id": "wi1x6y",
-      "title": "Gold and Silver Price Forecast: Silver Leads Rebound as Ratio Falls",
-      "title_vi": "Dự báo giá vàng và bạc: Bạc dẫn đầu phục hồi khi tỷ lệ giảm",
-      "summary_vi": "Vàng và bạc phục hồi từ mức hỗ trợ quan trọng, trong đó bạc dẫn đầu sự phục hồi, nhưng lãi suất cao và các mức kháng cự chính có thể hạn chế mức tăng thêm.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/10/gold-and-silver-precious-metals-02-1.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-silver-leads-rebound-as-ratio-falls-1647648",
-      "source": "FXEmpire",
-      "category": "metal",
-      "published": "2026-11-27 16:45"
-    },
-    {
-      "id": "bbg4mv",
-      "title": "Demand bulls run up post-holiday soybean prices",
-      "title_vi": "Nhu cầu tăng giá đậu nành sau kỳ nghỉ lễ",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
-      "source": "Farm Progress",
-      "category": "agri",
-      "published": "2026-11-27 15:00"
     }
   ]
 }

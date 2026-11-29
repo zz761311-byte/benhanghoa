@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 03:00",
+  "updated_at": "2026-11-30 04:00",
   "items": [
     {
       "id": "lll2zq",
@@ -44,6 +44,17 @@
       "source": "CBS News",
       "category": "soft",
       "published": "2026-11-29 22:49"
+    },
+    {
+      "id": "1n2vy1d",
+      "title": "Former Massachusetts teacher starts mobile coffee roasting business",
+      "title_vi": "Cựu giáo viên Massachusetts bắt đầu kinh doanh rang cà phê di động",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.cbsnews.com/boston/video/former-massachusetts-teacher-starts-mobile-coffee-roasting-business/",
+      "source": "CBS News",
+      "category": "soft",
+      "published": "2026-11-29 21:00"
     },
     {
       "id": "1xtkm6p",
@@ -539,17 +550,6 @@
       "source": "Bioengineer.org",
       "category": "agri",
       "published": "2026-11-27 20:02"
-    },
-    {
-      "id": "1p7u3w5",
-      "title": "Green Pool widens 2026/27 global sugar deficit forecast",
-      "title_vi": "Green Pool mở rộng dự báo thâm hụt đường toàn cầu niên vụ 2026/27",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.marketscreener.com/news/green-pool-widens-2026-27-global-sugar-deficit-forecast-ce7851d9df8bff2d",
-      "source": "marketscreener.com",
-      "category": "soft",
-      "published": "2026-11-27 20:00"
     }
   ]
 }

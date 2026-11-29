@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 16:30",
+  "updated_at": "2026-11-29 17:00",
   "items": [
     {
       "id": "1j2jxes",
@@ -99,6 +99,17 @@
       "source": "EnergyNow.com",
       "category": "macro",
       "published": "2026-11-28 19:26"
+    },
+    {
+      "id": "j9rkzi",
+      "title": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026",
+      "title_vi": "Chiến tranh Iran làm đảo lộn triển vọng thị trường dầu mỏ của IEA khi cung và cầu toàn cầu giảm vào năm 2026",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/04/iran-war-upends-ieas-oil-market-outlook-as-global-supply-and-demand-to-contract-in-2026/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-11-28 19:24"
     },
     {
       "id": "1wul1gd",
@@ -475,6 +486,17 @@
       "published": "2026-11-27 17:00"
     },
     {
+      "id": "1fsq8ss",
+      "title": "Soybean, Corn and Wheat futures rally to close holiday week.",
+      "title_vi": "Giá đậu tương, ngô và lúa mì tăng để kết thúc tuần nghỉ lễ.",
+      "summary_vi": "Các hợp đồng tương lai Đậu tương, Ngô và Lúa mì cùng tăng giá để khép lại tuần giao dịch rút ngắn kỳ nghỉ lễ. Giá đậu tương kỳ hạn tháng 1 tăng 28'2 lên 1272'2 và hợp đồng tháng 3 đạt 1273'2, được hỗ trợ bởi nhu cầu bữa ăn tăng cao và sức mua từ Trung Quốc. Lãi suất mở tùy chọn được mở rộng trên cả lệnh gọi và lệnh bán, trong khi CVOL đậu nành đứng ở mức",
+      "image": "https://www.cmegroup.com/content/dam/cmegroup/videos/soybean-corn-and-wheat-futures-rally-to-close-holiday-week-11-.jpg",
+      "link": "https://www.cmegroup.com/videos/2026/11/27/soybean-corn-and-wheat-futures-rally-to-close-holiday-week-11-.html",
+      "source": "CME Group",
+      "category": "agri",
+      "published": "2026-11-27 15:00"
+    },
+    {
       "id": "x0k0ti",
       "title": "US Crude Output to Fall Next Decade on Sub-$70 Brent Price Forecast, EIA Says",
       "title_vi": "EIA cho biết sản lượng dầu thô của Mỹ sẽ giảm trong thập kỷ tới do dự báo giá dầu Brent dưới 70 USD",
@@ -528,28 +550,6 @@
       "source": "FXEmpire",
       "category": "metal",
       "published": "2026-11-27 11:00"
-    },
-    {
-      "id": "r6v3ux",
-      "title": "Will gas prices keep falling? Experts weigh in - ABC News",
-      "title_vi": "Giá xăng sẽ tiếp tục giảm? Các chuyên gia cân nhắc - ABC News",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://abcnews.com/Business/gas-prices-falling-experts-weigh/story?id",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "category": "energy",
-      "published": "2026-11-27 08:59"
-    },
-    {
-      "id": "3uad0a",
-      "title": "CONNECT WITH MARKET-MAKING FIRMS FOR GRAINS AND OILSEED PRODUCTS",
-      "title_vi": "KẾT NỐI VỚI CÁC DOANH NGHIỆP THỊ TRƯỜNG VẬT LIỆU VÀ SẢN PHẨM HẠT DẦU",
-      "summary_vi": "Giao dịch hoặc phòng ngừa rủi ro với nhiều hợp đồng tương lai và quyền chọn hàng hóa nông nghiệp của CME Group, bao gồm ngũ cốc và hạt có dầu, vật nuôi, sữa và lâm sản.",
-      "image": "https://www.cmegroup.com/content/dam/cmegroup/markets/agriculture/images/grain-oilseed-pgp-leadspace.jpg",
-      "link": "https://www.cmegroup.com/markets/agriculture/grain-and-oilseed",
-      "source": "CME Group",
-      "category": "agri",
-      "published": "2026-11-27 07:26"
     }
   ]
 }

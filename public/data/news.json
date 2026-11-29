@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 20:00",
+  "updated_at": "2026-11-29 21:00",
   "items": [
     {
       "id": "1t4zp24",
@@ -222,6 +222,17 @@
       "published": "2026-11-28 07:00"
     },
     {
+      "id": "917a4c",
+      "title": "Luckin Coffee Stock Price Forecast. Should You Buy LKNCY?",
+      "title_vi": "Dự báo giá cổ phiếu cà phê Luckin. Bạn có nên mua LKNCY?",
+      "summary_vi": "Khám phá đánh giá mua/giữ/bán LKNCY, điểm kỹ thuật, dự báo xu hướng 3 tháng, biểu đồ giá, hỗ trợ và kháng cự cũng như hiệu suất.",
+      "image": "https://stockinvest.us/storage/chart/LKNCY/main/3.png",
+      "link": "https://stockinvest.us/stock/LKNCY",
+      "source": "StockInvest.us",
+      "category": "soft",
+      "published": "2026-11-28 06:17"
+    },
+    {
       "id": "1de4jm3",
       "title": "Corn and soybeans rally in Chicago as Brazil looms over global grain markets",
       "title_vi": "Ngô và đậu nành tăng giá ở Chicago khi Brazil lấn át thị trường ngũ cốc toàn cầu",
@@ -242,6 +253,17 @@
       "source": "Mining.com",
       "category": "metal",
       "published": "2026-11-28 04:56"
+    },
+    {
+      "id": "1a5qoq7",
+      "title": "Gold and Silver Jump as Beijing Vows to Support China's Stock Market",
+      "title_vi": "Vàng và Bạc tăng vọt khi Bắc Kinh thề sẽ hỗ trợ thị trường chứng khoán Trung Quốc",
+      "summary_vi": "Giá vàng, bạc đảo chiều ngày 1/5 tuần trước",
+      "image": "https://www.bullionvault.com/gold-news/sites/default/files/inline-images/2026-11-27-gold-sge-volume.png",
+      "link": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-china-support-112720261",
+      "source": "BullionVault",
+      "category": "metal",
+      "published": "2026-11-28 04:53"
     },
     {
       "id": "15jgnvx",
@@ -519,37 +541,15 @@
       "published": "2026-11-27 16:45"
     },
     {
-      "id": "1t2in9l",
-      "title": "Live Palladium Price in Danish Krone (DKK)",
-      "title_vi": "Giá Palladium trực tiếp bằng Krone Đan Mạch (DKK)",
-      "summary_vi": "Giá palladium trực tiếp bằng đồng kroner Đan Mạch (DKK), 24/5. Theo dõi giá palladium trên troy ounce, gram và kilogam trên các thị trường kim loại quý lớn trên thế giới.",
-      "image": "https://goldbroker.com/assets/og/og-image-en.png",
-      "link": "https://goldbroker.com/charts/palladium-price/dkk",
-      "source": "GoldBroker",
-      "category": "metal",
-      "published": "2026-11-27 15:00"
-    },
-    {
-      "id": "1fsq8ss",
-      "title": "Soybean, Corn and Wheat futures rally to close holiday week.",
-      "title_vi": "Giá đậu tương, ngô và lúa mì tăng để kết thúc tuần nghỉ lễ.",
-      "summary_vi": "Các hợp đồng tương lai Đậu tương, Ngô và Lúa mì cùng tăng giá để khép lại tuần giao dịch rút ngắn kỳ nghỉ lễ. Giá đậu tương kỳ hạn tháng 1 tăng 28'2 lên 1272'2 và hợp đồng tháng 3 đạt 1273'2, được hỗ trợ bởi nhu cầu bữa ăn tăng cao và sức mua từ Trung Quốc. Lãi suất mở tùy chọn được mở rộng trên cả lệnh gọi và lệnh bán, trong khi CVOL đậu nành đứng ở mức",
-      "image": "https://www.cmegroup.com/content/dam/cmegroup/videos/soybean-corn-and-wheat-futures-rally-to-close-holiday-week-11-.jpg",
-      "link": "https://www.cmegroup.com/videos/2026/11/27/soybean-corn-and-wheat-futures-rally-to-close-holiday-week-11-.html",
-      "source": "CME Group",
-      "category": "agri",
-      "published": "2026-11-27 15:00"
-    },
-    {
-      "id": "x0k0ti",
-      "title": "US Crude Output to Fall Next Decade on Sub-$70 Brent Price Forecast, EIA Says",
-      "title_vi": "EIA cho biết sản lượng dầu thô của Mỹ sẽ giảm trong thập kỷ tới do dự báo giá dầu Brent dưới 70 USD",
+      "id": "bbg4mv",
+      "title": "Demand bulls run up post-holiday soybean prices",
+      "title_vi": "Nhu cầu tăng giá đậu nành sau kỳ nghỉ lễ",
       "summary_vi": "",
       "image": "",
-      "link": "https://energynow.com/2026/04/us-crude-output-to-fall-next-decade-on-sub-70-brent-price-forecast-eia-says/",
-      "source": "EnergyNow.com",
-      "category": "energy",
-      "published": "2026-11-27 14:46"
+      "link": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
+      "source": "Farm Progress",
+      "category": "agri",
+      "published": "2026-11-27 15:00"
     }
   ]
 }

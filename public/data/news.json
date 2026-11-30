@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-30 11:00",
+  "updated_at": "2026-11-30 12:00",
   "items": [
+    {
+      "id": "1xy81in",
+      "title": "Gold poised for third monthly decline as focus shifts to US jobs data",
+      "title_vi": "Vàng sẵn sàng giảm tháng thứ ba khi trọng tâm chuyển sang dữ liệu việc làm của Mỹ",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
+      "source": "Reuters",
+      "category": "metal",
+      "published": "2026-11-30 10:50"
+    },
     {
       "id": "fm9dw0",
       "title": "South Africa’s wheat harvest forecast was lowered once more",
@@ -530,26 +541,15 @@
       "published": "2026-11-28 02:24"
     },
     {
-      "id": "z3ho33",
-      "title": "MSI's 1000W Platinum power supply with a native 12V-2x6 cable drops to $119.99 for Black Friday",
-      "title_vi": "Bộ nguồn 1000W Platinum của MSI với cáp 12V-2x6 gốc giảm xuống còn 119,99 USD cho Thứ Sáu Đen",
-      "summary_vi": "Bộ nguồn MSI PRO A1000PL 1000W 80 Plus Platinum ATX 3.1 có giá 119,99 USD tại Amazon cho Thứ Sáu Đen, giảm 60 USD so với giá niêm yết 179,99 USD.",
-      "image": "https://www.pcguide.com/wp-content/uploads/2026/11/msi-pro-a1000pl-black-friday-deal-v2.jpg",
-      "link": "https://www.pcguide.com/deals/msi-pro-a1000pl-1000w-platinum-psu-119-amazon-black-friday/",
-      "source": "PC Guide",
-      "category": "metal",
-      "published": "2026-11-27 22:55"
-    },
-    {
-      "id": "10gmahc",
-      "title": "US dollar outlook: Fed hike priced | FOREX Friday",
-      "title_vi": "Triển vọng đồng đô la Mỹ: Fed tăng giá | NGOẠI HỐI Thứ Sáu",
+      "id": "1h9om3o",
+      "title": "Iraq in talks with OPEC for higher oil quota, minister says before OPEC+ meeting",
+      "title_vi": "Iraq đang đàm phán với OPEC về hạn ngạch dầu cao hơn, Bộ trưởng nói trước cuộc họp OPEC+",
       "summary_vi": "",
       "image": "",
-      "link": "https://www.stonex.com/en-gb/news-and-analysis/us-dollar-outlook-fed-hike-priced-forex-friday/",
-      "source": "StoneX",
-      "category": "macro",
-      "published": "2026-11-27 21:41"
+      "link": "https://www.reuters.com/business/energy/opec-set-keep-oil-production-targets-steady-first-quarter-sources-say-2026-11-27/",
+      "source": "Reuters",
+      "category": "energy",
+      "published": "2026-11-27 23:37"
     }
   ]
 }

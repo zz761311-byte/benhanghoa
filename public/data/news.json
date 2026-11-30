@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-01 00:01",
+  "updated_at": "2026-12-01 01:01",
   "items": [
+    {
+      "id": "1g9tj05",
+      "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+      "title_vi": "Iraq đe dọa rời OPEC sau tranh chấp mới về hạn ngạch sản xuất dầu",
+      "summary_vi": "Reuters dẫn lời một số quan chức giấu tên hôm thứ Hai nói rằng Iraq đang xem xét đình chỉ tư cách thành viên OPEC, hoặc thậm chí cân nhắc việc rời khỏi nhóm hoàn toàn, gây ra bởi cuộc đụng độ mới với Ả Rập Saudi về việc xem xét năng lực sản xuất. Iraq muốn hạn ngạch của mình được tái lập ngay lập tức",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_hubrv8oomn.jpg",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-01 01:00"
+    },
+    {
+      "id": "1n5uja2",
+      "title": "Niger Strips China’s CNPC of Undeveloped Oil Fields",
+      "title_vi": "Niger tước bỏ các mỏ dầu chưa phát triển của CNPC Trung Quốc",
+      "summary_vi": "Niger sẽ tước bỏ các mỏ dầu chưa phát triển của Tập đoàn Dầu khí Quốc gia Trung Quốc tại lô Agadem và trừng phạt hai công ty con của họ, mà chính phủ quân sự cáo buộc đã không hoàn trả hơn 5 tỷ USD thu nhập từ xuất khẩu dầu cho các ngân hàng Nigeria. Ngoại trưởng Bak",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_jlyajo7dr2.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-01 00:30"
+    },
+    {
+      "id": "18ijnyj",
+      "title": "Las Vegas Has a Price Problem — and an $8 Cup of Coffee Explains It",
+      "title_vi": "Las Vegas có vấn đề về giá - và một tách cà phê trị giá 8 đô la giải thích điều đó",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.fodors.com/world/north-america/usa/nevada/las-vegas/experiences/news/las-vegas-has-a-price-problemand-an-8-cup-of-coffee-explains-it",
+      "source": "Fodors Travel Guide",
+      "category": "soft",
+      "published": "2026-12-01 00:07"
+    },
     {
       "id": "1luaxz2",
       "title": "IEA Warns Harsh Winter Could Send European Energy Bills Soaring",
@@ -145,6 +178,17 @@
       "published": "2026-11-30 21:18"
     },
     {
+      "id": "1rwk6pw",
+      "title": "Record Canadian Natural Gas Supply Keeps Winter Price Outlook Bearish",
+      "title_vi": "Nguồn cung khí đốt tự nhiên kỷ lục của Canada khiến giá mùa đông có triển vọng giảm",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://naturalgasintel.com/news/record-canadian-natural-gas-supply-keeps-winter-price-outlook-bearish/",
+      "source": "Natural Gas Intelligence",
+      "category": "energy",
+      "published": "2026-11-30 21:17"
+    },
+    {
       "id": "1yz5opw",
       "title": "Will Chicago, Paris maintain grain exchange dominance?",
       "title_vi": "Chicago, Paris sẽ duy trì sự thống trị trao đổi ngũ cốc?",
@@ -189,17 +233,6 @@
       "published": "2026-11-30 20:50"
     },
     {
-      "id": "7n9uam",
-      "title": "Egypt’s Gas Sector Remains Attractive Despite Production Drop",
-      "title_vi": "Ngành khí đốt của Ai Cập vẫn hấp dẫn dù sản lượng giảm",
-      "summary_vi": "Cựu bộ trưởng dầu mỏ Ai Cập, Tarek El Molla, nói với Reuters trong bình luận công bố hôm thứ Hai rằng các nhà đầu tư vẫn quan tâm đến lĩnh vực khí đốt tự nhiên thượng nguồn của Ai Cập bất chấp sản lượng khí đốt sụt giảm trong những năm gần đây. Sản lượng dầu khí ở Ai Cập đã giảm trong những năm gần đây",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_xqjnftadch.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Egypts-Gas-Sector-Remains-Attractive-Despite-Production-Drop.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-11-30 20:30"
-    },
-    {
       "id": "1pfzo9a",
       "title": "Robusta Gains as Roasters Buy Dip and Farmers Hold Back Supply",
       "title_vi": "Robusta tăng khi các nhà rang xay mua giá thấp và nông dân giữ lại nguồn cung",
@@ -209,17 +242,6 @@
       "source": "Bloomberg.com",
       "category": "soft",
       "published": "2026-11-30 20:08"
-    },
-    {
-      "id": "1rfg4t8",
-      "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
-      "title_vi": "Iraq tìm kiếm công suất sản xuất dầu 5,9 triệu thùng/ngày trong các thỏa thuận của OPEC",
-      "summary_vi": "Reuters dẫn lời Phó thủ tướng Iraq phụ trách các vấn đề năng lượng, Mohsen al-Mandalawi, cho biết hôm thứ Hai rằng nhà sản xuất lớn thứ hai của OPEC, Iraq, đang đàm phán với nhóm này để nâng công suất sản xuất dầu lên 5,9 triệu thùng/ngày. OPEC and the OPEC+",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_ogmhuu7jdk.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-11-30 19:30"
     },
     {
       "id": "831172",
@@ -253,6 +275,17 @@
       "source": "ICIS",
       "category": "macro",
       "published": "2026-11-30 16:29"
+    },
+    {
+      "id": "6kaysg",
+      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+      "title_vi": "Giá dầu chuẩn bị giảm hàng tháng đầu tiên kể từ tháng 6 khi rạn nứt xuất hiện tại cuộc họp OPEC+",
+      "summary_vi": "Brent và WTI tăng cao hơn vào thứ Hai nhưng đang trên đà giảm khoảng 20% ​​trong tháng 11, chấm dứt chuỗi tăng hàng tháng kéo dài 4 tháng.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108560543-1796022840625-gettyimages-2301068668-cfoto-oilstora261022_npI2v.jpeg?v=1796024071&w=1920&h=1080",
+      "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "source": "CNBC",
+      "category": "energy",
+      "published": "2026-11-30 16:24"
     },
     {
       "id": "1qxjnp7",
@@ -517,39 +550,6 @@
       "source": "EnergyNow.com",
       "category": "macro",
       "published": "2026-11-28 19:26"
-    },
-    {
-      "id": "j9rkzi",
-      "title": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026",
-      "title_vi": "Chiến tranh Iran làm đảo lộn triển vọng thị trường dầu mỏ của IEA khi cung và cầu toàn cầu giảm vào năm 2026",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/04/iran-war-upends-ieas-oil-market-outlook-as-global-supply-and-demand-to-contract-in-2026/",
-      "source": "EnergyNow.com",
-      "category": "energy",
-      "published": "2026-11-28 19:24"
-    },
-    {
-      "id": "1wul1gd",
-      "title": "How High Are Gas Prices Where You Live?",
-      "title_vi": "Giá xăng ở nơi bạn sống cao đến mức nào?",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.nytimes.com/interactive/2026/business/energy-environment/gas-prices-map-iran-war-oil.html",
-      "source": "The New York Times",
-      "category": "energy",
-      "published": "2026-11-28 18:20"
-    },
-    {
-      "id": "1nz8qqq",
-      "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-      "title_vi": "Các cuộc tấn công sâu của Ukraine phát triển về quy mô và phạm vi trên khắp nước Nga và xa hơn nữa",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "source": "The New York Times",
-      "category": "energy",
-      "published": "2026-11-28 17:02"
     }
   ]
 }

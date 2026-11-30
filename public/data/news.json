@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-30 18:01",
+  "updated_at": "2026-11-30 19:01",
   "items": [
+    {
+      "id": "2kgzfg",
+      "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
+      "title_vi": "Gã khổng lồ LNG của Nga chuyển hướng sang châu Á trước lệnh cấm nhập khẩu của EU",
+      "summary_vi": "Một giám đốc điều hành cấp cao cho biết, nhà xuất khẩu LNG lớn nhất của Nga, Novatek, sắp hoàn thành kế hoạch chuyển hướng bán hàng sang châu Á khi Liên minh châu Âu cấm tất cả hàng nhập khẩu LNG của Nga có hiệu lực từ ngày 1 tháng 1. Novatek là nhà cung cấp LNG lớn cho EU trong những năm gần đây.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_zzg96eao4t.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-11-30 18:30"
+    },
     {
       "id": "k1fxgq",
       "title": "China Cuts LNG Imports as High Global Gas Prices Bite",
@@ -44,6 +55,17 @@
       "source": "OilPrice",
       "category": "metal",
       "published": "2026-11-30 15:00"
+    },
+    {
+      "id": "1qxjnp7",
+      "title": "African Currencies Find Support In Commodity Gains Amid Dollar Strength, Tariff Rhetoric",
+      "title_vi": "Tiền tệ châu Phi tìm thấy sự hỗ trợ khi hàng hóa tăng giá trong bối cảnh đồng đô la mạnh lên, lời hùng biện về thuế quan",
+      "summary_vi": "Các loại tiền tệ được giao dịch hàng đầu và có giá trị cao nhất ở Châu Phi đã khép lại tuần giao dịch cuối cùng của tháng 11 với các quỹ đạo rất khác nhau, bị kẹt giữa",
+      "image": "https://dmarketforces.com/wp-content/uploads/2026/11/African-Currencies-Find-Support-in-Commodity-Gains-Amid-Dollar-Strength-Tariff-Rhetoric.jpg",
+      "link": "https://dmarketforces.com/african-currencies-find-support-in-commodity-gains-amid-dollar-strength-tariff-rhetoric/",
+      "source": "MarketForces Africa",
+      "category": "macro",
+      "published": "2026-11-30 14:21"
     },
     {
       "id": "16nlqof",
@@ -165,17 +187,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-11-30 05:00"
-    },
-    {
-      "id": "lll2zq",
-      "title": "Falklands Oil Boom Reignites Tensions Between Britain and Argentina",
-      "title_vi": "Sự bùng nổ dầu mỏ ở Falklands khơi dậy căng thẳng giữa Anh và Argentina",
-      "summary_vi": "Vương quốc Anh và Argentina đã khơi lại cuộc tranh chấp lâu dài về Quần đảo Falkland sau thông báo về thỏa thuận giữa Israel và Anh. liên doanh tiến hành thăm dò dầu ngoài khơi bờ biển của hòn đảo. Argentina đã khởi động hành động pháp lý chống lại dự án về vấn đề hợp tác môi trường",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-27_wn9jtv5wdb.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/Falklands-Oil-Boom-Reignites-Tensions-Between-Britain-and-Argentina.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-11-30 03:00"
     },
     {
       "id": "1p3hpd8",
@@ -539,17 +550,6 @@
       "source": "Brave New Coin",
       "category": "metal",
       "published": "2026-11-28 03:30"
-    },
-    {
-      "id": "a0xee9",
-      "title": "Soybean Gene GmBSK7 Boosts Salt Stress Tolerance in Early Development",
-      "title_vi": "Gen đậu nành GmBSK7 tăng cường khả năng chịu mặn trong giai đoạn phát triển ban đầu",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://bioengineer.org/soybean-gene-gmbsk7-boosts-salt-stress-tolerance-in-early-development/",
-      "source": "Bioengineer.org",
-      "category": "agri",
-      "published": "2026-11-28 03:22"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 07:26",
+  "updated_at": "2026-11-30 08:00",
   "items": [
     {
       "id": "1wy2yq",
@@ -143,6 +143,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-11-29 03:00"
+    },
+    {
+      "id": "lz9dcl",
+      "title": "Rogers Sugar Offers Steady Outlook but Lacks Near-Term Catalysts -- Market Talk",
+      "title_vi": "Rogers Sugar đưa ra triển vọng ổn định nhưng thiếu chất xúc tác ngắn hạn -- Market Talk",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.webull.com/news/15995557771109376",
+      "source": "Webull",
+      "category": "soft",
+      "published": "2026-11-28 22:47"
     },
     {
       "id": "ft6kgo",
@@ -539,17 +550,6 @@
       "source": "StoneX",
       "category": "macro",
       "published": "2026-11-27 20:49"
-    },
-    {
-      "id": "3c78c",
-      "title": "Analysts say grain prices have stalled",
-      "title_vi": "Các nhà phân tích cho biết giá ngũ cốc đã bị đình trệ",
-      "summary_vi": "Các nhà kinh tế nông nghiệp xem xét giá ngô, lúa mì và lúa miến trì trệ, nhu cầu xuất khẩu, thị trường toàn cầu và các báo cáo sắp tới của USDA.",
-      "image": "https://hpj.com/wp-content/uploads/2024/05/AdobeStock_248433453-scaled.jpeg",
-      "link": "https://hpj.com/2026/11/27/analysts-say-grain-prices-have-stalled/",
-      "source": "High Plains Journal",
-      "category": "agri",
-      "published": "2026-11-27 20:33"
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-11-30 14:01",
+  "updated_at": "2026-11-30 15:00",
   "items": [
+    {
+      "id": "ya10xz",
+      "title": "PetroChina Bets $6.3 Billion on Ethylene Despite Global Supply Glut",
+      "title_vi": "PetroChina đặt cược 6,3 tỷ USD vào Ethylene bất chấp nguồn cung toàn cầu dư thừa",
+      "summary_vi": "PetroChina, tập đoàn dầu khí do nhà nước kiểm soát, có kế hoạch đầu tư số tiền tương đương 6,3 tỷ USD vào hai nhà máy ethylene, đặt mục tiêu hoàn thành vào năm 2030, Reuters đưa tin, dẫn lời các quan chức của công ty. Các nhà máy sẽ sử dụng etan và propan làm nguyên liệu để sản xuất ethylene, một chất quan trọng",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_yquipdevms.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/PetroChina-Bets-63-Billion-on-Ethylene-Despite-Global-Supply-Glut.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-11-30 15:00"
+    },
     {
       "id": "16nlqof",
       "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
@@ -35,6 +46,17 @@
       "published": "2026-11-30 13:05"
     },
     {
+      "id": "f3tha1",
+      "title": "Georgia Gas Prices Slide After Thanksgiving",
+      "title_vi": "Giá xăng Georgia trượt sau Lễ Tạ ơn",
+      "summary_vi": "Các tài xế ở Georgia đang cảm thấy nhẹ nhõm hơn khi giá xăng tiếp tục giảm sau kỳ nghỉ lễ Tạ ơn. Tuy nhiên, giá vẫn cao hơn bình thường vào thời điểm này trong năm. Trong khi giá dầu thô giảm giúp giá khí đốt giảm, cung và cầu, hoạt động lọc dầu, chi phí phân phối và thuế cũng ảnh hưởng đến",
+      "image": "https://content.presspage.com/uploads/2983/fe067d00-690e-47fe-a009-56dc5397a096/1920_gasnozzlesonthecradle.jpg?10000",
+      "link": "https://newsroom.acg.aaa.com/georgia-gas-prices-slide-after-thanksgiving/",
+      "source": "ACG AAA Newsroom",
+      "category": "energy",
+      "published": "2026-11-30 13:00"
+    },
+    {
       "id": "1om945e",
       "title": "Gold poised for third monthly decline as focus shifts to U.S. jobs data",
       "title_vi": "Vàng sẵn sàng giảm tháng thứ ba khi trọng tâm chuyển sang dữ liệu việc làm của Mỹ",
@@ -44,6 +66,17 @@
       "source": "CNBC",
       "category": "metal",
       "published": "2026-11-30 11:42"
+    },
+    {
+      "id": "1feqhq1",
+      "title": "Copper thieves target Japan’s temples and shrines as metal prices surge",
+      "title_vi": "Kẻ trộm đồng nhắm vào các đền chùa Nhật Bản khi giá kim loại tăng cao",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.theguardian.com/world/2026/nov/30/copper-theft-japan-temples-shrines-metal-prices-surge",
+      "source": "The Guardian",
+      "category": "metal",
+      "published": "2026-11-30 11:14"
     },
     {
       "id": "fm9dw0",
@@ -121,17 +154,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-11-30 01:00"
-    },
-    {
-      "id": "12wf7ye",
-      "title": "The World’s Energy Transition Is Outpacing Climate Diplomacy",
-      "title_vi": "Quá trình chuyển đổi năng lượng của thế giới đang vượt xa chính sách ngoại giao về khí hậu",
-      "summary_vi": "Hội nghị thượng đỉnh về khí hậu COP31 của Liên hợp quốc, được tổ chức tại Thổ Nhĩ Kỳ từ ngày 9 đến ngày 22 tháng 11, đã kết thúc trong bế tắc khi các nhà lãnh đạo không thể đạt được thỏa thuận về hành động vì khí hậu. Điều này đã khiến các nhà hoạt động khí hậu và chính phủ của các quốc gia bị ảnh hưởng bởi biến đổi khí hậu chỉ trích các nhà lãnh đạo toàn cầu vì",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-27_5xn9cm3aud.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-11-29 23:00"
     },
     {
       "id": "1p3hpd8",
@@ -528,28 +550,6 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-11-28 03:06"
-    },
-    {
-      "id": "10eedsm",
-      "title": "Corn and Soybeans Gap Higher, Livestock Post Solid Gains | Friday, Nov. 27, 2026",
-      "title_vi": "Khoảng cách giữa ngô và đậu nành cao hơn, chăn nuôi tăng trưởng vững chắc | Thứ Sáu, ngày 27 tháng 11 năm 2026",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.agriculture.com/corn-and-soybeans-gap-higher-livestock-post-solid-gains-or-friday-nov-27-2026-12283535",
-      "source": "Successful Farming",
-      "category": "agri",
-      "published": "2026-11-28 03:05"
-    },
-    {
-      "id": "1mzulcv",
-      "title": "Nestlé Faces Pressure Over Coffee Prices in Chiapas",
-      "title_vi": "Nestlé đối mặt với áp lực về giá cà phê ở Chiapas",
-      "summary_vi": "Người trồng cà phê Chiapas tìm kiếm mức giá cao hơn từ Nestlé khi chính phủ can thiệp vào đàm phán mua hàng",
-      "image": "https://mexicobusiness.news/sites/default/files/styles/crop_16_9/public/2026-11/prasann-tank-T5AcwoEUp4w-unsplash.jpg?h=70b5c19c&itok=Ba0SiQmw",
-      "link": "https://mexicobusiness.news/agribusiness/news/nestle-faces-pressure-over-coffee-prices-chiapas?tag",
-      "source": "Mexico Business News",
-      "category": "soft",
-      "published": "2026-11-28 02:55"
     }
   ]
 }

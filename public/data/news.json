@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-01 06:01",
+  "updated_at": "2026-12-01 07:01",
   "items": [
+    {
+      "id": "53h4ug",
+      "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
+      "title_vi": "El Niño đang làm hỏng bữa tiệc của những người mua khí đốt tự nhiên",
+      "summary_vi": "Mùa đông khí tượng ở Bắc bán cầu bắt đầu vào thứ Ba và tin tốt là hình thái El Niño được dự báo sẽ giữ nhiệt độ ở các vùng của Hoa Kỳ cao hơn mức trung bình theo mùa trong 30 năm cho đến nửa đầu tháng 12. Triển vọng ấm hơn đã thúc đẩy tương lai khí đốt tự nhiên của Mỹ",
+      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
+      "link": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-01 07:00"
+    },
     {
       "id": "bxrmqo",
       "title": "Big Oil Turns Electricity Supplier to Big Tech",
@@ -77,17 +88,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-01 01:30"
-    },
-    {
-      "id": "1g9tj05",
-      "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
-      "title_vi": "Iraq đe dọa rời OPEC sau tranh chấp mới về hạn ngạch sản xuất dầu",
-      "summary_vi": "Reuters dẫn lời một số quan chức giấu tên hôm thứ Hai nói rằng Iraq đang xem xét đình chỉ tư cách thành viên OPEC, hoặc thậm chí cân nhắc việc rời khỏi nhóm hoàn toàn, gây ra bởi cuộc đụng độ mới với Ả Rập Saudi về việc xem xét năng lực sản xuất. Iraq muốn hạn ngạch của mình được tái lập ngay lập tức",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_hubrv8oomn.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-01 01:00"
     },
     {
       "id": "1jfiqwb",
@@ -420,6 +420,17 @@
       "published": "2026-11-30 13:00"
     },
     {
+      "id": "1qhirjq",
+      "title": "Gold and Silver Price Forecast: Metals Rebound as AI Stocks Recover",
+      "title_vi": "Dự báo giá vàng và bạc: Kim loại phục hồi khi cổ phiếu AI phục hồi",
+      "summary_vi": "Vàng và bạc kéo dài thời gian phục hồi, với các mức kháng cự quan trọng và báo cáo việc làm hôm thứ Sáu của Hoa Kỳ sẽ định hình bước đi tiếp theo.",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/10/gold-and-silver-precious-metals-02-1.jpg?width=1201",
+      "link": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-metals-rebound-as-ai-stocks-recover-1648362",
+      "source": "FXEmpire",
+      "category": "metal",
+      "published": "2026-11-30 12:02"
+    },
+    {
       "id": "1om945e",
       "title": "Gold poised for third monthly decline as focus shifts to U.S. jobs data",
       "title_vi": "Vàng sẵn sàng giảm tháng thứ ba khi trọng tâm chuyển sang dữ liệu việc làm của Mỹ",
@@ -539,17 +550,6 @@
       "source": "Yahoo",
       "category": "soft",
       "published": "2026-11-29 17:32"
-    },
-    {
-      "id": "1t4zp24",
-      "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-      "title_vi": "OPEC+ dự kiến ​​giữ sản lượng dầu không thay đổi khi chiến tranh Iran, rạn nứt công suất vẫn tồn tại",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/",
-      "source": "Reuters",
-      "category": "energy",
-      "published": "2026-11-29 15:28"
     }
   ]
 }

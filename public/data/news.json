@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-01 11:01",
+  "updated_at": "2026-12-01 12:01",
   "items": [
+    {
+      "id": "8hf4uk",
+      "title": "Rubber Prices Slip As Oil Falls And Rate Bets Rise",
+      "title_vi": "Giá cao su trượt dốc khi giá dầu giảm và tỷ giá đặt cược tăng",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://finimize.com/content/rubber-prices-slip-as-oil-falls-and-rate-bets-rise",
+      "source": "Finimize",
+      "category": "energy",
+      "published": "2026-12-01 09:02"
+    },
     {
       "id": "a0wqmn",
       "title": "Wheat rises on supply outlook; soybeans, corn firm",
@@ -231,6 +242,17 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-11-30 22:51"
+    },
+    {
+      "id": "hrnix7",
+      "title": "Gold faces further downside as the Fed makes a major policy mistake – Jay Hatfield",
+      "title_vi": "Vàng phải đối mặt với nhược điểm hơn nữa khi Fed mắc sai lầm lớn về chính sách - Jay Hatfield",
+      "summary_vi": "(Kitco News) - Giá vàng tiếp tục giữ mức hỗ trợ quan trọng trên 3.600 USD/ounce, nhưng thị trường có thể phải đối mặt với áp lực bán thêm khi Cục Dự trữ Liên bang tăng gấp đôi chính sách tiền tệ diều hâu của mình…",
+      "image": "https://images.kitco.com/img/extract_0_0_999_563,width_1200,enlarge,format_jpeg/icms/660edd4c-0a45-4dc1-8b92-4f830bc5375f.gif",
+      "link": "https://www.kitco.com/news/article/2026-11-30/gold-faces-further-downside-fed-makes-major-policy-mistake-jay-hatfield",
+      "source": "Kitco",
+      "category": "metal",
+      "published": "2026-11-30 22:50"
     },
     {
       "id": "z13sov",
@@ -528,28 +550,6 @@
       "source": "Wandile Sihlobo | Substack",
       "category": "agri",
       "published": "2026-11-30 10:00"
-    },
-    {
-      "id": "1lkfmgr",
-      "title": "Silver Price Forecast: Rebound Faces US Jobs Test as Yields Stay High",
-      "title_vi": "Dự báo giá bạc: Sự phục hồi phải đối mặt với thử nghiệm việc làm của Hoa Kỳ khi lợi suất vẫn ở mức cao",
-      "summary_vi": "Bạc phục hồi nhờ hỗ trợ dài hạn, nhưng đồng đô la vững chắc và báo cáo việc làm hôm thứ Sáu của Hoa Kỳ có thể kiểm tra sự phục hồi khi người mua tìm cách đòi lại mức 50 đô la.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/10/silver-precious-metal-price-chart-02-1-1.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rebound-faces-us-jobs-test-as-yields-stay-high-1648341",
-      "source": "FXEmpire",
-      "category": "metal",
-      "published": "2026-11-30 07:10"
-    },
-    {
-      "id": "pz8673",
-      "title": "How popular is the Iran War?",
-      "title_vi": "Chiến tranh Iran phổ biến đến mức nào?",
-      "summary_vi": "Xếp hạng phê duyệt của Silver Bulletin cho cuộc xung đột đang diễn ra.",
-      "image": "https://substackcdn.com/image/fetch/$s_!VBIa!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F494234cd-c97e-4ddb-8466-74979319dd65_1200x864.gif",
-      "link": "https://www.natesilver.net/p/iran-war-polls-popularity-approval",
-      "source": "Silver Bulletin",
-      "category": "metal",
-      "published": "2026-11-30 02:00"
     }
   ]
 }

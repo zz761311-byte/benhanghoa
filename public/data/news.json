@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-01 07:01",
+  "updated_at": "2026-12-01 08:01",
   "items": [
+    {
+      "id": "ml0r0g",
+      "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
+      "title_vi": "Các ngân hàng trung ương toàn cầu tăng lãi suất trong bối cảnh giá năng lượng cao",
+      "summary_vi": "Trở lại vào tháng 9, Cục Dự trữ Liên bang Hoa Kỳ đã công bố mức tăng lãi suất 0,25% lên phạm vi mục tiêu 3,75-4,00%, đánh dấu lần tăng lãi suất đầu tiên sau ba năm nhờ lạm phát gia tăng trong bối cảnh giá năng lượng cao. Nhìn chung, giá năng lượng của Hoa Kỳ đã tăng hơn 20% so với cùng kỳ năm ngoái trong tháng 9.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_udaivnrymt.jpg",
+      "link": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+      "source": "OilPrice",
+      "category": "macro",
+      "published": "2026-12-01 08:00"
+    },
     {
       "id": "53h4ug",
       "title": "El Niño Is Spoiling the Party for Natural Gas Bulls",
@@ -22,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-01 06:00"
+    },
+    {
+      "id": "1vao3p0",
+      "title": "Monthly Cotton Economic Newsletter: November 2026",
+      "title_vi": "Bản tin kinh tế bông hàng tháng: Tháng 11 năm 2026",
+      "summary_vi": "Biến động giá bông bị hạn chế, với hầu hết các mức chuẩn đều ổn định đến thấp hơn một chút.",
+      "image": "",
+      "link": "https://wwd.com/sourcing-journal/industry-news/cotton-market-update-november-2026-price-trends-and-outlook-1239462552/",
+      "source": "WWD",
+      "category": "soft",
+      "published": "2026-12-01 05:24"
     },
     {
       "id": "m4n9lj",
@@ -77,17 +99,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-01 02:00"
-    },
-    {
-      "id": "rmuknk",
-      "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
-      "title_vi": "Kế hoạch lưới điện quốc gia của Vương quốc Anh đầu tư 15,7 tỷ USD vào phân phối điện",
-      "summary_vi": "Lưới điện Quốc gia Vương quốc Anh có kế hoạch đầu tư 15,7 tỷ USD (12 tỷ bảng Anh) vào hoạt động kinh doanh phân phối điện vào năm 2033 để tăng cường và mở rộng kết nối mạng lưới điện cho hơn 20 triệu cư dân Vương quốc Anh. National Grid hôm thứ Hai đã công bố kế hoạch kinh doanh ED3 cho",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-11-30_rjwdpnn8m6.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-01 01:30"
     },
     {
       "id": "1jfiqwb",
@@ -539,17 +550,6 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "category": "energy",
       "published": "2026-11-29 18:07"
-    },
-    {
-      "id": "1t7uoq",
-      "title": "12 Countries Where Coffee Will Cost You – and Where It's Practically Free",
-      "title_vi": "12 quốc gia nơi cà phê sẽ khiến bạn phải trả phí – và nơi nó thực tế miễn phí",
-      "summary_vi": "Một ly cà phê cappuccino là một trong những cách dễ dàng nhất để so sánh chi phí sinh hoạt trên khắp thế giới. Chiếc cốc có kích thước gần như giống nhau ở mọi nơi, tuy nhiên giá có thể khác nhau gấp bốn lần. Hai bộ dữ liệu giá nổi tiếng, bảng xếp hạng thành phố của Numbeo và Visual Capitalist, cho thấy khoảng cách đó rộng đến mức nào. Không nơi nào cà phê miễn phí theo đúng nghĩa đen, vì vậy...",
-      "image": "https://s.yimg.com/lo/mysterio/api/eb424ed6747e5c24ffa2ddabf2fe9065b790053f676975680ca11d2913ddfb84/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftravelbinger_873%2F63c0ff96bf6291976883483630052172.jpg",
-      "link": "https://travel.yahoo.com/general/articles/12-countries-where-coffee-cost-103200505.html",
-      "source": "Yahoo",
-      "category": "soft",
-      "published": "2026-11-29 17:32"
     }
   ]
 }

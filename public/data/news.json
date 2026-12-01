@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-01 09:01",
+  "updated_at": "2026-12-01 10:01",
   "items": [
+    {
+      "id": "a0wqmn",
+      "title": "Wheat rises on supply outlook; soybeans, corn firm",
+      "title_vi": "Lúa mì tăng do triển vọng nguồn cung; đậu nành, hãng ngô",
+      "summary_vi": "Lúa mì Chicago phục hồi trở lại vào thứ Ba, do kỳ vọng về sản lượng thấp hơn ở các nhà sản xuất hàng đầu là Nga và Ấn Độ đã nâng giá, tập trung vào các chuyến hàng từ Biển Đen, vốn vẫn bị hạn chế do cuộc chiến Nga-Ukraine. Đậu nành tăng khi các khách hàng nhà nước Trung Quốc mua gần 1 triệu tấn lúa mì Mỹ…",
+      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
+      "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C034:0-wheat-rises-on-supply-outlook-soybeans-corn-firm/",
+      "source": "TradingView",
+      "category": "agri",
+      "published": "2026-12-01 08:33"
+    },
     {
       "id": "ml0r0g",
       "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
@@ -539,17 +550,6 @@
       "source": "Silver Bulletin",
       "category": "metal",
       "published": "2026-11-30 02:00"
-    },
-    {
-      "id": "1p3hpd8",
-      "title": "Next Weather: WBZ morning forecast for November 29, 2026",
-      "title_vi": "Tiếp theo Thời tiết: Dự báo thời tiết buổi sáng WBZ ngày 29/11/2026",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.cbsnews.com/boston/video/next-weather-wbz-morning-forecast-for-november-29-2026/",
-      "source": "CBS News",
-      "category": "soft",
-      "published": "2026-11-29 22:49"
     }
   ]
 }

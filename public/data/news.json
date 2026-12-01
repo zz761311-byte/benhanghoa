@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-01 15:01",
+  "updated_at": "2026-12-01 16:01",
   "items": [
+    {
+      "id": "1vtj81y",
+      "title": "Asia’s Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound",
+      "title_vi": "Nhập khẩu dầu thô của châu Á đạt mức cao kỷ lục khi xuất khẩu từ Trung Đông phục hồi",
+      "summary_vi": "Nhập khẩu dầu thô bằng đường biển của châu Á đã đạt mức cao kỷ lục 28,40 triệu thùng/ngày trong tháng trước, do các chuyến hàng từ Trung Đông phục hồi, dữ liệu từ Kpler được trích dẫn bởi Clyde Russell của Reuters cho thấy. Tổng số tháng 11 năm 2026 tăng từ 26,84 triệu thùng hàng ngày trong tháng 10 và năm 2026.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-01_r6qbzsyecl.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Asias-Crude-Oil-Imports-Hit-Record-High-as-Middle-Eastern-Shipments-Rebound.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-01 15:45"
+    },
     {
       "id": "w6boel",
       "title": "Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas",
@@ -176,17 +187,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-01 04:00"
-    },
-    {
-      "id": "1qy4oqq",
-      "title": "How Baghdad Just Killed Kurdistan’s Oil Dream -- And Why Trump Allowed It",
-      "title_vi": "Baghdad đã giết chết giấc mơ dầu mỏ của người Kurd như thế nào - Và tại sao Trump lại cho phép điều đó",
-      "summary_vi": "Kể từ ngày 23 tháng 4 năm 2013, Chính phủ Liên bang Iraq (FGI), có trụ sở tại Baghdad, đã quyết tâm loại bỏ những dấu tích độc lập cuối cùng khỏi Chính quyền khu vực người Kurd bán tự trị (KRG) tập trung ở Erbil, trước khi đưa nó vào phần còn lại của đất nước như chỉ",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_a2dkizxi8s.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/How-Baghdad-Just-Killed-Kurdistans-Oil-Dream-And-Why-Trump-Allowed-It.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-01 03:00"
     },
     {
       "id": "un7hb3",
@@ -453,6 +453,17 @@
       "published": "2026-11-30 20:08"
     },
     {
+      "id": "1wul1gd",
+      "title": "How High Are Gas Prices Where You Live?",
+      "title_vi": "Giá xăng ở nơi bạn sống cao đến mức nào?",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.nytimes.com/interactive/2026/business/energy-environment/gas-prices-map-iran-war-oil.html",
+      "source": "The New York Times",
+      "category": "energy",
+      "published": "2026-11-30 18:21"
+    },
+    {
       "id": "831172",
       "title": "IGC raises 2026/27 global grain production forecast by 1 million tonnes as wheat, barley gains offset corn cuts",
       "title_vi": "IGC tăng dự báo sản lượng ngũ cốc toàn cầu niên vụ 2026/27 thêm 1 triệu tấn do lúa mì, lúa mạch tăng bù đắp cho việc cắt giảm ngô",
@@ -539,17 +550,6 @@
       "source": "Reuters",
       "category": "agri",
       "published": "2026-11-30 13:20"
-    },
-    {
-      "id": "1dfl3zz",
-      "title": "Natural Gas and Oil Forecast: OPEC+ Delays 2027 Call to June, Can Brent Clear $92.88?",
-      "title_vi": "Dự báo về khí đốt tự nhiên và dầu: OPEC + trì hoãn cuộc gọi năm 2027 đến tháng 6, Brent có thể đạt 92,88 USD không?",
-      "summary_vi": "Dự báo về khí đốt tự nhiên và dầu mỏ: OPEC+ trì hoãn quyết định về sản lượng năm 2027 đến tháng 6, trong khi giá dầu Brent hướng đến mức 92,88 USD, giá dầu WTI duy trì ở mức 82,62 USD và giá khí đốt tự nhiên kiểm tra mức hỗ trợ 3,41 USD.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/10/Main-Images-5.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-opec-delays-2027-call-to-june-can-brent-clear-92-88-1648373",
-      "source": "FXEmpire",
-      "category": "energy",
-      "published": "2026-11-30 13:05"
     }
   ]
 }

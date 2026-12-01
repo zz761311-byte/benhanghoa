@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 12:01",
+  "updated_at": "2026-12-01 13:01",
   "items": [
     {
       "id": "8hf4uk",
@@ -11,6 +11,17 @@
       "source": "Finimize",
       "category": "energy",
       "published": "2026-12-01 09:02"
+    },
+    {
+      "id": "592nvu",
+      "title": "Gold Slips on Stronger Dollar, Hawkish Fed Expectations",
+      "title_vi": "Vàng trượt giá do đồng đô la mạnh hơn, kỳ vọng diều hâu của Fed",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a",
+      "source": "WSJ",
+      "category": "metal",
+      "published": "2026-12-01 08:34"
     },
     {
       "id": "a0wqmn",
@@ -528,17 +539,6 @@
       "source": "The Guardian",
       "category": "metal",
       "published": "2026-11-30 11:14"
-    },
-    {
-      "id": "1xy81in",
-      "title": "Gold heads for third monthly drop on higher dollar, rate-hike bets",
-      "title_vi": "Vàng hướng tới tháng giảm thứ ba do đồng đô la tăng cao và đặt cược tăng lãi suất",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/world/india/gold-poised-third-monthly-decline-focus-shifts-us-jobs-data-2026-11-30/",
-      "source": "Reuters",
-      "category": "metal",
-      "published": "2026-11-30 10:50"
     },
     {
       "id": "fm9dw0",

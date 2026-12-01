@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-01 16:01",
+  "updated_at": "2026-12-01 17:01",
   "items": [
+    {
+      "id": "mqcjme",
+      "title": "Rystad Warns of Massive 5 Million Bpd Oil Glut in 2027",
+      "title_vi": "Rystad cảnh báo dư thừa dầu khổng lồ 5 triệu thùng/ngày vào năm 2027",
+      "summary_vi": "Theo công ty tư vấn Rystad Energy, thị trường dầu mỏ phải đối mặt với tình trạng dư thừa đáng kể vào năm tới đến mức nhóm OPEC+ có thể sẽ phải cắt giảm nguồn cung chung. Nguồn cung tăng từ Trung Đông và từ châu Mỹ trong bối cảnh nhu cầu giảm do giá cao trong năm nay có thể thúc đẩy",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-01_wrzzci9ihg.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Rystad-Warns-of-Massive-5-Million-Bpd-Oil-Glut-in-2027.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-01 17:00"
+    },
+    {
+      "id": "rp8in3",
+      "title": "Gold slides for 3rd straight month amid strong dollar, Fed rate-hike expectations",
+      "title_vi": "Vàng trượt tháng thứ 3 liên tiếp do đồng USD mạnh và kỳ vọng Fed tăng lãi suất",
+      "summary_vi": "Vàng giảm 6,44% trong tháng 11 xuống còn 3.625 USD/ounce sau khi tháng 9 và tháng 10 giảm, trong khi bạc cũng giảm tháng thứ ba liên tiếp | Anadolu",
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/01/thumbs_b_c_457987dbe86f6ebc84e5a9323851bdb4.jpg",
+      "link": "https://www.aa.com.tr/en/economy/gold-slides-for-3rd-straight-month-amid-strong-dollar-fed-rate-hike-expectations/4143692",
+      "source": "Anadolu Ajansı",
+      "category": "metal",
+      "published": "2026-12-01 16:07"
+    },
     {
       "id": "1vtj81y",
       "title": "Asia’s Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound",
@@ -11,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-01 15:45"
+    },
+    {
+      "id": "2uk77l",
+      "title": "Platinum and Palladium Price Forecast: Strong Dollar Caps Rebound",
+      "title_vi": "Dự báo giá bạch kim và Palladium: Sự phục hồi mạnh mẽ của giới hạn đô la",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR1llaVZKZWhQR2I5OHZ1Vy1kY21BbFlvXzRMZTB4VnQ2Q0ZiRjFfNk0ySVpsYUpEdnhyODR1NzM1Z1VIZ3VtRXFyQjNfMWlsRWg1N3FmdGFGSDdmT3A1ZmFZY0drODV3Qk51WU5XZldiQmxGaUZUV2szRUpscGFaLXBJR3p1ak0xSkVQMTllMGo3N19VWG9JTEx3Rzl1N09tU09GYVE5a0Z2YndVdHdSQnk4WWpQQQ?oc=5",
+      "source": "FXEmpire",
+      "category": "metal",
+      "published": "2026-12-01 14:52"
     },
     {
       "id": "w6boel",
@@ -77,6 +110,28 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-01 13:00"
+    },
+    {
+      "id": "1jwtgq4",
+      "title": "NZXT C1200 Platinum Review: Efficient and Quiet",
+      "title_vi": "Đánh giá NZXT C1200 Platinum: Hiệu quả và Yên tĩnh",
+      "summary_vi": "NZXT C1200 Platinum hoạt động hiệu quả ở mức khoảng 600 watt và vẫn hoạt động yên tĩnh khi tải. Tuy nhiên, bộ nguồn 1200 watt này chỉ có một đầu nối 12V-2x6.",
+      "image": "https://www.igorslab.de/wp-content/uploads/2026/11/PSU-Teaser-Top.jpg",
+      "link": "https://www.igorslab.de/en/nzxt-c1200-platinum-atx-3-1-power-supply-review-1200-watts-power-users-sensitive-ears/",
+      "source": "igor´sLAB",
+      "category": "metal",
+      "published": "2026-12-01 11:30"
+    },
+    {
+      "id": "nxaw2c",
+      "title": "Crops Analysis | Cotton futures hold firm amid pressure in grains",
+      "title_vi": "Phân tích cây trồng | Giá bông kỳ hạn giữ vững trong bối cảnh áp lực từ ngũ cốc",
+      "summary_vi": "Ngày 30 tháng 11 năm 2026",
+      "image": "https://assets.farmjournal.com/dims4/default/2377821/2147483647/strip/true/crop/840x473+0+64/resize/1440x810!/quality/90/?url=https%3A%2F%2Ffj-corp-pub.s3.us-east-2.amazonaws.com%2Fs3fs-public%2F2021-05%2FCrops%20Analysis%20-%20Pro%20Farmer.jpg",
+      "link": "https://www.profarmer.com/pro-farmer-max/crops-analysis/crops-analysis-cotton-futures-hold-firm-amid-pressure-grains",
+      "source": "Pro Farmer",
+      "category": "agri",
+      "published": "2026-12-01 10:06"
     },
     {
       "id": "8hf4uk",
@@ -167,6 +222,17 @@
       "published": "2026-12-01 05:24"
     },
     {
+      "id": "1q1en27",
+      "title": "Iran War Upends IEA’s Oil Market Outlook as Global Supply and Demand to Contract in 2026",
+      "title_vi": "Chiến tranh Iran làm đảo lộn triển vọng thị trường dầu mỏ của IEA khi cung và cầu toàn cầu giảm vào năm 2026",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPak5XcGxWUXBlNVhTbFd3RkFvM2dzMUdvcm84a3Nzc2hxLVJYMU1zOHBsYlY0eV90Z2NlY0xDajNSdUxweFJ6WVprRjNzOHVrT0cwbXM0LUZvRHRmdF9VMEN0NUZpZ1VjYjFNeEdiSHZ1SHpyZ2otTVhyLXVsb09yVm1NUUhQM2dMMUNkQjFCalh1a2Y3bjlqX1ZNOHFVRDM5Ylh2clBwd0JmTUFtcmZUeUUyRnhsRXNjeUE?oc=5",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-01 05:06"
+    },
+    {
       "id": "m4n9lj",
       "title": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You&#039;ll Pay for It",
       "title_vi": "Nông dân trồng ngô muốn có thêm Ethanol trong khí đốt của bạn. Các nhà lọc dầu nói rằng bạn sẽ phải trả tiền cho nó",
@@ -176,17 +242,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-01 05:00"
-    },
-    {
-      "id": "14jpcq1",
-      "title": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman",
-      "title_vi": "Houthis gửi đề xuất hòa bình mới tới Ả Rập Saudi thông qua Oman",
-      "summary_vi": "Các cuộc tấn công bằng tên lửa đạn đạo và máy bay không người lái của Houthi mới vào các thành phố và lãnh thổ của Saudi đã diễn ra ác liệt trong nhiều tháng, dẫn đến tổn thất đáng kể về máu và tài sản cho người Saudi, cũng như chính phủ được Riyadh hậu thuẫn ở Yemen đấu tranh để duy trì lãnh thổ. Vào thứ Hai, một nhóm Houthi",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_07njvrn2yi.jpg",
-      "link": "https://oilprice.com/Geopolitics/Middle-East/Houthis-Submit-New-Peace-Proposal-to-Saudi-Arabia-Through-Oman.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-01 04:00"
     },
     {
       "id": "un7hb3",
@@ -495,61 +550,6 @@
       "source": "ICIS",
       "category": "macro",
       "published": "2026-11-30 16:29"
-    },
-    {
-      "id": "1c8le37",
-      "title": "Copper Futures price prediction: Sideways movement likely as immediate resistance limits upside",
-      "title_vi": "Dự đoán giá đồng kỳ hạn: Có khả năng chuyển động đi ngang do mức kháng cự ngay lập tức hạn chế khả năng tăng giá",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://tradersunion.com/news/commodities/show/4466912-copper-futures-down-0-45percent-at/",
-      "source": "Traders Union",
-      "category": "metal",
-      "published": "2026-11-30 16:25"
-    },
-    {
-      "id": "ykux8s",
-      "title": "U.S. crude oil posts biggest monthly loss since March 2020",
-      "title_vi": "Dầu thô Mỹ ghi nhận mức giảm hàng tháng lớn nhất kể từ tháng 3 năm 2020",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Ed0lSVFh4Q21ZQ2xQVW5KWkdYcGVPaFNCSkdySWRHZk04SGNJY1V2VFhOMjh3LXVZREJmQjNZRVh4ZnZDd0w1OEpnUVkwUnNMaG8yS082THpWSjZEcm00Mk5WU3lDaUV0YUxhVlVZZVZHY0Q4aWk0M3d0Y9IBgAFBVV95cUxNYnFuOUJRYmQ0SWYyc0NydlN6S0NsUGt1ZmVoNUdOc2FtQzRzSWFfYjM1SDc2cTk2U2tFUC0yYi1HTm5IUnB3YWoyUDlzdGNfVGZnWGJIRXRUUW9RM1hJdkxza3M4bEdESnlGdzM5eS01anJRVWdqMWROZTdIUU9TZA?oc=5",
-      "source": "CNBC",
-      "category": "energy",
-      "published": "2026-11-30 16:24"
-    },
-    {
-      "id": "6kaysg",
-      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-      "title_vi": "Giá dầu chuẩn bị giảm hàng tháng đầu tiên kể từ tháng 6 khi rạn nứt xuất hiện tại cuộc họp OPEC+",
-      "summary_vi": "Brent và WTI tăng cao hơn vào thứ Hai nhưng đang trên đà giảm khoảng 20% ​​trong tháng 11, chấm dứt chuỗi tăng hàng tháng kéo dài 4 tháng.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108560543-1796022840625-gettyimages-2301068668-cfoto-oilstora261022_npI2v.jpeg?v=1796024071&w=1920&h=1080",
-      "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-      "source": "CNBC",
-      "category": "energy",
-      "published": "2026-11-30 16:24"
-    },
-    {
-      "id": "1qxjnp7",
-      "title": "African Currencies Find Support In Commodity Gains Amid Dollar Strength, Tariff Rhetoric",
-      "title_vi": "Tiền tệ châu Phi tìm thấy sự hỗ trợ khi hàng hóa tăng giá trong bối cảnh đồng đô la mạnh lên, lời hùng biện về thuế quan",
-      "summary_vi": "Các loại tiền tệ được giao dịch hàng đầu và có giá trị cao nhất ở Châu Phi đã khép lại tuần giao dịch cuối cùng của tháng 11 với các quỹ đạo rất khác nhau, bị kẹt giữa",
-      "image": "https://dmarketforces.com/wp-content/uploads/2026/11/African-Currencies-Find-Support-in-Commodity-Gains-Amid-Dollar-Strength-Tariff-Rhetoric.jpg",
-      "link": "https://dmarketforces.com/african-currencies-find-support-in-commodity-gains-amid-dollar-strength-tariff-rhetoric/",
-      "source": "MarketForces Africa",
-      "category": "macro",
-      "published": "2026-11-30 14:21"
-    },
-    {
-      "id": "um1xgt",
-      "title": "EU wheat stocks to fall to 6-year low on export and feed demand, Expana says",
-      "title_vi": "Expana cho biết dự trữ lúa mì của EU giảm xuống mức thấp nhất 6 năm do nhu cầu xuất khẩu và thức ăn chăn nuôi",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/business/energy/eu-wheat-stocks-fall-6-year-low-export-feed-demand-expana-says-2026-11-30/",
-      "source": "Reuters",
-      "category": "agri",
-      "published": "2026-11-30 13:20"
     }
   ]
 }

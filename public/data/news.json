@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-01 19:01",
+  "updated_at": "2026-12-01 20:01",
   "items": [
+    {
+      "id": "5c6odx",
+      "title": "Dangote Weighs New York Listing for Africa’s Biggest Refinery",
+      "title_vi": "Dangote cân nhắc việc niêm yết nhà máy lọc dầu lớn nhất châu Phi tại New York",
+      "summary_vi": "Aliko Dangote, chủ sở hữu đa số của Nhà máy lọc dầu và hóa dầu Dangote, đang xem xét việc niêm yết thứ cấp nhà máy lọc dầu lớn nhất châu Phi tại Hoa Kỳ trong vòng ba năm, sau khi ra mắt trên thị trường Nigeria vào thứ Ba sau đợt IPO lớn nhất từ ​​​​trước đến nay ở châu Phi. Dangote, cái gì",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-01_jmvezzhvcd.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Weighs-New-York-Listing-for-Africas-Biggest-Refinery.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-01 19:30"
+    },
+    {
+      "id": "1csb85n",
+      "title": "How Corn, Soybean, and Wheat Farmers Stayed Profitable in Lean Years",
+      "title_vi": "Làm thế nào nông dân trồng ngô, đậu nành và lúa mì duy trì được lợi nhuận trong những năm nạc",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.agriculture.com/how-corn-soybean-and-wheat-farmers-stayed-profitable-in-lean-years-7023254-12280670",
+      "source": "Successful Farming",
+      "category": "agri",
+      "published": "2026-12-01 19:00"
+    },
     {
       "id": "15hgazx",
       "title": "Wheat rises on lower supply outlook; soybeans, corn firm",
@@ -22,6 +44,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-01 18:15"
+    },
+    {
+      "id": "3o1zgj",
+      "title": "Indiana’s gas taxes poised to resume Saturday at 62.5 cents a gallon",
+      "title_vi": "Thuế xăng của Indiana sẵn sàng tiếp tục vào thứ Bảy ở mức 62,5 xu một gallon",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://indianacapitalchronicle.com/2026/12/01/indianas-gas-tax-expected-to-resume-saturday/",
+      "source": "Indiana Capital Chronicle",
+      "category": "energy",
+      "published": "2026-12-01 17:04"
     },
     {
       "id": "mqcjme",
@@ -222,17 +255,6 @@
       "published": "2026-12-01 07:00"
     },
     {
-      "id": "bxrmqo",
-      "title": "Big Oil Turns Electricity Supplier to Big Tech",
-      "title_vi": "Big Oil biến nhà cung cấp điện thành Big Tech",
-      "summary_vi": "Cách đây vài năm, các công ty lớn của Big Oil quyết định tham gia xu hướng chuyển đổi năng lượng và đa dạng hóa, sự lựa chọn hiển nhiên là điện. Lúc đó nó không hoạt động. Các hoạt động kinh doanh năng lượng mặt trời và gió, mạng lưới sạc xe điện và các dự án kinh doanh pin của Big Oil không mang lại nhiều tiền như mong đợi. Nhưng el",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_a29exs7ljy.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/Big-Oil-Turns-Electricity-Supplier-to-Big-Tech.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-01 06:00"
-    },
-    {
       "id": "x0k0ti",
       "title": "US Crude Output to Fall Next Decade on Sub-$70 Brent Price Forecast, EIA Says",
       "title_vi": "EIA cho biết sản lượng dầu thô của Mỹ sẽ giảm trong thập kỷ tới do dự báo giá dầu Brent dưới 70 USD",
@@ -264,6 +286,17 @@
       "source": "EnergyNow.com",
       "category": "energy",
       "published": "2026-12-01 05:06"
+    },
+    {
+      "id": "pz8673",
+      "title": "How popular is the Iran War?",
+      "title_vi": "Chiến tranh Iran phổ biến đến mức nào?",
+      "summary_vi": "Xếp hạng phê duyệt của Silver Bulletin cho cuộc xung đột đang diễn ra.",
+      "image": "https://substackcdn.com/image/fetch/$s_!VBIa!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F494234cd-c97e-4ddb-8466-74979319dd65_1200x864.gif",
+      "link": "https://www.natesilver.net/p/iran-war-polls-popularity-approval",
+      "source": "Silver Bulletin",
+      "category": "metal",
+      "published": "2026-12-01 02:57"
     },
     {
       "id": "un7hb3",
@@ -517,39 +550,6 @@
       "source": "EnergyNow.com",
       "category": "energy",
       "published": "2026-11-30 20:12"
-    },
-    {
-      "id": "1pfzo9a",
-      "title": "Robusta Gains as Roasters Buy Dip and Farmers Hold Back Supply",
-      "title_vi": "Robusta tăng khi các nhà rang xay mua giá thấp và nông dân giữ lại nguồn cung",
-      "summary_vi": "Giá cà phê Robusta kỳ hạn tăng hôm thứ Hai do giá sụt giảm thúc đẩy hoạt động mua vào từ các nhà rang xay và giảm lượng bán ra từ nông dân ở nước trồng cà phê hàng đầu Việt Nam.",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iv5uFQ_X5zU8/v1/1200x800.jpg",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-30/robusta-gains-as-roasters-buy-dip-and-farmers-hold-back-supply",
-      "source": "Bloomberg.com",
-      "category": "soft",
-      "published": "2026-11-30 20:08"
-    },
-    {
-      "id": "1wul1gd",
-      "title": "How High Are Gas Prices Where You Live?",
-      "title_vi": "Giá xăng ở nơi bạn sống cao đến mức nào?",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.nytimes.com/interactive/2026/business/energy-environment/gas-prices-map-iran-war-oil.html",
-      "source": "The New York Times",
-      "category": "energy",
-      "published": "2026-11-30 18:21"
-    },
-    {
-      "id": "831172",
-      "title": "IGC raises 2026/27 global grain production forecast by 1 million tonnes as wheat, barley gains offset corn cuts",
-      "title_vi": "IGC tăng dự báo sản lượng ngũ cốc toàn cầu niên vụ 2026/27 thêm 1 triệu tấn do lúa mì, lúa mạch tăng bù đắp cho việc cắt giảm ngô",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdEdSclJkUE9nRVdQSlFNVEt0QWVhdXB0M21KQi1tYlNIbW00R2hxT3FJV2RpSWVCNHg0SE5ON2hUcG4tOGFORUs5dXRReXFGbXBWU1FYaXROWlhhemt6NmZzQnNPV3RmQWFpSU90Tm5yLTRXYl96NFc0QU91TVhqdUozT1BsRUlQYU9mUXdHaVBST3VjSE5sS0poeGxWVG84M1ptVkVlX05sVDdUeHpYQU5EZTRpdTZHTWtsT3Y1aDR6aWFkdG5rR29BdndyaE5kZG1JV2NpdVRNb0Z2RnZMR1F3?oc=5",
-      "source": "Fastmarkets",
-      "category": "agri",
-      "published": "2026-11-30 16:53"
     }
   ]
 }

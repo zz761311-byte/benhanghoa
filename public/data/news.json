@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-02 07:01",
+  "updated_at": "2026-12-02 08:01",
   "items": [
+    {
+      "id": "suq65p",
+      "title": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
+      "title_vi": "Canh bạc LNG trị giá 51 tỷ USD của Argentina là sự đặt cược vào nhu cầu châu Á",
+      "summary_vi": "YPF của Argentina trong tuần này đã công bố quyết định tiến tới dự án xuất khẩu khí đốt tự nhiên hóa lỏng trị giá hơn 50 tỷ USD và sản xuất 12 triệu tấn LNG hàng năm. Quyết định này được đưa ra trong bối cảnh nguồn cung khí đốt hóa lỏng toàn cầu tiếp tục bị siết chặt do chiến tranh thế giới thứ nhất.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-01_a4cmiqn7ur.jpg",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Argentinas-51-Billion-LNG-Gamble-Is-a-Bet-on-Asian-Demand.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-02 08:00"
+    },
     {
       "id": "m88g52",
       "title": "LNG Glut Is Coming, But Not For A Few Years",
@@ -154,17 +165,6 @@
       "source": "Deloitte",
       "category": "energy",
       "published": "2026-12-02 02:09"
-    },
-    {
-      "id": "1pknk7n",
-      "title": "Armenia’s Constitutional Battle Threatens Landmark Peace Deal With Azerbaijan",
-      "title_vi": "Trận chiến hiến pháp của Armenia đe dọa thỏa thuận hòa bình mang tính bước ngoặt với Azerbaijan",
-      "summary_vi": "Một cuộc chiến phê chuẩn gay gắt đang diễn ra ở Armenia trước nỗ lực của Thủ tướng Nikol Pashinyan trong việc thông qua hiến pháp mới và hoàn tất thỏa thuận hòa bình với Azerbaijan. Pashinyan đã công bố bản dự thảo hiến pháp mới vào ngày 23 tháng 11. Kể từ đó, tài liệu này đã phải đối mặt với nhiều làn sóng phản đối.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_cbnrtx2hoy.jpg",
-      "link": "https://oilprice.com/Geopolitics/Asia/Armenias-Constitutional-Battle-Threatens-Landmark-Peace-Deal-With-Azerbaijan.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-02 02:00"
     },
     {
       "id": "4ce91z",
@@ -486,6 +486,17 @@
       "published": "2026-12-01 13:08"
     },
     {
+      "id": "12x25dq",
+      "title": "Gold declines as firm dollar weighs on sentiment; U.S. jobs data in focus",
+      "title_vi": "Vàng giảm khi đồng đô la vững gây áp lực lên tâm lý; Dữ liệu việc làm của Hoa Kỳ đang được chú ý",
+      "summary_vi": "Giá vàng giảm vào thứ Ba do đồng đô la mạnh hơn và kỳ vọng về lãi suất cao hơn trong thời gian dài hơn đã làm giảm nhu cầu.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108148456-1747795158937-gettyimages-2212003790-AFP_43V84AJ.jpeg?v=1796093676&w=1920&h=1080",
+      "link": "https://www.cnbc.com/2026/12/01/gold-prices-metal-federal-reserve-dollar.html",
+      "source": "CNBC",
+      "category": "metal",
+      "published": "2026-12-01 11:55"
+    },
+    {
       "id": "1jwtgq4",
       "title": "NZXT C1200 Platinum Review: Efficient and Quiet",
       "title_vi": "Đánh giá NZXT C1200 Platinum: Hiệu quả và Yên tĩnh",
@@ -539,17 +550,6 @@
       "source": "Kitco",
       "category": "metal",
       "published": "2026-12-01 06:46"
-    },
-    {
-      "id": "8av2ys",
-      "title": "Sugary drinks and little teeth: What five decades of research tell us - News-Medical",
-      "title_vi": "Đồ uống có đường và hàm răng nhỏ: 5 thập kỷ nghiên cứu cho chúng ta biết điều gì - Tin tức-Medical",
-      "summary_vi": "Một đánh giá có hệ thống gồm 75 nghiên cứu trên 31 quốc gia cho thấy mức tiêu thụ đồ uống có đường cao hơn dẫn đến tỷ lệ sâu răng được điều chỉnh cao hơn 58% ở trẻ em từ 2 đến 5 tuổi. Tuy nhiên, độ chắc chắn rất thấp của bằng chứng và sự điều chỉnh không đầy đủ đối với các loại đường trong chế độ ăn uống khác đã ngăn cản các nhà nghiên cứu xác lập.",
-      "image": "https://www.news-medical.net/images/news/ImageForNews_853024_17960809145276767.jpg",
-      "link": "https://www.news-medical.net/news/20261130/Sugary-drinks-and-little-teeth-What-five-decades-of-research-tell-us.aspx",
-      "source": "News-Medical",
-      "category": "soft",
-      "published": "2026-12-01 06:24"
     }
   ]
 }

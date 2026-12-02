@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-02 19:01",
+  "updated_at": "2026-12-02 20:01",
   "items": [
+    {
+      "id": "uysrgv",
+      "title": "Iran Is Beating the U.S. Blockade With Trucks, LPG and Ship Swaps",
+      "title_vi": "Iran đang đánh bại sự phong tỏa của Mỹ bằng xe tải, LPG và hoán đổi tàu",
+      "summary_vi": "Trong khi lệnh phong tỏa của Mỹ ở Vịnh Ô-man ngăn cản Iran xuất khẩu dầu thô trên các tàu chở dầu lớn, Cộng hòa Hồi giáo này vẫn đang vận chuyển nhiên liệu và hóa dầu qua các tuyến đường bộ và đường biển bỏ qua lệnh phong tỏa, tờ Wall Street Journal đưa tin, trích dẫn dữ liệu theo dõi tàu và",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-02_qytmfigcdc.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Is-Beating-the-US-Blockade-With-Trucks-LPG-and-Ship-Swaps.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-02 19:30"
+    },
     {
       "id": "1a8vw9n",
       "title": "The EU’s Russian LNG Import Bill Hits $11 Billion Ahead of Ban",
@@ -134,17 +145,6 @@
       "published": "2026-12-02 07:00"
     },
     {
-      "id": "1oe7v1d",
-      "title": "Ford to End German Carmaking: “The Most Expensive Place to Build a Car”",
-      "title_vi": "Ford chấm dứt sản xuất ô tô ở Đức: “Nơi đắt nhất để sản xuất ô tô”",
-      "summary_vi": "Ford Motor Company (NYSE: F) sắp kết thúc gần một thế kỷ sản xuất ô tô ở Đức, giáng một đòn mạnh nữa vào nền kinh tế lớn nhất châu Âu khi ngành công nghiệp ô tô của nước này đang phải vật lộn với chi phí sản xuất tăng vọt, sự cạnh tranh ngày càng gay gắt của Trung Quốc và quá trình chuyển đổi tốn kém sang xe điện.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-01_i0fjdamnse.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/Ford-to-End-German-Carmaking-The-Most-Expensive-Place-to-Build-a-Car.html",
-      "source": "OilPrice",
-      "category": "macro",
-      "published": "2026-12-02 06:00"
-    },
-    {
       "id": "1yn44up",
       "title": "US Gas Prices Slip Below $3.50 a Gallon as Oil Retreats and Winter Demand Cools",
       "title_vi": "Giá xăng ở Mỹ giảm xuống dưới 3,50 USD/gallon khi dầu giảm và nhu cầu mùa đông nguội đi",
@@ -209,6 +209,17 @@
       "source": "WSJ",
       "category": "energy",
       "published": "2026-12-02 03:30"
+    },
+    {
+      "id": "1nhsrb1",
+      "title": "USDA surprises bring bullish grain markets",
+      "title_vi": "Những bất ngờ của USDA mang lại thị trường ngũ cốc tăng giá",
+      "summary_vi": "Bởi Doug Tenney, Leist Mercantile Vài ngày trước, trong một buổi sáng lái xe đi làm, tôi thấy một tiếng thở dài kỳ lạ nhất",
+      "image": "https://ocj.com/wp-content/uploads/2026/12/USDA-surprises-bring-bullish-grain-markets-ready.png",
+      "link": "https://ocj.com/2026/12/usda-surprises-bring-bullish-grain-markets/",
+      "source": "Ohio's Country Journal",
+      "category": "agri",
+      "published": "2026-12-02 03:20"
     },
     {
       "id": "1df7edy",
@@ -539,17 +550,6 @@
       "source": "FXStreet",
       "category": "metal",
       "published": "2026-12-01 14:30"
-    },
-    {
-      "id": "1y0ndqp",
-      "title": "Australia raises its wheat production forecast by 2 million tons",
-      "title_vi": "Úc tăng dự báo sản lượng lúa mì thêm 2 triệu tấn",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/business/energy/australia-raises-its-wheat-production-forecast-by-2-million-tons-2026-12-01/",
-      "source": "Reuters",
-      "category": "agri",
-      "published": "2026-12-01 14:09"
     }
   ]
 }

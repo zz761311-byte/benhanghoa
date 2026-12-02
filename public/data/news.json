@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 18:01",
+  "updated_at": "2026-12-02 19:01",
   "items": [
     {
       "id": "1a8vw9n",
@@ -22,6 +22,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-02 17:20"
+    },
+    {
+      "id": "1kwd9r0",
+      "title": "Gold Recovers from Early Losses as Markets Price In Further Federal Reserve Rate Increases",
+      "title_vi": "Vàng phục hồi sau những khoản lỗ ban đầu khi giá thị trường tiếp tục tăng lãi suất của Cục Dự trữ Liên bang",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://uk.finance.yahoo.com/news/gold-recovers-early-losses-markets-101843304.html",
+      "source": "Yahoo Finance UK",
+      "category": "metal",
+      "published": "2026-12-02 17:18"
     },
     {
       "id": "15uuqdi",
@@ -539,17 +550,6 @@
       "source": "Reuters",
       "category": "agri",
       "published": "2026-12-01 14:09"
-    },
-    {
-      "id": "1bmtml1",
-      "title": "US exchange copper stocks top 1 million tons",
-      "title_vi": "Dự trữ đồng trên sàn giao dịch Mỹ lên tới 1 triệu tấn",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/business/energy/us-exchange-copper-stocks-top-1-million-tons-2026-12-01/",
-      "source": "Reuters",
-      "category": "metal",
-      "published": "2026-12-01 14:08"
     }
   ]
 }

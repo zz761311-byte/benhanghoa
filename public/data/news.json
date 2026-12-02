@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 08:01",
+  "updated_at": "2026-12-02 09:01",
   "items": [
     {
       "id": "suq65p",
@@ -44,6 +44,17 @@
       "source": "BigGo Finance",
       "category": "energy",
       "published": "2026-12-02 05:35"
+    },
+    {
+      "id": "1aul471",
+      "title": "Regional Demand Dynamics Pull Physical Gas Prices in Diverging Directions",
+      "title_vi": "Động lực nhu cầu khu vực kéo giá khí đốt vật chất theo các hướng khác nhau",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://naturalgasintel.com/news/regional-demand-dynamics-pull-physical-gas-prices-in-diverging-directions/",
+      "source": "Natural Gas Intelligence",
+      "category": "energy",
+      "published": "2026-12-02 05:27"
     },
     {
       "id": "pachl1",
@@ -539,17 +550,6 @@
       "source": "WSJ",
       "category": "metal",
       "published": "2026-12-01 08:34"
-    },
-    {
-      "id": "1av4vbl",
-      "title": "Copper price heads for largest monthly loss in 15 years, inventories weigh",
-      "title_vi": "Giá đồng hướng tới mức giảm hàng tháng lớn nhất trong 15 năm, hàng tồn kho đè nặng",
-      "summary_vi": "Giá đồng giảm vào thứ Hai và hướng tới tháng tồi tệ nhất trong 15 năm sau khi dữ liệu từ Sàn giao dịch kim loại London cho thấy tồn kho tăng làm dấy lên lo ngại về nhu cầu yếu, trong khi…",
-      "image": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/d59362b7-39ec-4704-b662-47e5ec3aa066.gif",
-      "link": "https://www.kitco.com/news/off-the-wire/2026-11-30/copper-price-heads-largest-monthly-loss-15-years-inventories-weigh",
-      "source": "Kitco",
-      "category": "metal",
-      "published": "2026-12-01 06:46"
     }
   ]
 }

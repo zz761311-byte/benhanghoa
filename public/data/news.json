@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-03 03:01",
+  "updated_at": "2026-12-03 04:01",
   "items": [
+    {
+      "id": "xox4ih",
+      "title": "Gulf Oil Exports Plunge as Glut Talk Grows",
+      "title_vi": "Xuất khẩu dầu vùng Vịnh lao dốc khi cuộc nói chuyện về gluten tăng lên",
+      "summary_vi": "Đầu tuần này, Rystad Energy dự đoán dư thừa 5 triệu thùng dầu thô mỗi ngày, cho biết OPEC có thể cần phải bắt đầu cắt giảm sản lượng. Trong khi đó, OPEC đang tranh luận về việc có nên tăng sản lượng hay không, với một số thành viên không hài lòng với hạn ngạch của họ. Trong khi điều này tiếp diễn, chiến tranh cũng vậy.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_fja02iyyve.jpg",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-03 04:00"
+    },
     {
       "id": "1nuyxx5",
       "title": "ExxonMobil Unleashes Its Next Wave of Oil Production Growth",
@@ -79,17 +90,6 @@
       "published": "2026-12-02 23:12"
     },
     {
-      "id": "rj5c7y",
-      "title": "Oil Prices Climb Despite Crude Inventory Build",
-      "title_vi": "Giá dầu tăng mặc dù tồn kho dầu thô tăng",
-      "summary_vi": "Theo dữ liệu mới từ Cơ quan Thông tin Năng lượng Hoa Kỳ (EIA) công bố hôm thứ Tư, tồn kho dầu thô ở Mỹ đã tăng 3,3 triệu thùng trong tuần kết thúc vào ngày 27 tháng 11. Sự gia tăng này đưa dự trữ thương mại lên 422,2 triệu thùng",
-      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Prices-Climb-Despite-Crude-Inventory-Build.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-02 22:39"
-    },
-    {
       "id": "jaqkd6",
       "title": "Gas, Beef, Coffee: Prices Most Likely To Fall Next",
       "title_vi": "Gas, thịt bò, cà phê: Giá có khả năng giảm tiếp theo",
@@ -143,6 +143,17 @@
       "source": "Florida Today",
       "category": "soft",
       "published": "2026-12-02 20:54"
+    },
+    {
+      "id": "17eoxul",
+      "title": "Jumpy Natural Gas Market Scouring Forecasts for Bullish Signals",
+      "title_vi": "Dự báo cọ rửa thị trường khí đốt tự nhiên tăng vọt cho các tín hiệu tăng giá",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://naturalgasintel.com/news/jumpy-natural-gas-market-scouring-forecasts-for-bullish-signals/",
+      "source": "Natural Gas Intelligence",
+      "category": "energy",
+      "published": "2026-12-02 20:46"
     },
     {
       "id": "n207ij",
@@ -539,17 +550,6 @@
       "source": "TradingView",
       "category": "metal",
       "published": "2026-12-01 20:58"
-    },
-    {
-      "id": "1juvw4t",
-      "title": "Sparrow Coffee Spares No Details at Second Cafe Outside Chicago",
-      "title_vi": "Sparrow Coffee Spares Không có thông tin chi tiết tại quán cà phê thứ hai bên ngoài Chicago",
-      "summary_vi": "Bay lên tầm cao mới về chất lượng và độ chính xác của cà phê, Sparrow Coffee có trụ sở tại Chicago đã khai trương quán cà phê thứ hai mở rộng vào ngày 21 tháng 10 ở ngoại ô Clarendon Hills. Dầm chữ I bằng thép đen và điểm nhấn màu vàng ngược sáng...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/01/sparrow-coffee-spares-no-details-at-second-cafe-outside-chicago/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-01 20:41"
     }
   ]
 }

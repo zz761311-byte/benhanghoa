@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 11:01",
+  "updated_at": "2026-12-02 12:01",
   "items": [
     {
       "id": "1yhaz6b",
@@ -9,7 +9,7 @@
       "image": "https://reliefweb.int/sites/default/files/styles/large/public/previews/b8/d0/b8d093f6-9ed6-483f-86be-2c255e857dc9.png",
       "link": "https://reliefweb.int/report/kazakhstan/giews-country-brief-kazakhstan-reference-date-01-december-2026",
       "source": "ReliefWeb",
-      "category": "agri",
+      "category": "metal",
       "published": "2026-12-02 09:53"
     },
     {
@@ -134,6 +134,17 @@
       "published": "2026-12-02 03:42"
     },
     {
+      "id": "1igxfny",
+      "title": "Oil Futures Rise as Middle East Tensions Persist",
+      "title_vi": "Giá dầu kỳ hạn tăng khi căng thẳng ở Trung Đông tiếp diễn",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78",
+      "source": "WSJ",
+      "category": "energy",
+      "published": "2026-12-02 03:30"
+    },
+    {
       "id": "ehjacs",
       "title": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks",
       "title_vi": "Tại sao mục tiêu sản lượng dầu mới của Venezuela không thể đạt được như tưởng tượng",
@@ -187,6 +198,17 @@
       "source": "Deloitte",
       "category": "energy",
       "published": "2026-12-02 02:09"
+    },
+    {
+      "id": "15kiuua",
+      "title": "Refined copper stocks swell in the United States without a tariff decision from Washington",
+      "title_vi": "Dự trữ đồng tinh chế tăng vọt ở Mỹ mà không có quyết định thuế quan từ Washington",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynews.pro/en/refined-copper-stocks-swell-in-the-united-states-without-a-tariff-decision-from-washington",
+      "source": "energynews.pro",
+      "category": "metal",
+      "published": "2026-12-02 01:34"
     },
     {
       "id": "4ce91z",
@@ -528,28 +550,6 @@
       "source": "igor´sLAB",
       "category": "metal",
       "published": "2026-12-01 11:30"
-    },
-    {
-      "id": "nxaw2c",
-      "title": "Crops Analysis | Cotton futures hold firm amid pressure in grains",
-      "title_vi": "Phân tích cây trồng | Giá bông kỳ hạn giữ vững trong bối cảnh áp lực từ ngũ cốc",
-      "summary_vi": "Ngày 30 tháng 11 năm 2026",
-      "image": "https://assets.farmjournal.com/dims4/default/2377821/2147483647/strip/true/crop/840x473+0+64/resize/1440x810!/quality/90/?url=https%3A%2F%2Ffj-corp-pub.s3.us-east-2.amazonaws.com%2Fs3fs-public%2F2021-05%2FCrops%20Analysis%20-%20Pro%20Farmer.jpg",
-      "link": "https://www.profarmer.com/pro-farmer-max/crops-analysis/crops-analysis-cotton-futures-hold-firm-amid-pressure-grains",
-      "source": "Pro Farmer",
-      "category": "agri",
-      "published": "2026-12-01 10:06"
-    },
-    {
-      "id": "8hf4uk",
-      "title": "Rubber Prices Slip As Oil Falls And Rate Bets Rise",
-      "title_vi": "Giá cao su trượt dốc khi giá dầu giảm và tỷ giá đặt cược tăng",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://finimize.com/content/rubber-prices-slip-as-oil-falls-and-rate-bets-rise",
-      "source": "Finimize",
-      "category": "energy",
-      "published": "2026-12-01 09:02"
     }
   ]
 }

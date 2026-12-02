@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-02 10:01",
+  "updated_at": "2026-12-02 11:01",
   "items": [
+    {
+      "id": "1yhaz6b",
+      "title": "GIEWS Country Brief: Kazakhstan - Reference Date: 01-December-2026",
+      "title_vi": "Tóm tắt quốc gia GIEWS: Kazakhstan - Ngày tham chiếu: 01 tháng 12 năm 2026",
+      "summary_vi": "Tin tức và Thông cáo báo chí bằng tiếng Anh về Kazakhstan về Nông nghiệp, Thực phẩm và Dinh dưỡng; được xuất bản vào ngày 1 tháng 12 năm 2026 bởi FAO",
+      "image": "https://reliefweb.int/sites/default/files/styles/large/public/previews/b8/d0/b8d093f6-9ed6-483f-86be-2c255e857dc9.png",
+      "link": "https://reliefweb.int/report/kazakhstan/giews-country-brief-kazakhstan-reference-date-01-december-2026",
+      "source": "ReliefWeb",
+      "category": "agri",
+      "published": "2026-12-02 09:53"
+    },
     {
       "id": "suq65p",
       "title": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
@@ -539,17 +550,6 @@
       "source": "Finimize",
       "category": "energy",
       "published": "2026-12-01 09:02"
-    },
-    {
-      "id": "592nvu",
-      "title": "Gold Slips on Stronger Dollar, Hawkish Fed Expectations",
-      "title_vi": "Vàng trượt giá do đồng đô la mạnh hơn, kỳ vọng diều hâu của Fed",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a",
-      "source": "WSJ",
-      "category": "metal",
-      "published": "2026-12-01 08:34"
     }
   ]
 }

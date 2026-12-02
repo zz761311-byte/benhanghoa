@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-02 13:00",
+  "updated_at": "2026-12-02 14:01",
   "items": [
+    {
+      "id": "n4q5k5",
+      "title": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports",
+      "title_vi": "Giá dầu tăng khi Iran tăng cường đe dọa xuất khẩu dầu vùng Vịnh",
+      "summary_vi": "Giá dầu thô kéo dài đà tăng bắt đầu từ đầu tuần này khi các tàu chở dầu liên tục tấn công các mỏ do Iran đặt ở eo biển Hormuz mỗi ngày. Theo bản cập nhật mới nhất từ ​​Tehran, ba tàu chở dầu đã trúng mìn vào thứ Ba. Tại thời điểm viết bài, dầu thô Brent đang giao dịch ở mức 95,03 USD/barr.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-02_wzwabklohi.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Threats-to-Gulf-Oil-Exports.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-02 13:30"
+    },
     {
       "id": "ktmgal",
       "title": "Legendary Investor Warren Buffett Dies at 96",
@@ -22,6 +33,17 @@
       "source": "Frontiers",
       "category": "soft",
       "published": "2026-12-02 12:01"
+    },
+    {
+      "id": "hz9acp",
+      "title": "Copper Slumps Amid AI Roller Coaster But Physical Supply Remains Tight",
+      "title_vi": "Đồng sụt giảm trong bối cảnh tàu lượn siêu tốc AI nhưng nguồn cung vật chất vẫn khan hiếm",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/finance/commodities-futures/copper-slumps-amid-ai-roller-coaster-but-physical-supply-remains-tight-14fd2a91",
+      "source": "WSJ",
+      "category": "metal",
+      "published": "2026-12-02 11:11"
     },
     {
       "id": "1yhaz6b",
@@ -165,17 +187,6 @@
       "source": "WSJ",
       "category": "energy",
       "published": "2026-12-02 03:30"
-    },
-    {
-      "id": "ehjacs",
-      "title": "Why Venezuela’s New Oil Output Target Isn’t As Achievable As It Looks",
-      "title_vi": "Tại sao mục tiêu sản lượng dầu mới của Venezuela không thể đạt được như tưởng tượng",
-      "summary_vi": "Thông báo của Bộ Kinh tế và Tài chính Venezuela vào tuần trước rằng nước này dự kiến ​​tăng sản lượng dầu lên 2,9 triệu thùng mỗi ngày (bpd) trong 10 năm tới sẽ là nỗ lực mở đầu đầy tham vọng của ba khối của Tổng thống Mỹ Donald Trump.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-01_w17ncpse9q.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Why-Venezuelas-New-Oil-Output-Target-Isnt-As-Achievable-As-It-Looks.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-02 03:00"
     },
     {
       "id": "1df7edy",
@@ -539,17 +550,6 @@
       "source": "FXEmpire",
       "category": "energy",
       "published": "2026-12-01 13:08"
-    },
-    {
-      "id": "12x25dq",
-      "title": "Gold declines as firm dollar weighs on sentiment; U.S. jobs data in focus",
-      "title_vi": "Vàng giảm khi đồng đô la vững gây áp lực lên tâm lý; Dữ liệu việc làm của Hoa Kỳ đang được chú ý",
-      "summary_vi": "Giá vàng giảm vào thứ Ba do đồng đô la mạnh hơn và kỳ vọng về lãi suất cao hơn trong thời gian dài hơn đã làm giảm nhu cầu.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108148456-1747795158937-gettyimages-2212003790-AFP_43V84AJ.jpeg?v=1796093676&w=1920&h=1080",
-      "link": "https://www.cnbc.com/2026/12/01/gold-prices-metal-federal-reserve-dollar.html",
-      "source": "CNBC",
-      "category": "metal",
-      "published": "2026-12-01 11:55"
     }
   ]
 }

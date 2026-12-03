@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 08:01",
+  "updated_at": "2026-12-03 09:01",
   "items": [
     {
       "id": "rmo78h",
@@ -22,6 +22,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-03 07:00"
+    },
+    {
+      "id": "6gyuxf",
+      "title": "Scoop: Cotton torches GOP's populist flirtation",
+      "title_vi": "Scoop: Bông đuốc tán tỉnh chủ nghĩa dân túy của GOP",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.axios.com/2026/12/02/cotton-trump-economics-credit-card-rates",
+      "source": "Axios",
+      "category": "soft",
+      "published": "2026-12-03 06:07"
     },
     {
       "id": "198mujf",
@@ -538,17 +549,6 @@
       "link": "https://energynow.com/2026/07/american-energy-snapshot-why-gasoline-prices-dont-always-move-in-lockstep-with-crude-oil-prices/",
       "source": "EnergyNow.com",
       "category": "energy",
-      "published": "2026-12-01 22:42"
-    },
-    {
-      "id": "1yolcy8",
-      "title": "Interactive: Why your coffee still costs more, even as bean prices drop",
-      "title_vi": "Tương tác: Tại sao cà phê của bạn vẫn đắt hơn, ngay cả khi giá hạt giảm",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMTFheHQ5LUx5RG5FQS1NY2RReGFSVVRkYTB6a0ZLQXlGX0sxdmZCMkU5QWVSWWhKcHMtYWVJZV82RGlZazI4cmZjM3JaQk82RmNVY0tWRzZYNXBJdklNQWxwc1VYaXBwOTBoQWFGcHQ4UkcwWDNfc1lyZjNLMDBDRGx0eDRVWnpKVXJITV9BYVl5LWdTMTRSb2ZXNl8yTzdnbkJ0NQ?oc=5",
-      "source": "KJCT",
-      "category": "soft",
       "published": "2026-12-01 22:42"
     }
   ]

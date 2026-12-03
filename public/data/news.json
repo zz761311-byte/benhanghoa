@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-03 16:01",
+  "updated_at": "2026-12-03 17:01",
   "items": [
+    {
+      "id": "15o898k",
+      "title": "Saudi Arabia’s Non-Oil Economy Shows Signs of Strain",
+      "title_vi": "Nền kinh tế phi dầu mỏ của Ả Rập Saudi có dấu hiệu căng thẳng",
+      "summary_vi": "Các điều kiện kinh doanh trong khu vực tư nhân phi dầu mỏ của Ả Rập Saudi tiếp tục được cải thiện trong tháng 11, nhưng tốc độ tăng trưởng đang ở mức chậm nhất kể từ tháng 4 năm nay, khi cuộc khủng hoảng eo biển Hormuz bắt đầu thực sự ảnh hưởng đến nền kinh tế của các nhà sản xuất dầu vùng Vịnh. Tốc độ mở rộng ở Saudi",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_d6celkmbar.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Arabias-Non-Oil-Economy-Shows-Signs-of-Strain.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-03 16:30"
+    },
     {
       "id": "y177hw",
       "title": "EU Snaps Up 44% of Russian LNG Exports Ahead of Landmark Ban",
@@ -154,17 +165,6 @@
       "source": "AgroLatam",
       "category": "agri",
       "published": "2026-12-03 04:09"
-    },
-    {
-      "id": "xox4ih",
-      "title": "Gulf Oil Exports Plunge as Glut Talk Grows",
-      "title_vi": "Xuất khẩu dầu vùng Vịnh lao dốc khi cuộc nói chuyện về gluten tăng lên",
-      "summary_vi": "Đầu tuần này, Rystad Energy dự đoán dư thừa 5 triệu thùng dầu thô mỗi ngày, cho biết OPEC có thể cần phải bắt đầu cắt giảm sản lượng. Trong khi đó, OPEC đang tranh luận về việc có nên tăng sản lượng hay không, với một số thành viên không hài lòng với hạn ngạch của họ. Trong khi điều này tiếp diễn, chiến tranh cũng vậy.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_fja02iyyve.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Gulf-Oil-Exports-Plunge-as-Glut-Talk-Grows.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-03 04:00"
     },
     {
       "id": "dvf6b8",
@@ -387,6 +387,17 @@
       "published": "2026-12-02 14:34"
     },
     {
+      "id": "r6v3ux",
+      "title": "Will gas prices keep falling? Experts weigh in - ABC News",
+      "title_vi": "Giá xăng sẽ tiếp tục giảm? Các chuyên gia cân nhắc - ABC News",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://abcnews.com/Business/gas-prices-falling-experts-weigh/story?id",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "category": "energy",
+      "published": "2026-12-02 14:02"
+    },
+    {
       "id": "1xtkm6p",
       "title": "Valentine's Day shoppers face soaring chocolate prices - ABC News",
       "title_vi": "Người mua sắm ngày lễ tình nhân đối mặt với giá sô cô la tăng vọt - ABC News",
@@ -530,26 +541,15 @@
       "published": "2026-12-02 03:57"
     },
     {
-      "id": "1nhsrb1",
-      "title": "USDA surprises bring bullish grain markets",
-      "title_vi": "Những bất ngờ của USDA mang lại thị trường ngũ cốc tăng giá",
-      "summary_vi": "Bởi Doug Tenney, Leist Mercantile Vài ngày trước, trong một buổi sáng lái xe đi làm, tôi thấy một tiếng thở dài kỳ lạ nhất",
-      "image": "https://ocj.com/wp-content/uploads/2026/12/USDA-surprises-bring-bullish-grain-markets-ready.png",
-      "link": "https://ocj.com/2026/12/usda-surprises-bring-bullish-grain-markets/",
-      "source": "Ohio's Country Journal",
-      "category": "agri",
-      "published": "2026-12-02 03:20"
-    },
-    {
-      "id": "1df7edy",
-      "title": "OGJ survey reveals an increase in global oil and gas reserves",
-      "title_vi": "Khảo sát của OGJ cho thấy sự gia tăng trữ lượng dầu khí toàn cầu",
-      "summary_vi": "Tạp chí Dầu khí",
-      "image": "https://img.ogj.com/files/base/ebm/ogj/image/2026/12/6b0f242e920d21237df16a40-shutterstock_2758412013.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630",
-      "link": "https://www.ogj.com/general-interest/economics-markets/article/55418481/ogj-survey-reveals-an-increase-in-global-oil-and-gas-reserves",
-      "source": "Oil & Gas Journal",
-      "category": "energy",
-      "published": "2026-12-02 02:56"
+      "id": "r0vmu4",
+      "title": "Copper price bounces after worst monthly loss in 15 years as stocks gain",
+      "title_vi": "Giá đồng phục hồi sau tháng giảm tồi tệ nhất trong 15 năm do chứng khoán tăng giá",
+      "summary_vi": "Tồn kho cao vẫn là yếu tố cản trở giá, trong khi nguồn cung khan hiếm ở Trung Quốc tiếp tục hỗ trợ. Giá đồng tăng vào thứ Ba sau khi giảm 15% trong tháng 11, mức hàng tháng mạnh nhất…",
+      "image": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/bbe2b63e-6bc1-4c2e-89d2-3db6c2a7a843.jpeg",
+      "link": "https://www.kitco.com/news/off-the-wire/2026-12-01/copper-price-bounces-after-worst-monthly-loss-15-years-stocks-gain",
+      "source": "Kitco",
+      "category": "metal",
+      "published": "2026-12-02 03:34"
     }
   ]
 }

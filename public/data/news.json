@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-04 00:01",
+  "updated_at": "2026-12-04 01:01",
   "items": [
+    {
+      "id": "1eg710d",
+      "title": "Energy Industry Faces a Costly Encryption Reset After NSA&#039;s AI Warning",
+      "title_vi": "Ngành năng lượng phải đối mặt với việc thiết lập lại mã hóa tốn kém sau cảnh báo AI của NSA",
+      "summary_vi": "Tám trong số những tên tuổi lớn nhất trong lĩnh vực công nghệ đã ký một tuyên bố chung vào thứ Tư ủng hộ nỗ lực của Hoa Kỳ nhằm chuyển mã hóa sang các tiêu chuẩn mới và không ai trong số họ cho biết nguyên nhân gây ra điều đó. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI và Oracle được chính phủ Hoa Kỳ ủng hộ",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_qdh8bmlpts.jpg",
+      "link": "https://oilprice.com/Energy/Energy-General/Energy-Industry-Faces-a-Costly-Encryption-Reset-After-NSAs-AI-Warning.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-04 01:00"
+    },
+    {
+      "id": "1qdf6j",
+      "title": "BP Sets Aside $6.1 Billion for Deepwater Horizon",
+      "title_vi": "BP dành 6,1 tỷ USD cho Deepwater Horizon",
+      "summary_vi": "BP đã thành lập một quỹ tín thác trị giá 6,1 tỷ USD để thanh toán các khoản nợ Deepwater Horizon còn lại của mình, sử dụng một phần lợi nhuận từ dầu mỏ do chiến tranh Iran để có được khoảng 1 tỷ USD thanh toán tràn dầu hàng năm từ dòng tiền tương lai của mình. Gã khổng lồ dầu mỏ của Anh cho biết hôm thứ Năm rằng khoảng 5,1 tỷ USD trong tổng số",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_zepa84mz2w.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/BP-Sets-Aside-61-Billion-for-Deepwater-Horizon.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-04 00:30"
+    },
     {
       "id": "19moa19",
       "title": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
@@ -11,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-04 00:00"
+    },
+    {
+      "id": "1euuhl6",
+      "title": "Design Details: A New Look for an Old Home at Hibrew Coffee in Bandung, Indonesia",
+      "title_vi": "Chi tiết thiết kế: Diện mạo mới cho ngôi nhà cũ tại Hibrew Coffee ở Bandung, Indonesia",
+      "summary_vi": "Chào mừng bạn đến với Chi tiết thiết kế, một tính năng biên tập đang diễn ra trên Daily Coffee News tập trung vào các ví dụ riêng lẻ về kiến ​​trúc quán cà phê, thiết kế nội thất, thiết kế bao bì hoặc thương hiệu. Nếu bạn là một...",
+      "image": "",
+      "link": "https://dailycoffeenews.com/2026/12/03/design-details-a-new-look-for-an-old-home-at-hibrew-coffee-in-bandung-indonesia/",
+      "source": "Daily Coffee News",
+      "category": "soft",
+      "published": "2026-12-03 23:33"
     },
     {
       "id": "10oalhw",
@@ -35,6 +68,17 @@
       "published": "2026-12-03 23:09"
     },
     {
+      "id": "1izl59i",
+      "title": "Mexico's Sheinbaum optimistic on US tariff relief on autos, metals ahead of G20",
+      "title_vi": "Sheinbaum của Mexico lạc quan về việc Mỹ giảm thuế đối với ô tô, kim loại trước G20",
+      "summary_vi": "MEXICO CITY, ngày 3 tháng 12 (Reuters) – Tổng thống Mexico Claudia Sheinbaum cho biết hôm thứ Năm rằng chính phủ của bà rất lạc quan về việc đạt được một thỏa thuận thương mại tạm thời, giảm thuế theo Mục 232 của Hoa Kỳ đối với ô tô và kim loại trước hội nghị thượng đỉnh các nhà lãnh đạo G20 ở Mỹ vào cuối tháng này.",
+      "image": "https://www.mcclatchy-wires.com/public/incoming/gp1wbh/picture318377319/alternates/LANDSCAPE_1200/1cf2ef43-58cc-4467-a654-60a0eebd63c5",
+      "link": "https://www.miamiherald.com/news/nation-world/world/article318377419.html",
+      "source": "Miami Herald",
+      "category": "metal",
+      "published": "2026-12-03 23:00"
+    },
+    {
       "id": "s8w6tl",
       "title": "Trump&#039;s Diesel Deal With Putin Ends Without a Single Delivery",
       "title_vi": "Thỏa thuận diesel của Trump với Putin kết thúc mà không có một lần giao hàng nào",
@@ -57,17 +101,6 @@
       "published": "2026-12-03 22:30"
     },
     {
-      "id": "1h9i60i",
-      "title": "Mexico’s Sheinbaum optimistic on US tariff relief on autos, metals ahead of G20",
-      "title_vi": "Sheinbaum của Mexico lạc quan về việc Mỹ giảm thuế đối với ô tô, kim loại trước G20",
-      "summary_vi": "MEXICO CITY, ngày 3 tháng 12 (Reuters) – Tổng thống Mexico Claudia Sheinbaum hôm thứ Năm cho biết chính phủ của bà rất lạc quan về việc đạt được một thỏa thuận thương mại tạm thời nhằm giảm bớt Mục tiêu của Hoa Kỳ… Leggi",
-      "image": "https://media.internazionale.it/images/2026/12/03/365545-hd.jpeg",
-      "link": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/03/mexico-s-sheinbaum-optimistic-on-us-tariff-relief-on-autos-metals-ahead-of-g20",
-      "source": "Internazionale",
-      "category": "metal",
-      "published": "2026-12-03 22:08"
-    },
-    {
       "id": "1xsonk5",
       "title": "EU Sanctions and Ukrainian Strikes Put Russia’s LNG Trade at Risk",
       "title_vi": "Các lệnh trừng phạt của EU và các cuộc đình công của Ukraine khiến hoạt động buôn bán LNG của Nga gặp rủi ro",
@@ -77,17 +110,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-03 22:00"
-    },
-    {
-      "id": "jnqk9y",
-      "title": "Oil Falls More Than 2% as U.S. Stockpiles Grow",
-      "title_vi": "Dầu giảm hơn 2% khi kho dự trữ của Mỹ tăng",
-      "summary_vi": "Giá dầu giảm hơn 2% vào đầu ngày thứ Năm do tồn kho dầu thô của Mỹ tăng tuần thứ tư liên tiếp, làm giảm bớt lo ngại rằng các cuộc tấn công tăng cường nhằm vào tàu chở dầu ở eo biển Hormuz một lần nữa có thể làm gián đoạn nghiêm trọng hoạt động xuất khẩu dầu của Trung Đông. Tính đến sáng muộn ở",
-      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-03 21:20"
     },
     {
       "id": "1uhgjs1",
@@ -101,17 +123,6 @@
       "published": "2026-12-03 21:13"
     },
     {
-      "id": "hu5zpk",
-      "title": "Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver",
-      "title_vi": "Nhà máy lọc dầu Serbia thuộc sở hữu của Nga đang tìm cách gia hạn miễn trừ lệnh trừng phạt của Hoa Kỳ",
-      "summary_vi": "Nhà máy lọc dầu Naftna Industrija Srbije (NIS) của Serbia, phần lớn thuộc sở hữu của các công ty năng lượng nhà nước Nga và bị Hoa Kỳ trừng phạt, hôm thứ Năm tuyên bố họ đã nộp đơn xin gia hạn thêm quyền miễn trừ trừng phạt của Hoa Kỳ. NIS đã nộp đơn đăng ký mới lên Bộ Hoa Kỳ",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-03_20razylkio.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Owned-Serbian-Refinery-Seeks-Extension-of-US-Sanctions-Waiver.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-03 20:30"
-    },
-    {
       "id": "jub5if",
       "title": "What Dr. Copper is telling us now",
       "title_vi": "Điều mà Tiến sĩ Copper đang nói với chúng ta bây giờ",
@@ -121,6 +132,17 @@
       "source": "Axios",
       "category": "metal",
       "published": "2026-12-03 19:31"
+    },
+    {
+      "id": "19d6evm",
+      "title": "Soybean futures stall as markets turn to South America",
+      "title_vi": "Giá đậu nành tương lai chững lại khi thị trường chuyển sang Nam Mỹ",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://farmtario.com/markets-business/markets/soybean-futures-stall-as-markets-turn-to-south-america/",
+      "source": "Farmtario",
+      "category": "agri",
+      "published": "2026-12-03 18:40"
     },
     {
       "id": "1bvmtcx",
@@ -143,6 +165,17 @@
       "source": "FXEmpire",
       "category": "energy",
       "published": "2026-12-03 12:55"
+    },
+    {
+      "id": "e6gihh",
+      "title": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
+      "title_vi": "Giá dầu giảm bất chấp rủi ro nguồn cung Trung Đông gia tăng",
+      "summary_vi": "Giá dầu giảm bất chấp các cuộc tấn công liên tục của tàu chở dầu ở eo biển Hormuz và sự bất ổn ngày càng tăng đối với xuất khẩu dầu ở Trung Đông cũng như dự báo về tình trạng dư cung toàn cầu.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-02_cufz6zcx0a.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-East-Supply-Risks.html",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "category": "energy",
+      "published": "2026-12-03 12:50"
     },
     {
       "id": "be4ssm",
@@ -517,39 +550,6 @@
       "source": "WSJ",
       "category": "metal",
       "published": "2026-12-02 11:11"
-    },
-    {
-      "id": "1yhaz6b",
-      "title": "GIEWS Country Brief: Kazakhstan - Reference Date: 01-December-2026",
-      "title_vi": "Tóm tắt quốc gia GIEWS: Kazakhstan - Ngày tham chiếu: 01 tháng 12 năm 2026",
-      "summary_vi": "Tin tức và Thông cáo báo chí bằng tiếng Anh về Kazakhstan về Nông nghiệp, Thực phẩm và Dinh dưỡng; được xuất bản vào ngày 1 tháng 12 năm 2026 bởi FAO",
-      "image": "https://reliefweb.int/sites/default/files/styles/large/public/previews/b8/d0/b8d093f6-9ed6-483f-86be-2c255e857dc9.png",
-      "link": "https://reliefweb.int/report/kazakhstan/giews-country-brief-kazakhstan-reference-date-01-december-2026",
-      "source": "ReliefWeb",
-      "category": "metal",
-      "published": "2026-12-02 09:53"
-    },
-    {
-      "id": "1s4wsn0",
-      "title": "Dollar gains on Fed expectations, yen eyed for intervention",
-      "title_vi": "Đồng đô la tăng nhờ kỳ vọng của Fed, đồng yên chú ý can thiệp",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/business/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk-2026-12-02/",
-      "source": "Reuters",
-      "category": "macro",
-      "published": "2026-12-02 09:34"
-    },
-    {
-      "id": "15vz5b2",
-      "title": "Grain futures settle higher as soybean flash sales top 1 million tons.",
-      "title_vi": "Giá ngũ cốc kỳ hạn tăng cao hơn khi doanh số bán đậu nành nhanh chóng đạt 1 triệu tấn.",
-      "summary_vi": "Thị trường ngũ cốc kết thúc ở mức tích cực kể từ đầu tháng 12, ngay cả khi các cuộc thanh tra xuất khẩu hàng tuần đã làm giảm kỳ vọng của thị trường trên toàn khu phức hợp. Hợp đồng tương lai ngô Mar tăng lên ổn định ở mức 460'4 mặc dù các đợt thanh tra xuất khẩu hàng tuần đạt 705.000 tấn, thấp hơn nhiều so với mức 1,2 triệu tấn được ghi nhận trong tuần trước",
-      "image": "https://www.cmegroup.com/content/dam/cmegroup/videos/grain-futures-settle-higher-as-soybean-flash-sales-top-1-million.jpg",
-      "link": "https://www.cmegroup.com/videos/2026/12/01/grain-futures-settle-higher-as-soybean-flash-sales-top-1-million.html",
-      "source": "CME Group",
-      "category": "agri",
-      "published": "2026-12-02 07:07"
     }
   ]
 }

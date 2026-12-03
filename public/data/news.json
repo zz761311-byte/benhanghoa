@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 18:01",
+  "updated_at": "2026-12-03 18:43",
   "items": [
     {
       "id": "15lqkbs",
@@ -176,6 +176,17 @@
       "source": "kalkine.ca",
       "category": "soft",
       "published": "2026-12-03 02:32"
+    },
+    {
+      "id": "4j4jxg",
+      "title": "How to Trade Futures Here Before HRW Wheat Prices Keep Heading Higher",
+      "title_vi": "Cách giao dịch hợp đồng tương lai tại đây trước khi giá lúa mì HRW tiếp tục tăng cao",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/trade-futures-hrw-wheat-prices-161709204.html",
+      "source": "Yahoo Finance",
+      "category": "agri",
+      "published": "2026-12-02 23:17"
     },
     {
       "id": "jaqkd6",
@@ -539,17 +550,6 @@
       "source": "DW.com",
       "category": "soft",
       "published": "2026-12-02 03:57"
-    },
-    {
-      "id": "r0vmu4",
-      "title": "Copper price bounces after worst monthly loss in 15 years as stocks gain",
-      "title_vi": "Giá đồng phục hồi sau tháng giảm tồi tệ nhất trong 15 năm do chứng khoán tăng giá",
-      "summary_vi": "Tồn kho cao vẫn là yếu tố cản trở giá, trong khi nguồn cung khan hiếm ở Trung Quốc tiếp tục hỗ trợ. Giá đồng tăng vào thứ Ba sau khi giảm 15% trong tháng 11, mức hàng tháng mạnh nhất…",
-      "image": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/bbe2b63e-6bc1-4c2e-89d2-3db6c2a7a843.jpeg",
-      "link": "https://www.kitco.com/news/off-the-wire/2026-12-01/copper-price-bounces-after-worst-monthly-loss-15-years-stocks-gain",
-      "source": "Kitco",
-      "category": "metal",
-      "published": "2026-12-02 03:34"
     }
   ]
 }

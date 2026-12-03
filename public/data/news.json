@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-03 07:01",
+  "updated_at": "2026-12-03 08:01",
   "items": [
+    {
+      "id": "rmo78h",
+      "title": "The 2027 Oil Glut Exists on Paper, Not in the Tanks",
+      "title_vi": "Lượng dầu dư thừa năm 2027 tồn tại trên giấy chứ không phải trong thùng chứa",
+      "summary_vi": "Thị trường dầu một lần nữa được yêu cầu chuẩn bị cho tình trạng dư cung lịch sử. Rystad Energy đã đưa ra cảnh báo trong tuần này rằng nguồn cung dầu toàn cầu có thể vượt quá nhu cầu tới 5 triệu thùng mỗi ngày (bpd) vào năm 2027, đồng thời dự báo dầu thô Brent sẽ đạt mức trung bình khoảng 5 triệu thùng/ngày.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_l3xjdasz1p.jpg",
+      "link": "https://oilprice.com/Energy/Crude-Oil/The-2027-Oil-Glut-Exists-on-Paper-Not-in-the-Tanks.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-03 08:00"
+    },
     {
       "id": "3i849y",
       "title": "A Democratic Congress Can&#039;t Fix Clean Energy&#039;s Cost of Capital",
@@ -99,17 +110,6 @@
       "source": "OilPrice",
       "category": "macro",
       "published": "2026-12-03 01:30"
-    },
-    {
-      "id": "1a5sc1h",
-      "title": "Why Governments Are Walking Back Nuclear Power Phaseouts",
-      "title_vi": "Tại sao các chính phủ lại quay trở lại việc cắt giảm dần năng lượng hạt nhân",
-      "summary_vi": "Đài Loan hiện đã bỏ phiếu hai lần về việc đưa các nhà máy hạt nhân của mình trở lại và phần lợi nhuận lớn hơn đã bị mất. Vào tháng 8 năm 2025, 74% cử tri ủng hộ việc giữ cho Maanshan tiếp tục hoạt động, nhưng tỷ lệ cử tri đi bỏ phiếu chỉ dưới 30% và số phiếu đồng ý không đạt ngưỡng, tức là 1/4 số cử tri đủ điều kiện. Vào ngày 2 tháng 11",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_p6e2wv7lgh.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/Why-Governments-Are-Walking-Back-Nuclear-Power-Phaseouts.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-03 01:00"
     },
     {
       "id": "jaqkd6",
@@ -275,6 +275,17 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "category": "energy",
       "published": "2026-12-02 15:14"
+    },
+    {
+      "id": "cz3uyl",
+      "title": "Gold slips below $3,600 as strong US jobs data bolsters Fed rate-hike bets",
+      "title_vi": "Vàng trượt xuống dưới 3.600 USD khi dữ liệu việc làm mạnh mẽ của Mỹ củng cố đặt cược tăng lãi suất của Fed",
+      "summary_vi": "Vàng giao ngay giảm 0,34% xuống 3.595,41 USD / ounce trong khi giá vàng kỳ hạn giảm 0,22% xuống 3.619,65 USD trong bối cảnh đồng đô la Mỹ đạt mức cao nhất trong 21 tháng và lãi suất trái phiếu kho bạc tăng | Anadolu",
+      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/02/thumbs_b_c_70be2a7c1cfeacf5c18191bccd314f37.jpg",
+      "link": "https://aa.com.tr/en/economy/gold-slips-below-3-600-as-strong-us-jobs-data-bolsters-fed-rate-hike-bets/4144884",
+      "source": "Anadolu Ajansı",
+      "category": "metal",
+      "published": "2026-12-02 14:41"
     },
     {
       "id": "m5kg2m",
@@ -539,17 +550,6 @@
       "source": "KJCT",
       "category": "soft",
       "published": "2026-12-01 22:42"
-    },
-    {
-      "id": "1g91kj0",
-      "title": "Good news | Copper Mountain Daily Snow Forecast",
-      "title_vi": "Tin tốt | Dự báo tuyết hàng ngày trên núi Copper",
-      "summary_vi": "Hai cơn bão tiếp theo đang có xu hướng gia tăng, với lượng tuyết mới vào Thứ Năm và cả vào cuối tuần sắp tới.",
-      "image": "https://lift.opensnow.com/summary/20261201/1796135514-JI3PctqCtINXN9wNFffQ0DrFUsQhGiNt8ATkxRDn.jpg",
-      "link": "https://opensnow.com/dailysnow/copper/post/45293",
-      "source": "OpenSnow",
-      "category": "metal",
-      "published": "2026-12-01 22:07"
     }
   ]
 }

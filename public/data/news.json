@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:01",
+  "updated_at": "2026-12-03 12:01",
   "items": [
     {
       "id": "be4ssm",
@@ -11,6 +11,17 @@
       "source": "BigGo Finance",
       "category": "metal",
       "published": "2026-12-03 08:56"
+    },
+    {
+      "id": "wtuvav",
+      "title": "Oil Gains Amid Rising Middle East Tensions",
+      "title_vi": "Dầu tăng trong bối cảnh căng thẳng Trung Đông gia tăng",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-rising-middle-east-tensions-16afefae",
+      "source": "WSJ",
+      "category": "energy",
+      "published": "2026-12-03 08:08"
     },
     {
       "id": "rmo78h",
@@ -462,17 +473,6 @@
       "source": "DW.com",
       "category": "soft",
       "published": "2026-12-02 03:57"
-    },
-    {
-      "id": "1igxfny",
-      "title": "Oil Futures Rise as Middle East Tensions Persist",
-      "title_vi": "Giá dầu kỳ hạn tăng khi căng thẳng ở Trung Đông tiếp diễn",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78",
-      "source": "WSJ",
-      "category": "energy",
-      "published": "2026-12-02 03:30"
     },
     {
       "id": "1nhsrb1",

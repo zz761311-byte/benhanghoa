@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 13:00",
+  "updated_at": "2026-12-04 14:00",
   "items": [
     {
       "id": "xgy4qw",
@@ -11,6 +11,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-04 12:45"
+    },
+    {
+      "id": "1c5ke1l",
+      "title": "Corn Price EU and Black Sea, 4 Dec 2026: EUR 0.286/kg EXW",
+      "title_vi": "Giá ngô tại EU và Biển Đen, ngày 4 tháng 12 năm 2026: 0,286 EUR/kg EXW",
+      "summary_vi": "Giá ngô ở mức 0,286 EUR/kg EXW ở Đức tăng cao hơn trong khi sản lượng ngô kharif yếu hơn của Ấn Độ khiến nguồn cung thức ăn chăn nuôi trong nước thắt chặt và khiến rủi ro về giá trong ngắn hạn tăng lên.",
+      "image": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/5b3ddf25-9545-4081-aa5b-c23ee171ef00/og",
+      "link": "https://commodity-board.com/indian-kharif-corn-tightens-while-black-sea-prices-stay-soft",
+      "source": "CMB News",
+      "category": "agri",
+      "published": "2026-12-04 12:32"
     },
     {
       "id": "6qilo6",
@@ -539,17 +550,6 @@
       "source": "Yahoo Finance",
       "category": "agri",
       "published": "2026-12-02 23:17"
-    },
-    {
-      "id": "15uuqdi",
-      "title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News",
-      "title_vi": "Ukraine dùng hơn 1.000 máy bay không người lái tấn công Nga, tấn công kho dầu ở St. Petersburg - ABC News",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://abcnews.com/International/ukraine-targets-russia-1000-drones-striking-oil-terminal/story?id",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "category": "energy",
-      "published": "2026-12-02 23:13"
     }
   ]
 }

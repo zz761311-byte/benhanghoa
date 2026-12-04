@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 02:00",
+  "updated_at": "2026-12-05 03:01",
   "items": [
     {
       "id": "tqzvnh",
@@ -77,6 +77,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-04 22:30"
+    },
+    {
+      "id": "p3b4is",
+      "title": "Corn and Soybean Markets Watch USDA Reports as Harvest Nears Completion",
+      "title_vi": "Thị trường ngô và đậu nành theo dõi báo cáo của USDA khi vụ thu hoạch sắp hoàn thành",
+      "summary_vi": "Giá ngũ cốc và hạt có dầu tập trung vào thị trường xuất khẩu, vụ thu hoạch ở Mỹ và kỳ vọng về đợt báo cáo tiếp theo của USDA. Trọng tâm sẽ chuyển sang triển vọng cây trồng ở Nam Mỹ và Biển Đen do nguồn cung dồi dào...",
+      "image": "https://oklahomafarmreport.linkedupradio.com/assets/images/wordpress/2cd601832aad/image-36-1024x663-42c49e270505552dbe7f.png",
+      "link": "https://oklahomafarmreport.com/ag-news-blog/963998",
+      "source": "Oklahoma Farm Report",
+      "category": "agri",
+      "published": "2026-12-04 22:21"
     },
     {
       "id": "c6xvn1",
@@ -420,6 +431,17 @@
       "published": "2026-12-04 02:47"
     },
     {
+      "id": "jub5if",
+      "title": "What Dr. Copper is telling us now",
+      "title_vi": "Điều mà Tiến sĩ Copper đang nói với chúng ta bây giờ",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.axios.com/2026/12/03/copper-ai-economy-china",
+      "source": "Axios",
+      "category": "metal",
+      "published": "2026-12-04 02:24"
+    },
+    {
       "id": "lm8289",
       "title": "Are you ready to sell your stored grain?",
       "title_vi": "Bạn đã sẵn sàng để bán ngũ cốc được lưu trữ của bạn?",
@@ -528,28 +550,6 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-03 21:13"
-    },
-    {
-      "id": "19mnspv",
-      "title": "Ukraine strikes major Russian oil refinery in Tatarstan, General Staff says",
-      "title_vi": "Ukraine tấn công nhà máy lọc dầu lớn của Nga ở Tatarstan, Bộ Tổng tham mưu cho biết",
-      "summary_vi": "Nhà máy nằm cách mặt trận 1.000 km (621 dặm), là một trong những nhà máy lọc dầu lớn nhất ở Nga. Bộ Tổng tham mưu cho biết công suất xử lý của nước này lên tới 16 triệu tấn dầu mỗi năm.",
-      "image": "https://assets.kyivindependent.com/content/images/2026/12/taneco_20261203-131831.jpg",
-      "link": "https://kyivindependent.com/ukraine-strikes-major-russian-oil-refinery-in-tatarstan-general-staff-says/",
-      "source": "The Kyiv Independent",
-      "category": "energy",
-      "published": "2026-12-03 20:30"
-    },
-    {
-      "id": "1n3icm0",
-      "title": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears",
-      "title_vi": "Giá dầu giảm khi hàng tồn kho của Mỹ tăng bù đắp nỗi lo về nguồn cung ở Trung Đông",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-rising-u-s-inventories-offset-middle-east-supply-fears-8a4355c8",
-      "source": "WSJ",
-      "category": "energy",
-      "published": "2026-12-03 20:15"
     }
   ]
 }

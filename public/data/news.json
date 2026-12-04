@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 00:00",
+  "updated_at": "2026-12-05 01:00",
   "items": [
     {
       "id": "3fzafb",
@@ -11,6 +11,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-05 00:00"
+    },
+    {
+      "id": "2kt1ux",
+      "title": "Copper price falls to one-week low as AI fears return to equities",
+      "title_vi": "Giá đồng giảm xuống mức thấp nhất trong một tuần do lo ngại AI quay trở lại chứng khoán",
+      "summary_vi": "Kim loại, được sử dụng trong các trung tâm điện khí hóa và dữ liệu, đã theo dõi chặt chẽ các cổ phiếu liên quan đến AI.",
+      "image": "https://www.mining.com/wp-content/uploads/2026/03/AdobeStock_191034317-scaled-e1774539128105.jpeg",
+      "link": "https://www.mining.com/web/copper-price-falls-to-one-week-low-as-ai-fears-return-to-equities/",
+      "source": "Mining.com",
+      "category": "metal",
+      "published": "2026-12-04 23:46"
     },
     {
       "id": "1b1j46i",
@@ -539,17 +550,6 @@
       "source": "WSJ",
       "category": "energy",
       "published": "2026-12-03 20:15"
-    },
-    {
-      "id": "jub5if",
-      "title": "What Dr. Copper is telling us now",
-      "title_vi": "Điều mà Tiến sĩ Copper đang nói với chúng ta bây giờ",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.axios.com/2026/12/03/copper-ai-economy-china",
-      "source": "Axios",
-      "category": "metal",
-      "published": "2026-12-03 19:31"
     }
   ]
 }

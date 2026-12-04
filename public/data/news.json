@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 11:00",
+  "updated_at": "2026-12-04 12:00",
   "items": [
     {
       "id": "6qilo6",
@@ -99,6 +99,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-04 05:00"
+    },
+    {
+      "id": "n207ij",
+      "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
+      "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/09/what-commodity-markets-can-expect-from-the-trump-xi-summit/",
+      "source": "EnergyNow.com",
+      "category": "macro",
+      "published": "2026-12-04 04:37"
     },
     {
       "id": "u3m1gh",
@@ -464,6 +475,17 @@
       "published": "2026-12-03 04:31"
     },
     {
+      "id": "f3mpd6",
+      "title": "EXCLUSIVE: Exxon inspects large Venezuela oil project in which Russia has a stake, sources say",
+      "title_vi": "ĐỘC QUYỀN: Exxon kiểm tra dự án dầu lớn của Venezuela mà Nga có cổ phần, các nguồn tin cho biết",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/business/energy/exxon-inspects-large-venezuela-oil-project-which-russia-has-stake-sources-say-2026-12-02/",
+      "source": "Reuters",
+      "category": "energy",
+      "published": "2026-12-03 04:09"
+    },
+    {
       "id": "1u8yfui",
       "title": "Grain Prices Rise as Corn Breaks November High and Soybeans Gain",
       "title_vi": "Giá ngũ cốc tăng khi ngô phá vỡ mức cao nhất trong tháng 11 và đậu nành tăng",
@@ -528,28 +550,6 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "category": "energy",
       "published": "2026-12-02 23:13"
-    },
-    {
-      "id": "jaqkd6",
-      "title": "Gas, Beef, Coffee: Prices Most Likely To Fall Next",
-      "title_vi": "Gas, thịt bò, cà phê: Giá có khả năng giảm tiếp theo",
-      "summary_vi": "Hôm nay",
-      "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2025/07/22083345/coffee-8006955_1920.jpg",
-      "link": "https://www.trefis.com/stock/xom/articles/629928/gas-beef-coffee-prices-most-likely-to-fall-next/2026-12-02",
-      "source": "Trefis",
-      "category": "energy",
-      "published": "2026-12-02 22:28"
-    },
-    {
-      "id": "1g91jhq",
-      "title": "Two storms | Copper Mountain Daily Snow Forecast",
-      "title_vi": "Hai cơn bão | Dự báo tuyết hàng ngày trên núi Copper",
-      "summary_vi": "Cơn bão đầu tiên vào thứ Tư và thứ Năm sẽ ấm hơn và cơn bão thứ hai từ thứ Sáu đến Chủ Nhật sẽ lạnh hơn.",
-      "image": "https://lift.opensnow.com/summary/20261202/1796221664-7QZhOinq7HtWafFcLfY2M6mj9ElrOl7ZkcnsL6uv.jpg",
-      "link": "https://opensnow.com/dailysnow/copper/post/45318",
-      "source": "OpenSnow",
-      "category": "metal",
-      "published": "2026-12-02 22:25"
     }
   ]
 }

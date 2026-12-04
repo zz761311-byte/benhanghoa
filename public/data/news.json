@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-04 15:01",
+  "updated_at": "2026-12-04 16:00",
   "items": [
+    {
+      "id": "rdvkr",
+      "title": "India’s Gasoline Benchmark Falls 28% but Pain at the Pump Persists",
+      "title_vi": "Tiêu chuẩn xăng dầu của Ấn Độ giảm 28% nhưng nỗi đau ở máy bơm vẫn tồn tại",
+      "summary_vi": "Ấn Độ đã thấy nhẹ nhõm hơn sau cuộc khủng hoảng năng lượng vào tháng trước, khi giá xăng chuẩn của nước này lần đầu tiên giảm xuống dưới 100 USD/thùng kể từ đầu năm tài chính này. Giá đã giảm 28,5% so với mức đỉnh tháng 10 là gần 140 USD/thùng xuống còn 99,66 USD/thùng,",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_4nrtfiq13u.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Gasoline-Benchmark-Falls-28-but-Pain-at-the-Pump-Persists.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-04 16:00"
+    },
+    {
+      "id": "krkym0",
+      "title": "Tightening supplies could add hustle and bustle to grain markets",
+      "title_vi": "Nguồn cung thắt chặt có thể tạo thêm sự hối hả cho thị trường ngũ cốc",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.farmprogress.com/marketing/tightening-supplies-could-add-hustle-and-bustle-to-grain-markets",
+      "source": "Farm Progress",
+      "category": "agri",
+      "published": "2026-12-04 15:03"
+    },
     {
       "id": "us5136",
       "title": "Argentina Targets Four More Firms Over Falklands Oil Development",
@@ -189,6 +211,17 @@
       "published": "2026-12-04 03:16"
     },
     {
+      "id": "mtsmdl",
+      "title": "Gold faces a challenging road back to $5,000 - BofA’s Michael Widmer",
+      "title_vi": "Vàng phải đối mặt với con đường đầy thử thách quay trở lại mức 5.000 USD - Michael Widmer của BofA",
+      "summary_vi": "(Kitco News) - Thị trường vàng vẫn được hỗ trợ tốt bởi các nguyên tắc cơ bản tăng giá dài hạn; tuy nhiên, kim loại quý vẫn phải đối mặt với khởi đầu đầy thử thách cho đến năm 2027 và các nhà đầu tư sẽ phải đợi cho đến…",
+      "image": "https://images.kitco.com/img/extract_0_0_1000_561,width_1200,enlarge,format_jpeg/icms/68cc33a8-5758-45fd-9ad1-57e14dd4d4ce.jpeg",
+      "link": "https://www.kitco.com/news/article/2026-12-03/gold-faces-challenging-road-back-5000-bofas-michael-widmer",
+      "source": "Kitco",
+      "category": "metal",
+      "published": "2026-12-04 03:08"
+    },
+    {
       "id": "or8bbf",
       "title": "Agricultural commodity price report",
       "title_vi": "Báo cáo giá nông sản hàng hóa",
@@ -198,17 +231,6 @@
       "source": "High Plains Journal",
       "category": "agri",
       "published": "2026-12-04 03:08"
-    },
-    {
-      "id": "1ncg1xs",
-      "title": "Renewables Really Do Lower Electricity Prices. The Bill Is Hiding It",
-      "title_vi": "Năng lượng tái tạo thực sự làm giảm giá điện. Dự luật đang che giấu nó",
-      "summary_vi": "Trong nhiều năm, cuộc tranh luận về chi phí điện tái tạo đã bị mắc kẹt giữa hai bộ số. Những người ủng hộ chỉ ra sự sụt giảm ngoạn mục về chi phí của các tấm pin mặt trời và tua-bin gió. Các nhà phê bình chỉ ra hóa đơn tiền điện, mở rộng lưới điện, trợ cấp, cân bằng chi phí và",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_yij6lz2z07.jpg",
-      "link": "https://oilprice.com/Alternative-Energy/Solar-Energy/Renewables-Really-Do-Lower-Electricity-Prices-The-Bill-Is-Hiding-It.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-04 03:00"
     },
     {
       "id": "19zvhft",
@@ -365,17 +387,6 @@
       "published": "2026-12-03 18:40"
     },
     {
-      "id": "t2lae4",
-      "title": "Gold Prices Ease as Investors Await US Employment Data and Assess Fed Rate Outlook",
-      "title_vi": "Giá vàng giảm nhẹ khi các nhà đầu tư chờ đợi dữ liệu việc làm của Mỹ và đánh giá triển vọng lãi suất của Fed",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-ease-investors-await-102852926.html",
-      "source": "Yahoo Finance",
-      "category": "metal",
-      "published": "2026-12-03 17:28"
-    },
-    {
       "id": "vh2hvv",
       "title": "Oil City's role in the gas prices Americans pay today | Opinion - Erie Times-News",
       "title_vi": "Vai trò của Thành phố Dầu mỏ trong giá xăng mà người Mỹ phải trả ngày nay | Ý kiến ​​- Erie Times-News",
@@ -519,6 +530,17 @@
       "published": "2026-12-03 04:31"
     },
     {
+      "id": "ir3s32",
+      "title": "USW Takes 2026 Crop Quality Report Directly to African Wheat Customers",
+      "title_vi": "USW gửi trực tiếp báo cáo chất lượng cây trồng năm 2026 tới khách hàng lúa mì ở Châu Phi",
+      "summary_vi": "Lúa mì Hoa Kỳ đưa vụ lúa mì năm 2026 của Hoa Kỳ đến thẳng khách hàng châu Phi, tổ chức các buổi hội thảo về chất lượng cây trồng cho các nhà xay xát ở Châu Phi cận Sahara.",
+      "image": "https://uswheat.org/wp-content/uploads/2026/12/Banner-scaled.jpg",
+      "link": "https://uswheat.org/wheatletter/usw-takes-2026-crop-quality-report-directly-to-african-wheat-customers/",
+      "source": "U.S. Wheat Associates",
+      "category": "agri",
+      "published": "2026-12-03 04:15"
+    },
+    {
       "id": "f3mpd6",
       "title": "EXCLUSIVE: Exxon inspects large Venezuela oil project in which Russia has a stake, sources say",
       "title_vi": "ĐỘC QUYỀN: Exxon kiểm tra dự án dầu lớn của Venezuela mà Nga có cổ phần, các nguồn tin cho biết",
@@ -528,28 +550,6 @@
       "source": "Reuters",
       "category": "energy",
       "published": "2026-12-03 04:09"
-    },
-    {
-      "id": "1u8yfui",
-      "title": "Grain Prices Rise as Corn Breaks November High and Soybeans Gain",
-      "title_vi": "Giá ngũ cốc tăng khi ngô phá vỡ mức cao nhất trong tháng 11 và đậu nành tăng",
-      "summary_vi": "Ngô, đậu nành và lúa mì Chicago đóng cửa tăng giá do nhu cầu của Trung Quốc, sản xuất ethanol và lo ngại về nguồn cung toàn cầu đã hỗ trợ giá ngũ cốc bất chấp đồng đô la vững.",
-      "image": "https://www.agrolatam.com/files/image/84/84960/6b10880beefcf_600_315!.jpg?s=a50a06e40837b21f4d70166092b81602&d=1796245691",
-      "link": "https://www.agrolatam.com/usa/news/grain-prices-rise-as-corn-breaks-november-high-and-soybeans-gain/",
-      "source": "AgroLatam",
-      "category": "agri",
-      "published": "2026-12-03 04:09"
-    },
-    {
-      "id": "dvf6b8",
-      "title": "$600 Million Refinancing and a 2027 EBITDA Outlook Lift Westrock Coffee (NASDAQ:WEST) 11%",
-      "title_vi": "Khoản tái cấp vốn 600 triệu USD và Triển vọng EBITDA năm 2027 nâng Westrock Coffee (NASDAQ:WEST) 11%",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://kalkine.ca/news/consumer/600-million-refinancing-and-a-2027-ebitda-outlook-lift-westrock-coffee-nasdaqwest-11",
-      "source": "kalkine.ca",
-      "category": "soft",
-      "published": "2026-12-03 02:32"
     }
   ]
 }

@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-04 17:00",
+  "updated_at": "2026-12-04 18:00",
   "items": [
+    {
+      "id": "ima1ks",
+      "title": "Europe Is Burning Through Its Gas Reserves at the Fastest Pace in a Decade",
+      "title_vi": "Châu Âu đang đốt cháy trữ lượng khí đốt với tốc độ nhanh nhất trong một thập kỷ",
+      "summary_vi": "Kho dự trữ khí đốt tự nhiên của châu Âu đang cạn kiệt với tốc độ nhanh nhất trong một thập kỷ, điều này gây thêm căng thẳng cho nguồn cung trong mùa đông và có nguy cơ tăng giá vào năm tới khi kho dự trữ tiếp tục cạn kiệt. Tính đến ngày 3 tháng 12, các kho lưu trữ khí đốt trên khắp EU chỉ đầy 63%, theo dữ liệu từ Gas",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-04_d41z0qtslm.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Europe-Is-Burning-Through-Its-Gas-Reserves-at-the-Fastest-Pace-in-a-Decade.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-04 17:30"
+    },
+    {
+      "id": "1y1x8xo",
+      "title": "Global Food Prices Ease on Cheaper Sugar, Cereal, UN Says",
+      "title_vi": "Liên Hiệp Quốc cho biết giá lương thực toàn cầu giảm do đường, ngũ cốc rẻ hơn",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/economy/global/global-food-prices-ease-on-cheaper-sugar-cereal-un-says-77c319d5",
+      "source": "WSJ",
+      "category": "soft",
+      "published": "2026-12-04 16:52"
+    },
+    {
+      "id": "hfn5zv",
+      "title": "Gold slips as sturdy dollar reinforces pressure ahead of US jobs data",
+      "title_vi": "Vàng trượt dốc khi đồng đô la mạnh củng cố áp lực trước dữ liệu việc làm của Mỹ",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/world/india/gold-eases-dollar-firms-ahead-us-payrolls-data-2026-12-04/",
+      "source": "Reuters",
+      "category": "metal",
+      "published": "2026-12-04 16:45"
+    },
     {
       "id": "1mlaby8",
       "title": "Silver Price Forecast: XAG/USD struggles to find footing near $43.00",
@@ -66,6 +99,17 @@
       "source": "BVM Sports",
       "category": "soft",
       "published": "2026-12-04 13:37"
+    },
+    {
+      "id": "gniis3",
+      "title": "Gold and Silver Price Forecast: Crypto Selloff Fuels Rally Before NFP",
+      "title_vi": "Dự báo giá vàng và bạc: Nhiên liệu bán tháo tiền điện tử tăng trước NFP",
+      "summary_vi": "Vàng và bạc đạt mức cao nhất trong hai tuần do hoạt động bán tiền điện tử hỗ trợ nhu cầu, trong khi báo cáo việc làm hôm thứ Sáu của Hoa Kỳ có thể kiểm tra sự phục hồi.",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/10/gold-and-silver-precious-metals-02-1.jpg?width=1201",
+      "link": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-crypto-selloff-fuels-rally-before-nfp-1649690",
+      "source": "FXEmpire",
+      "category": "macro",
+      "published": "2026-12-04 13:13"
     },
     {
       "id": "10ofrnh",
@@ -167,17 +211,6 @@
       "published": "2026-12-04 06:00"
     },
     {
-      "id": "tijufs",
-      "title": "Gold and silver rally as weak services hiring offsets resilient U.S. growth - Kitco PM Report",
-      "title_vi": "Vàng và bạc tăng giá khi việc thuê dịch vụ yếu kém bù đắp cho sự tăng trưởng kiên cường của Hoa Kỳ - Báo cáo của Kitco PM",
-      "summary_vi": "(Kitco NewsWire) - Giá vàng và bạc giao ngay tăng mạnh vào cuối phiên giao dịch tại Mỹ hôm thứ Năm, kéo dài sự phục hồi sau mức giảm trong tháng 11 do nhu cầu đầu tư mới, Trung Quốc dai dẳng…",
-      "image": "https://images.kitco.com/img/extract_0_0_1023_576,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
-      "link": "https://www.kitco.com/news/article/2026-12-03/gold-and-silver-rally-weak-services-hiring-offsets-resilient-us-growth",
-      "source": "Kitco",
-      "category": "metal",
-      "published": "2026-12-04 05:18"
-    },
-    {
       "id": "4uxuhl",
       "title": "Senator Cotton is Right to Oppose Price Controls",
       "title_vi": "Thượng nghị sĩ Cotton có quyền phản đối việc kiểm soát giá",
@@ -211,17 +244,6 @@
       "published": "2026-12-04 04:37"
     },
     {
-      "id": "u3m1gh",
-      "title": "AI’s Thirst for Water Is Becoming a Threat to Its Expansion",
-      "title_vi": "Cơn khát nước của AI đang trở thành mối đe dọa cho sự mở rộng của nó",
-      "summary_vi": "Sự bùng nổ AI phụ thuộc vào nguồn đất đai sẵn có và nguồn cung cấp điện, nước đến mức nó đã trở thành một vấn đề bầu cử trong bối cảnh cộng đồng phản đối các trung tâm dữ liệu khổng lồ. Việc tiếp cận lưới điện để cung cấp năng lượng cho máy tính và nước để làm mát các hệ thống đã trở thành một hạn chế chính của sự bùng nổ",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_te1waisiuo.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/AIs-Thirst-for-Water-Is-Becoming-a-Threat-to-Its-Expansion.html",
-      "source": "OilPrice",
-      "category": "macro",
-      "published": "2026-12-04 04:00"
-    },
-    {
       "id": "194j8cp",
       "title": "Soybean Complex Hit With Selling Pressure, Livestock Futures Rebound | Thursday, Dec. 3, 2026",
       "title_vi": "Tổ hợp đậu nành gặp áp lực bán, giá chăn nuôi tương lai phục hồi | Thứ Năm, ngày 3 tháng 12 năm 2026",
@@ -242,17 +264,6 @@
       "source": "American Ag Network",
       "category": "agri",
       "published": "2026-12-04 03:16"
-    },
-    {
-      "id": "mtsmdl",
-      "title": "Gold faces a challenging road back to $5,000 - BofA’s Michael Widmer",
-      "title_vi": "Vàng phải đối mặt với con đường đầy thử thách quay trở lại mức 5.000 USD - Michael Widmer của BofA",
-      "summary_vi": "(Kitco News) - Thị trường vàng vẫn được hỗ trợ tốt bởi các nguyên tắc cơ bản tăng giá dài hạn; tuy nhiên, kim loại quý vẫn phải đối mặt với khởi đầu đầy thử thách cho đến năm 2027 và các nhà đầu tư sẽ phải đợi cho đến…",
-      "image": "https://images.kitco.com/img/extract_0_0_1000_561,width_1200,enlarge,format_jpeg/icms/68cc33a8-5758-45fd-9ad1-57e14dd4d4ce.jpeg",
-      "link": "https://www.kitco.com/news/article/2026-12-03/gold-faces-challenging-road-back-5000-bofas-michael-widmer",
-      "source": "Kitco",
-      "category": "metal",
-      "published": "2026-12-04 03:08"
     },
     {
       "id": "or8bbf",
@@ -539,17 +550,6 @@
       "source": "EnergyNow.com",
       "category": "energy",
       "published": "2026-12-03 05:43"
-    },
-    {
-      "id": "x0k0ti",
-      "title": "US Crude Output to Fall Next Decade on Sub-$70 Brent Price Forecast, EIA Says",
-      "title_vi": "EIA cho biết sản lượng dầu thô của Mỹ sẽ giảm trong thập kỷ tới do dự báo giá dầu Brent dưới 70 USD",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/04/us-crude-output-to-fall-next-decade-on-sub-70-brent-price-forecast-eia-says/",
-      "source": "EnergyNow.com",
-      "category": "energy",
-      "published": "2026-12-03 05:35"
     }
   ]
 }

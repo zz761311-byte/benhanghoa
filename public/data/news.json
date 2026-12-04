@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-05 06:00",
+  "updated_at": "2026-12-05 06:20",
   "items": [
+    {
+      "id": "16w5ipr",
+      "title": "Brazil Soybean Outlook Remains Stable Despite Declining Soil Moisture",
+      "title_vi": "Triển vọng đậu nành Brazil vẫn ổn định mặc dù độ ẩm đất giảm",
+      "summary_vi": "Lượng mưa dưới mức bình thường ở miền trung Brazil gây ra rủi ro hạn chế đối với năng suất đậu tương, nhưng độ ẩm đất giảm có thể đe dọa vụ ngô safrinha sắp tới.",
+      "image": "https://www.agrolatam.com/files/image/85/85081/6b134693297f2_600_315!.jpg?s=9b28ccaa1fa9fd7dceb544227e41050b&d=1796425510",
+      "link": "https://www.agrolatam.com/usa/weather/brazil-soybean-outlook-remains-stable-despite-declining-soil-moisture/",
+      "source": "AgroLatam",
+      "category": "agri",
+      "published": "2026-12-05 06:15"
+    },
+    {
+      "id": "ikdsxv",
+      "title": "Crude markets ignore attacks, focus on surplus",
+      "title_vi": "Thị trường dầu thô bỏ qua các cuộc tấn công, tập trung vào thặng dư",
+      "summary_vi": "Giá dầu tăng khiêm tốn do tồn kho làm giảm bớt rủi ro địa chính trị",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627",
+      "link": "https://www.ogj.com/general-interest/economics-markets/article/55423235/crude-markets-ignore-attacks-focus-on-surplus",
+      "source": "Oil & Gas Journal",
+      "category": "energy",
+      "published": "2026-12-05 06:14"
+    },
     {
       "id": "mo67uj",
       "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
@@ -528,28 +550,6 @@
       "source": "Miami Herald",
       "category": "metal",
       "published": "2026-12-03 23:00"
-    },
-    {
-      "id": "v6t8jv",
-      "title": "Independent Fiscal Office Reports Slight Decrease In 3rd Quarter Natural Gas Production, Drop In Natural Gas Prices",
-      "title_vi": "Báo cáo của Văn phòng Tài chính Độc lập Giảm nhẹ Sản lượng Khí đốt Tự nhiên trong Quý 3, Giá Khí đốt Tự nhiên Giảm",
-      "summary_vi": "Vào ngày 3 tháng 12, Văn phòng Tài chính Độc lập đã báo cáo sản lượng khí đốt tự nhiên trong quý 3 ở Pennsylvania giảm nhẹ và ...",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh641ZrWqpSpGovL47bxGc6PWOGLFIXX1-qidcOGBMibmQloEH0vPrUcjpibXqF9qIiMFJnHdPlor3jkOGE46HEUmqPVEgXxAV1-wcj5uXGNf0p9rNQyyh7VXKzL-F5TPfHaLErYLWQq9gilx290seQHx1dTTnzF7CJqb-G_v2_Rm5H3L3QBhQWGCN_0Q4p/w1200-h630-p-k-no-nu/IFOnaturalGasPrices120326.jpg",
-      "link": "http://paenvironmentdaily.blogspot.com/2026/12/independent-fiscal-office-report-slight.html",
-      "source": "PA Environment Digest Blog",
-      "category": "energy",
-      "published": "2026-12-03 22:18"
-    },
-    {
-      "id": "1ybljdr",
-      "title": "Drones Hit Russia’s Nizhnekamsk Industrial Zone as Refining Crisis Deepens",
-      "title_vi": "Máy bay không người lái tấn công Khu công nghiệp Nizhnekamsk của Nga khi khủng hoảng tinh chế ngày càng sâu sắc",
-      "summary_vi": "Sản lượng xăng của Nga giảm khoảng 20% ​​so với nhu cầu trong nước trong tháng 11, buộc Moscow phải tăng nhập khẩu nhiên liệu.",
-      "image": "https://static.kyivpost.com/storage/2026/11/16/3a2700444f3124648946559a4f489d28.png?w=1200&q=90&f=jpg",
-      "link": "https://www.kyivpost.com/post/91932",
-      "source": "Kyiv Post",
-      "category": "energy",
-      "published": "2026-12-03 21:41"
     }
   ]
 }

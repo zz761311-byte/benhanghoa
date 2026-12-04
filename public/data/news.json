@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-04 07:00",
+  "updated_at": "2026-12-04 08:01",
   "items": [
+    {
+      "id": "lo9xlp",
+      "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down",
+      "title_vi": "Triển vọng vàng, bạc: Các mối quan hệ cũ tan vỡ khi tiền điện tử tan chảy",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.forex.com/ie/news-and-analysis/gold-silver-outlook-old-relationships-break-down-as-crypto-melts-down/",
+      "source": "FOREX.com",
+      "category": "metal",
+      "published": "2026-12-04 07:28"
+    },
     {
       "id": "1rm6us",
       "title": "The Permian&#039;s Next Oil Boom Lies Deeper",
@@ -134,6 +145,17 @@
       "published": "2026-12-04 01:04"
     },
     {
+      "id": "19moa19",
+      "title": "Why U.S. Gasoline Prices Have Plunged by Nearly $1 Per Gallon",
+      "title_vi": "Tại sao giá xăng ở Mỹ lại giảm gần 1 USD/gallon",
+      "summary_vi": "Giá dầu thô giảm, hỗn hợp xăng mùa đông rẻ hơn, tồn kho cải thiện và nhu cầu theo mùa yếu hơn đang khiến giá xăng ở Mỹ giảm hơn là cố ý thao túng chính trị.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-02_lamrbsa6hb.jpg",
+      "link": "https://oilprice.com/Energy/Energy-General/Why-US-Gasoline-Prices-Have-Plunged-by-Nearly-1-Per-Gallon.html",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "category": "energy",
+      "published": "2026-12-04 00:00"
+    },
+    {
       "id": "tfzmme",
       "title": "Analysis: Nowwa Coffee ups the ante in China’s coffee price war with fresh investor backing",
       "title_vi": "Phân tích: Nowwa Coffee nâng cao vị thế trong cuộc chiến giá cà phê ở Trung Quốc với sự ủng hộ mới của nhà đầu tư",
@@ -253,6 +275,17 @@
       "source": "Farmtario",
       "category": "agri",
       "published": "2026-12-03 18:40"
+    },
+    {
+      "id": "t2lae4",
+      "title": "Gold Prices Ease as Investors Await US Employment Data and Assess Fed Rate Outlook",
+      "title_vi": "Giá vàng giảm nhẹ khi các nhà đầu tư chờ đợi dữ liệu việc làm của Mỹ và đánh giá triển vọng lãi suất của Fed",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-ease-investors-await-102852926.html",
+      "source": "Yahoo Finance",
+      "category": "metal",
+      "published": "2026-12-03 17:28"
     },
     {
       "id": "1bvmtcx",
@@ -517,39 +550,6 @@
       "source": "The Dark Side Of The Boom",
       "category": "macro",
       "published": "2026-12-02 21:02"
-    },
-    {
-      "id": "1je5qd",
-      "title": "Oil & Gas Outlook 2027: New frontiers, rules under review",
-      "title_vi": "Triển vọng Dầu khí 2027: Biên giới mới, các quy tắc đang được xem xét",
-      "summary_vi": "Một số quốc gia chuẩn bị bổ sung nền tảng và khối lượng xuất khẩu, trong khi những quốc gia khác dự kiến ​​sẽ dựa nhiều hơn vào khí đốt nhập khẩu. Bầu cử, giấy phép và sức mạnh hợp đồng ...",
-      "image": "https://cdnimg.bnamericas.com/VviJDDlBkLNPNaVpZLnhTakZUyPZjXsUhgUfynccxFIhVGjDnUCvWtufnXjKHwue.png",
-      "link": "https://www.bnamericas.com/en/news/oil--gas-outlook-2027-new-frontiers-rules-under-review",
-      "source": "BNamericas",
-      "category": "energy",
-      "published": "2026-12-02 20:58"
-    },
-    {
-      "id": "jp13vn",
-      "title": "Flood warning issued for Brevard area around St. Johns",
-      "title_vi": "Cảnh báo lũ lụt được đưa ra cho khu vực Brevard xung quanh St. Johns",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.floridatoday.com/story/weather/2026/12/02/flood-warning-issued-for-brevard-area-around-st-johns/93048207007/",
-      "source": "Florida Today",
-      "category": "soft",
-      "published": "2026-12-02 20:54"
-    },
-    {
-      "id": "17eoxul",
-      "title": "Jumpy Natural Gas Market Scouring Forecasts for Bullish Signals",
-      "title_vi": "Dự báo cọ rửa thị trường khí đốt tự nhiên tăng vọt cho các tín hiệu tăng giá",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://naturalgasintel.com/news/jumpy-natural-gas-market-scouring-forecasts-for-bullish-signals/",
-      "source": "Natural Gas Intelligence",
-      "category": "energy",
-      "published": "2026-12-02 20:46"
     }
   ]
 }

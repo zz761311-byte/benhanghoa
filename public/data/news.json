@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 04:02",
+  "updated_at": "2026-12-05 05:01",
   "items": [
     {
       "id": "1z0ecdl",
@@ -11,6 +11,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-05 04:00"
+    },
+    {
+      "id": "al78gu",
+      "title": "Tourmaline Expands International Natural Gas Price Exposure in Deal With Centalion",
+      "title_vi": "Tourmaline mở rộng giá khí đốt tự nhiên quốc tế trong thỏa thuận với Centalion",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://naturalgasintel.com/news/tourmaline-expands-international-natural-gas-price-exposure-in-deal-with-centalion/",
+      "source": "Natural Gas Intelligence",
+      "category": "energy",
+      "published": "2026-12-05 02:31"
     },
     {
       "id": "tqzvnh",
@@ -539,17 +550,6 @@
       "source": "BNN Bloomberg",
       "category": "metal",
       "published": "2026-12-03 21:38"
-    },
-    {
-      "id": "1uhgjs1",
-      "title": "From Tbilisi to Roasting in D.C., Shavi Coffee Builds a U.S. Presence",
-      "title_vi": "Từ Tbilisi đến rang xay ở D.C., Shavi Coffee xây dựng sự hiện diện tại Hoa Kỳ",
-      "summary_vi": "Với vô số giải thưởng về rang xay và mạng lưới bán lẻ đã được thiết lập ở quê nhà Georgia, Shavi Coffee đang giới thiệu mình với nhiều khách hàng Hoa Kỳ hơn thông qua hoạt động rang xay ở Washington D.C. ...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/03/from-tbilisi-to-roasting-in-d-c-shavi-coffee-builds-a-u-s-presence/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-03 21:13"
     }
   ]
 }

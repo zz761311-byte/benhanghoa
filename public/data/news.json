@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 03:00",
+  "updated_at": "2026-12-06 04:00",
   "items": [
     {
       "id": "wmpbwg",
@@ -11,6 +11,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-06 03:00"
+    },
+    {
+      "id": "m23s1c",
+      "title": "Gold and silver forecast: Precious metals extend drop but seasonality hopes keeps bullish case alive",
+      "title_vi": "Dự báo vàng và bạc: Kim loại quý tiếp tục giảm nhưng hy vọng theo mùa giúp duy trì xu hướng tăng giá",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.forex.com/ie/news-and-analysis/gold-and-silver-forecast-precious-metals-extend-drop-but-seasonality-hopes-keeps-bullish-case-alive/",
+      "source": "FOREX.com",
+      "category": "metal",
+      "published": "2026-12-06 02:07"
     },
     {
       "id": "sx64gn",
@@ -418,17 +429,6 @@
       "source": "Farm Progress",
       "category": "agri",
       "published": "2026-12-04 15:03"
-    },
-    {
-      "id": "1b2keph",
-      "title": "Gold, Silver Outlook: Old Relationships Break Down as Crypto Melts Down",
-      "title_vi": "Triển vọng vàng, bạc: Các mối quan hệ cũ tan vỡ khi tiền điện tử tan chảy",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.investing.com/analysis/gold-silver-outlook-old-relationships-break-down-as-crypto-melts-down-200692887",
-      "source": "Investing.com",
-      "category": "metal",
-      "published": "2026-12-04 14:33"
     },
     {
       "id": "cu7ta1",

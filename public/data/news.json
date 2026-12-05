@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 04:00",
+  "updated_at": "2026-12-06 04:34",
   "items": [
     {
       "id": "wmpbwg",
@@ -497,6 +497,17 @@
       "published": "2026-12-04 04:59"
     },
     {
+      "id": "4d3d2h",
+      "title": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+      "title_vi": "Các tuyến đường thay thế cho dầu khí Trung Đông do sự gián đoạn của Hormuz",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/04/alternative-routes-for-middle-east-oil-and-gas-due-to-hormuz-disruption/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-04 04:56"
+    },
+    {
       "id": "n207ij",
       "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
       "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
@@ -539,17 +550,6 @@
       "source": "High Plains Journal",
       "category": "agri",
       "published": "2026-12-04 03:08"
-    },
-    {
-      "id": "19zvhft",
-      "title": "Copper Price December 4 2026",
-      "title_vi": "Giá đồng ngày 4 tháng 12 năm 2026",
-      "summary_vi": "Hợp đồng tương lai đồng ngày 27 tháng 3 sẽ kết thúc vào ngày 4 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
-      "image": "https://robinhood.com/api/public/og/event?id=63759d7a-1e4f-4bca-875e-07ac8378bc58",
-      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/copper-price-december-4-2026-dec-04-2026/",
-      "source": "Robinhood",
-      "category": "metal",
-      "published": "2026-12-04 02:47"
     }
   ]
 }

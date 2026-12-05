@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 06:20",
+  "updated_at": "2026-12-05 07:00",
   "items": [
     {
       "id": "16w5ipr",
@@ -57,6 +57,17 @@
       "published": "2026-12-05 03:43"
     },
     {
+      "id": "rsg3us",
+      "title": "Registration Opens For Silver Anniversary Forecast Event",
+      "title_vi": "Đăng ký mở cho sự kiện dự báo kỷ niệm bạc",
+      "summary_vi": "25 năm trước, các giám đốc điều hành đài truyền hình đã bắt đầu có thói quen tụ tập để cùng nhau nhìn về phía trước và họ vẫn tiếp tục quay lại. Dự báo năm 2028 đánh dấu kỷ niệm bạc của hội nghị vào tháng 11 tới tại New York, với số ghế hiện có sẵn ở mức giá tốt nhất.",
+      "image": "https://rbr.com/wp-content/uploads/Forecast-2028.jpg",
+      "link": "https://rbr.com/registration-opens-for-silver-anniversary-forecast-event/",
+      "source": "Radio & Television Business Report",
+      "category": "metal",
+      "published": "2026-12-05 03:21"
+    },
+    {
       "id": "al78gu",
       "title": "Tourmaline Expands International Natural Gas Price Exposure in Deal With Centalion",
       "title_vi": "Tourmaline mở rộng giá khí đốt tự nhiên quốc tế trong thỏa thuận với Centalion",
@@ -66,6 +77,17 @@
       "source": "Natural Gas Intelligence",
       "category": "energy",
       "published": "2026-12-05 02:31"
+    },
+    {
+      "id": "p3bzer",
+      "title": "USDA Reports Leave Grain Markets Moving Sideways as Oklahoma Growers Weigh Wheat and ARC/PLC Decisions",
+      "title_vi": "Báo cáo của USDA khiến thị trường ngũ cốc đi ngang khi người trồng ở Oklahoma cân nhắc các quyết định về lúa mì và ARC/PLC",
+      "summary_vi": "Sau khi công bố các báo cáo mới nhất của USDA, Giám đốc Trang trại KC Sheperd đã trò chuyện với Chuyên gia Tiếp thị Cây trồng Todd Hubbs của Đại học Bang Oklahoma để phân tích ý nghĩa của các con số đối với ...",
+      "image": "https://oklahomafarmreport.linkedupradio.com/assets/images/wordpress/2cd601832aad/toddhubbs-1-aff1ea8d15a4551b0f46.png",
+      "link": "https://oklahomafarmreport.com/ag-news-blog/964118",
+      "source": "Oklahoma Farm Report",
+      "category": "agri",
+      "published": "2026-12-05 01:50"
     },
     {
       "id": "tqzvnh",
@@ -528,28 +550,6 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-03 23:33"
-    },
-    {
-      "id": "1eesoxq",
-      "title": "Natural gas generation set summer record as renewables gained market share",
-      "title_vi": "Sản xuất khí đốt tự nhiên lập kỷ lục mùa hè khi năng lượng tái tạo giành được thị phần",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KVWVHN1VDQVpCb3VNcjZGS2pwd2M5dHlFZjNHemFzN3dpN01oUHBwV2EwaTg0RHNmZHRCbF9YRTZyX29CZHZTOFZUd0pzNkJ0TWswTkNPNWotUzNKMXhXVVNaSQ?oc=5",
-      "source": "U.S. Energy Information Administration (EIA) (.gov)",
-      "category": "energy",
-      "published": "2026-12-03 23:00"
-    },
-    {
-      "id": "1izl59i",
-      "title": "Mexico's Sheinbaum optimistic on US tariff relief on autos, metals ahead of G20",
-      "title_vi": "Sheinbaum của Mexico lạc quan về việc Mỹ giảm thuế đối với ô tô, kim loại trước G20",
-      "summary_vi": "MEXICO CITY, ngày 3 tháng 12 (Reuters) – Tổng thống Mexico Claudia Sheinbaum cho biết hôm thứ Năm rằng chính phủ của bà rất lạc quan về việc đạt được một thỏa thuận thương mại tạm thời, giảm thuế theo Mục 232 của Hoa Kỳ đối với ô tô và kim loại trước hội nghị thượng đỉnh các nhà lãnh đạo G20 ở Mỹ vào cuối tháng này.",
-      "image": "https://www.mcclatchy-wires.com/public/incoming/gp1wbh/picture318377319/alternates/LANDSCAPE_1200/1cf2ef43-58cc-4467-a654-60a0eebd63c5",
-      "link": "https://www.miamiherald.com/news/nation-world/world/article318377419.html",
-      "source": "Miami Herald",
-      "category": "metal",
-      "published": "2026-12-03 23:00"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-06T22:00:27.869Z",
+ "capNhat": "2026-12-06T23:00:55.198Z",
  "nguon": "Yahoo Finance",
  "soMatHang": 18,
  "tyGia": {
@@ -729,10 +729,10 @@
     3783.3
    ],
    "giaoNgay": {
-    "gia": 3795.1499,
-    "lechSoVoiHopDong": -0.31,
+    "gia": 3796.49,
+    "lechSoVoiHopDong": -0.35,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-06T22:00:19Z"
+    "capNhat": "2026-12-06T23:00:49Z"
    }
   },
   "bac": {
@@ -789,7 +789,7 @@
     "gia": 46.3535,
     "lechSoVoiHopDong": -0.5,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-06T22:00:18Z"
+    "capNhat": "2026-12-06T23:00:48Z"
    }
   },
   "dong": {
@@ -897,7 +897,7 @@
     "gia": 1378.9,
     "lechSoVoiHopDong": -2.12,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-06T22:00:22Z"
+    "capNhat": "2026-12-06T23:00:52Z"
    }
   },
   "nhom": {

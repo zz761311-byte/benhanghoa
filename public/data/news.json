@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 03:00",
+  "updated_at": "2026-12-07 04:00",
   "items": [
     {
       "id": "1buuumj",
@@ -121,6 +121,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-05 23:00"
+    },
+    {
+      "id": "12gp5m5",
+      "title": "What will it take to help wheat futures rally in 2027?",
+      "title_vi": "Điều gì sẽ giúp giá lúa mì kỳ hạn tăng vào năm 2027?",
+      "summary_vi": "Năm 2026 là một năm biến động đối với giá lúa mì kỳ hạn. Có rất nhiều ngày giao dịch đầy biến động dường như xoay quanh tình trạng leo thang chiến tranh ở khu vực Biển Đen và những lo ngại về thời tiết toàn cầu. Giá lúa mì kỳ hạn tăng trong suốt mùa hè, dường như thách thức lực hấp dẫn. Hợp đồng tương lai lúa mì Chicago tháng 12 năm 2026 đạt đỉnh",
+      "image": "https://hpj.com/wp-content/uploads/2025/04/iStock-1483119255.jpg",
+      "link": "https://hpj.com/2026/12/05/what-will-it-take-to-help-wheat-futures-rally-in-2027/",
+      "source": "High Plains Journal",
+      "category": "agri",
+      "published": "2026-12-05 21:11"
     },
     {
       "id": "1r48pi2",
@@ -464,12 +475,12 @@
       "published": "2026-12-04 15:03"
     },
     {
-      "id": "1rmhjfq",
-      "title": "Live Platinum Price in Kuwaiti Dinar (KWD)",
-      "title_vi": "Giá bạch kim trực tiếp bằng Dinar Kuwait (KWD)",
-      "summary_vi": "Giá bạch kim trực tiếp bằng đồng dinar Kuwait (KWD), 24/5. Theo dõi giá bạch kim trên troy ounce, gam và kg trên các thị trường kim loại quý lớn trên thế giới.",
+      "id": "1rmhioc",
+      "title": "Live Platinum Price in Polish Zloty (PLN)",
+      "title_vi": "Giá bạch kim trực tiếp bằng Zloty Ba Lan (PLN)",
+      "summary_vi": "Giá bạch kim trực tiếp bằng zlotys Ba Lan (PLN), 24/5. Theo dõi giá bạch kim trên troy ounce, gram và kg trên các thị trường kim loại quý lớn trên thế giới.",
       "image": "https://goldbroker.com/assets/og/og-image-en.png",
-      "link": "https://goldbroker.com/charts/platinum-price/kwd",
+      "link": "https://goldbroker.com/charts/platinum-price/pln",
       "source": "GoldBroker",
       "category": "metal",
       "published": "2026-12-04 15:00"
@@ -539,17 +550,6 @@
       "source": "Startup Fortune",
       "category": "metal",
       "published": "2026-12-04 08:50"
-    },
-    {
-      "id": "4uxuhl",
-      "title": "Senator Cotton is Right to Oppose Price Controls",
-      "title_vi": "Thượng nghị sĩ Cotton có quyền phản đối việc kiểm soát giá",
-      "summary_vi": "Thượng nghị sĩ Tom Cotton (R-Ar.) đã chỉ trích việc kiểm soát giá trong cuộc họp kín vào đầu tuần này vào thứ Ba. Ông đã xác định chính xác rằng những đề xuất này",
-      "image": "https://atr.org/wp-content/uploads/2026/12/1280px-Tom_Cotton_16504285619.jpg",
-      "link": "https://atr.org/senator-cotton-is-right-to-oppose-price-controls/",
-      "source": "Americans for Tax Reform",
-      "category": "soft",
-      "published": "2026-12-04 05:13"
     }
   ]
 }

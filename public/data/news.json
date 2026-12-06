@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 20:00",
+  "updated_at": "2026-12-06 21:00",
   "items": [
     {
       "id": "q66129",
@@ -66,6 +66,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-05 23:00"
+    },
+    {
+      "id": "1r48pi2",
+      "title": "Why Jewelry May Not Get Much Cheaper This Holiday Season As Gold And Silver Prices Fall",
+      "title_vi": "Tại sao đồ trang sức có thể không rẻ hơn nhiều trong mùa lễ này khi giá vàng và bạc giảm",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.forbes.com/sites/conormurray/2026/12/05/gold-and-silver-prices-are-falling-but-dont-expect-jewelry-to-get-much-cheaper-before-the-holidays/",
+      "source": "Forbes",
+      "category": "metal",
+      "published": "2026-12-05 21:00"
     },
     {
       "id": "1xmztgd",
@@ -398,17 +409,6 @@
       "published": "2026-12-04 16:52"
     },
     {
-      "id": "cp7j0v",
-      "title": "Gold Falls 1.8% as Federal Reserve Rate Expectations Weigh on Prices Despite Weekly Gains",
-      "title_vi": "Vàng giảm 1,8% do kỳ vọng về lãi suất của Cục Dự trữ Liên bang đè nặng lên giá bất chấp mức tăng hàng tuần",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-falls-1-8-federal-095007893.html",
-      "source": "Yahoo Finance",
-      "category": "metal",
-      "published": "2026-12-04 16:50"
-    },
-    {
       "id": "1mlaby8",
       "title": "Silver Price Forecast: XAG/USD struggles to find footing near $43.00",
       "title_vi": "Dự báo giá bạc: XAG/USD đấu tranh để tìm chỗ đứng gần $43,00",
@@ -440,6 +440,17 @@
       "source": "Farm Progress",
       "category": "agri",
       "published": "2026-12-04 15:03"
+    },
+    {
+      "id": "bbg4mv",
+      "title": "Enter winter with fresh selling strategies",
+      "title_vi": "Bước vào mùa đông với chiến lược bán hàng mới",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
+      "source": "Farm Progress",
+      "category": "agri",
+      "published": "2026-12-04 15:00"
     },
     {
       "id": "cu7ta1",
@@ -539,17 +550,6 @@
       "source": "Successful Farming",
       "category": "agri",
       "published": "2026-12-04 03:37"
-    },
-    {
-      "id": "uht8gd",
-      "title": "AgMarket Early Morning Market Analysis 12/03/26",
-      "title_vi": "AgMarket Phân tích thị trường buổi sáng sớm 03/12/26",
-      "summary_vi": "Ngày 3 tháng 12 năm 2026 Vào giờ này: Thị trường ngô giảm 1-2c, đậu nành giảm 2-3c, lúa mì giảm 2-3c Dầu thô giảm 1,41 USD, -Thị trường chứng khoán đang giao dịch thấp hơn sáng nay sau 4 ngày bán cao hơn.",
-      "image": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/2470/2023/10/19115142/Basic-Logo-Background-Template-for-Web1021-x-640-px-21-898x563.jpg",
-      "link": "https://www.americanagnetwork.com/2026/12/03/agmarket-early-morning-market-analysis-12-03-26/",
-      "source": "American Ag Network",
-      "category": "agri",
-      "published": "2026-12-04 03:16"
     }
   ]
 }

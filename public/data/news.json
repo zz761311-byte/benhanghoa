@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-07 19:01",
+  "updated_at": "2026-12-07 20:01",
   "items": [
+    {
+      "id": "146qv5e",
+      "title": "European Gas Falls Below €80 for First Time Since October",
+      "title_vi": "Khí đốt châu Âu lần đầu tiên giảm xuống dưới 80 euro kể từ tháng 10",
+      "summary_vi": "Giá khí đốt tự nhiên chuẩn của châu Âu đã giảm vào đầu ngày thứ Hai khi dòng LNG từ Hoa Kỳ tiếp tục hướng đến châu Âu thay vì châu Á, một sự nhẹ nhõm nhỏ cho lục địa này đang phải đối mặt với mùa đông với mức tồn kho khí đốt thấp nhất trong một thập kỷ. Giá tháng trước tại Hà Lan",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_keml8vrqex.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-07 19:30"
+    },
     {
       "id": "idfk18",
       "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
@@ -11,6 +22,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-07 18:00"
+    },
+    {
+      "id": "1mj7z3u",
+      "title": "Get Ready for the Natural-Gas Building Boom",
+      "title_vi": "Hãy sẵn sàng cho sự bùng nổ xây dựng khí đốt tự nhiên",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.barrons.com/articles/williams-diamondback-oil-gas-building-boom-eac9feca",
+      "source": "Barron's",
+      "category": "energy",
+      "published": "2026-12-07 17:55"
     },
     {
       "id": "1o8itja",
@@ -121,17 +143,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-07 03:00"
-    },
-    {
-      "id": "ehb0ey",
-      "title": "London&#039;s AI Boom Is Short on Jobs, Oxford Economics Warns",
-      "title_vi": "Sự bùng nổ AI của London đang thiếu việc làm, Oxford Economics cảnh báo",
-      "summary_vi": "Các nhà kinh tế cho biết, sự bùng nổ trong chi tiêu cho AI đang khiến London một lần nữa trở thành “động lực tăng trưởng của Vương quốc Anh” khi nước này sẽ được hưởng lợi từ nguồn đầu tư cao hơn so với các nước châu Âu khác. Phân tích của Oxford Economics đã gợi ý rằng sự gia tăng đầu tư vào thông tin và truyền thông",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-04_yevhbpwl63.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/Londons-AI-Boom-Is-Short-on-Jobs-Oxford-Economics-Warns.html",
-      "source": "OilPrice",
-      "category": "macro",
-      "published": "2026-12-07 01:00"
     },
     {
       "id": "m23s1c",
@@ -539,17 +550,6 @@
       "source": "FXEmpire",
       "category": "metal",
       "published": "2026-12-04 16:15"
-    },
-    {
-      "id": "krkym0",
-      "title": "Tightening supplies could add hustle and bustle to grain markets",
-      "title_vi": "Nguồn cung thắt chặt có thể tạo thêm sự hối hả cho thị trường ngũ cốc",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.farmprogress.com/marketing/tightening-supplies-could-add-hustle-and-bustle-to-grain-markets",
-      "source": "Farm Progress",
-      "category": "agri",
-      "published": "2026-12-04 15:03"
     }
   ]
 }

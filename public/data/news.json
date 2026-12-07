@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 06:01",
+  "updated_at": "2026-12-08 06:52",
   "items": [
     {
       "id": "182v7yz",
@@ -22,6 +22,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-08 05:00"
+    },
+    {
+      "id": "14l1b49",
+      "title": "Natural Gas Price Forecast — NGF27 ($3.490) $3.66 Upside Target on 21 Bcf/d LNG",
+      "title_vi": "Dự báo giá khí đốt tự nhiên - NGF27 ($3,490) $3,66 Mục tiêu tăng giá trên 21 Bcf/ngày LNG",
+      "summary_vi": "Tin tức giao dịch Khí đốt tự nhiên tháng 1 giảm 2,6% xuống còn 3,490 USD do các mô hình nhẹ cắt giảm nhu cầu sưởi ấm và lượng dự trữ dư thừa đạt 200 Bcf, nhưng khí cấp LNG là 21 Bcf/ngày ...",
+      "image": "/Warehouse/content/pics/pic_88_d_42baf6b2-d65d-4b4b-a98b-f6cab8a6c198.png?1=1",
+      "link": "https://www.tradingnews.com/news/january-natural-gas-slides-26-to-3490-on-mild-models-21-bcfd-lng-keeps-366-usd-in-play",
+      "source": "TradingNEWS",
+      "category": "energy",
+      "published": "2026-12-08 04:04"
     },
     {
       "id": "nn3b0q",
@@ -506,17 +517,6 @@
       "source": "Oklahoma Farm Report",
       "category": "agri",
       "published": "2026-12-04 23:26"
-    },
-    {
-      "id": "116vmi3",
-      "title": "US natural gas futures fall on mild weather forecast",
-      "title_vi": "Giá khí đốt tự nhiên của Mỹ giảm do dự báo thời tiết ôn hòa",
-      "summary_vi": "Giá khí đốt tự nhiên của Mỹ giảm vào thứ Sáu do dự báo chỉ ra nhiệt độ trên mức bình thường trên khắp nửa phía đông đất nước. Thời tiết ấm hơn làm giảm nhu cầu dự kiến ​​về nhiên liệu sưởi ấm và tồn kho cao hơn mức trung bình 5 năm. Giá khí đốt tự nhiên giao tháng 1 trên Nymex giảm 0,032 USD, tương đương 0,9%, xuống 3,627 USD/triệu",
-      "image": "/media/2026/04/Market-Research_1200x600_15-1.jpg",
-      "link": "https://primexbt.com/news/us-natural-gas-futures-fall-on-mild-weather-forecast/",
-      "source": "PrimeXBT",
-      "category": "energy",
-      "published": "2026-12-04 23:03"
     },
     {
       "id": "p3b4is",

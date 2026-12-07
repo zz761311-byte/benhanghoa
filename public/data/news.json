@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-07 15:01",
+  "updated_at": "2026-12-07 16:01",
   "items": [
+    {
+      "id": "104nnln",
+      "title": "Cyberattack Forces LG Energy Solution to Halt Battery Production Worldwide",
+      "title_vi": "Cuộc tấn công mạng buộc LG Energy Solution phải ngừng sản xuất pin trên toàn thế giới",
+      "summary_vi": "LG Energy Solution đã đình chỉ sản xuất pin trên toàn thế giới sau một cuộc tấn công mạng, công ty cho biết hôm nay trong một hồ sơ pháp lý, theo trích dẫn của Reuters. Cuộc tấn công mạng được phát hiện sớm vào Chủ nhật. Tội phạm mạng nhắm vào các hệ thống PC dựa trên đám mây của LG Energy Solution, công ty",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_biz3byour8.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Cyberattack-Forces-LG-Energy-Solution-to-Halt-Battery-Production-Worldwide.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-07 15:30"
+    },
     {
       "id": "dynyv8",
       "title": "China’s Offshore Wind Power Capacity Smashes Through 50 GW Milestone",
@@ -9,7 +20,7 @@
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_asmk6mtec5.jpg",
       "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Offshore-Wind-Power-Capacity-Smashes-Through-50-GW-Milestone.html",
       "source": "OilPrice",
-      "category": "energy",
+      "category": "metal",
       "published": "2026-12-07 14:15"
     },
     {
@@ -22,6 +33,17 @@
       "source": "FarmWeekNow",
       "category": "agri",
       "published": "2026-12-07 14:00"
+    },
+    {
+      "id": "r8nsv7",
+      "title": "Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns",
+      "title_vi": "Giá dầu phục hồi khi các cuộc tấn công mới làm gia tăng mối lo ngại về nguồn cung ở Trung Đông",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3",
+      "source": "WSJ",
+      "category": "energy",
+      "published": "2026-12-07 13:51"
     },
     {
       "id": "13bfokc",
@@ -110,17 +132,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-06 07:00"
-    },
-    {
-      "id": "1dnsd8f",
-      "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
-      "title_vi": "Các quan chức của Trump tuyên bố Hoa Kỳ có thể nhận được 3,5 tỷ đô la từ thỏa thuận kỳ lạ với Lukoil",
-      "summary_vi": "Hãng tin AP đưa tin trong tuần này, dẫn lời hai chính phủ cấp cao, thỏa thuận được công bố gần đây, trong đó một tập đoàn do Hoa Kỳ đứng đầu đề xuất mua tài sản quốc tế của tập đoàn dầu mỏ khổng lồ Lukoil của Nga, có thể mang lại hơn 3,5 tỷ USD cho Hoa Kỳ nếu nó được thông qua.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-04_rlvuz5hk1c.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
-      "source": "OilPrice",
-      "category": "metal",
-      "published": "2026-12-06 05:00"
     },
     {
       "id": "m23s1c",
@@ -536,17 +547,6 @@
       "summary_vi": "",
       "image": "",
       "link": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
-      "source": "Farm Progress",
-      "category": "agri",
-      "published": "2026-12-04 15:00"
-    },
-    {
-      "id": "bbg4mv",
-      "title": "Enter winter with fresh selling strategies",
-      "title_vi": "Bước vào mùa đông với chiến lược bán hàng mới",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.farmprogress.com/markets-and-quotes/afternoon-market-recap",
       "source": "Farm Progress",
       "category": "agri",
       "published": "2026-12-04 15:00"

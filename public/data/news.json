@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 02:01",
+  "updated_at": "2026-12-08 03:01",
   "items": [
     {
       "id": "bmv21n",
@@ -42,7 +42,7 @@
       "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_hbh3zo1xiu.jpg",
       "link": "https://oilprice.com/Latest-Energy-News/World-News/Abu-Dhabis-XRG-Aramco-Backed-MidOcean-Weigh-Joint-Bid-for-Santos.html",
       "source": "OilPrice",
-      "category": "energy",
+      "category": "metal",
       "published": "2026-12-08 01:30"
     },
     {
@@ -79,6 +79,17 @@
       "published": "2026-12-08 00:00"
     },
     {
+      "id": "ozqjol",
+      "title": "Charted: What’s Driving Copper Demand Through 2040?",
+      "title_vi": "Biểu đồ: Điều gì thúc đẩy nhu cầu đồng đến năm 2040?",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.visualcapitalist.com/sp/uscf01-whats-driving-copper-demand-through-2040/",
+      "source": "Visual Capitalist",
+      "category": "metal",
+      "published": "2026-12-07 23:41"
+    },
+    {
       "id": "1uuyk8c",
       "title": "Tatneft Caps Fuel Sales as Ukrainian Drones Cripple Russian Supply",
       "title_vi": "Tatneft hạn chế doanh số bán nhiên liệu khi máy bay không người lái của Ukraine làm tê liệt nguồn cung cấp của Nga",
@@ -110,6 +121,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-07 23:00"
+    },
+    {
+      "id": "1wtf935",
+      "title": "Robusta Falls for Third Day on Vietnam, Brazil Supply Outlook",
+      "title_vi": "Robusta giảm ngày thứ ba đối với triển vọng nguồn cung của Việt Nam và Brazil",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-07/robusta-falls-for-third-day-on-vietnam-brazil-supply-outlook",
+      "source": "Bloomberg",
+      "category": "soft",
+      "published": "2026-12-07 22:16"
     },
     {
       "id": "1mgydxi",
@@ -156,6 +178,17 @@
       "published": "2026-12-07 20:33"
     },
     {
+      "id": "oybtig",
+      "title": "Grain Market Outlook: Technical Selling Hits Wheat and Soybeans Ahead of Key USDA Reports",
+      "title_vi": "Triển vọng thị trường ngũ cốc: Bán hàng kỹ thuật đạt mức lúa mì và đậu nành trước các báo cáo quan trọng của USDA",
+      "summary_vi": "Giá ngũ cốc và hạt có dầu kỳ hạn thể hiện sự suy yếu trước kỳ nghỉ cuối tuần khi thị trường giảm điểm để kết thúc tuần giao dịch. Trong khi các động lực cơ bản cơ bản thay đổi rất ít, kỹ thuật...",
+      "image": "https://oklahomafarmreport.linkedupradio.com/assets/images/wordpress/2cd601832aad/image-87-1e00a2bdd41ceaaee390.png",
+      "link": "https://oklahomafarmreport.com/ag-news-blog/939092",
+      "source": "Oklahoma Farm Report",
+      "category": "agri",
+      "published": "2026-12-07 19:58"
+    },
+    {
       "id": "1mj7z3u",
       "title": "Get Ready for the Natural-Gas Building Boom",
       "title_vi": "Hãy sẵn sàng cho sự bùng nổ xây dựng khí đốt tự nhiên",
@@ -165,6 +198,17 @@
       "source": "Barron's",
       "category": "energy",
       "published": "2026-12-07 17:55"
+    },
+    {
+      "id": "1heo9ul",
+      "title": "Gold slips on strong dollar ahead of Fed rate decision",
+      "title_vi": "Vàng trượt giá do đồng đô la mạnh trước quyết định lãi suất của Fed",
+      "summary_vi": "London, ngày 7 tháng 12 (SANA) Giá vàng giảm từ mức cao nhất trong hơn hai tuần vào thứ Hai do đồng đô la Mỹ vẫn mạnh và các nhà đầu tư chờ đợi một động thái mới.",
+      "image": "https://cdn.sananews.sy/2026/12/Gold-slips-on-strong-dollar-ahead-of-Fed-rate-decision.jpg",
+      "link": "https://sana.sy/en/economic/2365556/",
+      "source": "سانا",
+      "category": "metal",
+      "published": "2026-12-07 16:23"
     },
     {
       "id": "1wv62a9",
@@ -211,6 +255,17 @@
       "published": "2026-12-07 10:43"
     },
     {
+      "id": "4d3d2h",
+      "title": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+      "title_vi": "Các tuyến đường thay thế cho dầu khí Trung Đông do sự gián đoạn của Hormuz",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/04/alternative-routes-for-middle-east-oil-and-gas-due-to-hormuz-disruption/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-06 20:08"
+    },
+    {
       "id": "15uuqdi",
       "title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News",
       "title_vi": "Ukraine dùng hơn 1.000 máy bay không người lái tấn công Nga, tấn công kho dầu ở St. Petersburg - ABC News",
@@ -220,17 +275,6 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "category": "energy",
       "published": "2026-12-06 11:18"
-    },
-    {
-      "id": "m23s1c",
-      "title": "Gold and silver forecast: Precious metals extend drop but seasonality hopes keeps bullish case alive",
-      "title_vi": "Dự báo vàng và bạc: Kim loại quý tiếp tục giảm nhưng hy vọng theo mùa giúp duy trì xu hướng tăng giá",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.forex.com/ie/news-and-analysis/gold-and-silver-forecast-precious-metals-extend-drop-but-seasonality-hopes-keeps-bullish-case-alive/",
-      "source": "FOREX.com",
-      "category": "metal",
-      "published": "2026-12-06 02:07"
     },
     {
       "id": "1lrkwix",
@@ -506,50 +550,6 @@
       "source": "Natural Gas Intelligence",
       "category": "energy",
       "published": "2026-12-04 20:41"
-    },
-    {
-      "id": "194jyx3",
-      "title": "Weekly Coffee News: New from Weber Workshops + Fairtrade&#8217;s Fairer Futures",
-      "title_vi": "Tin tức Cà phê Hàng tuần: Mới từ Hội thảo Weber + Tương lai Công bằng hơn của Fairtrade",
-      "summary_vi": "Chào mừng bạn đến với Bản tin cà phê hàng tuần của DCN! Đăng ký tại đây để nhận tất cả các tin tức mới nhất về ngành cà phê. Ngoài ra, hãy xem các cơ hội nghề nghiệp mới nhất tại CoffeeIndustryJobs.com. Hội thảo Weber ra mắt Công cụ Matcha chuyên dụng...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-04 20:30"
-    },
-    {
-      "id": "olhefj",
-      "title": "FAO Food Price Index dips in November",
-      "title_vi": "Chỉ số giá thực phẩm FAO giảm trong tháng 11",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.world-grain.com/articles/23527-fao-food-price-index-dips-in-november",
-      "source": "World Grain",
-      "category": "agri",
-      "published": "2026-12-04 19:56"
-    },
-    {
-      "id": "1pg3uj0",
-      "title": "FAO food price index falls in November as sugar and cereal drop",
-      "title_vi": "Chỉ số giá lương thực FAO giảm trong tháng 11 do đường và ngũ cốc giảm",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://qz.com/fao-food-price-index-november-sugar-cereal-120426",
-      "source": "Quartz",
-      "category": "soft",
-      "published": "2026-12-04 19:41"
-    },
-    {
-      "id": "1w94fbk",
-      "title": "Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices - ABC News",
-      "title_vi": "Vì sao bất ổn ở eo biển Hormuz khiến giá dầu, xăng tăng cao - ABC News",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://abcnews.com/Business/unrest-strait-hormuz-leading-rising-oil-gasoline-prices/story?id",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "category": "energy",
-      "published": "2026-12-04 18:52"
     }
   ]
 }

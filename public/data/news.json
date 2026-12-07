@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-07 17:01",
+  "updated_at": "2026-12-07 18:01",
   "items": [
+    {
+      "id": "idfk18",
+      "title": "UK Power Grid Issues Fresh Warning as Wind Generation Slumps",
+      "title_vi": "Lưới điện Vương quốc Anh đưa ra cảnh báo mới khi sản xuất gió sụt giảm",
+      "summary_vi": "Nhà điều hành lưới điện của Vương quốc Anh đã đưa ra cảnh báo mới về biên độ công suất chặt chẽ vào thứ Hai, trong một trường hợp khác kể từ khi nhiệt độ lạnh hơn lan đến châu Âu vào mùa thu này. Nhà điều hành Hệ thống Năng lượng Quốc gia (NESO) của Vương quốc Anh đã cập nhật sớm vào thứ Hai về thông báo biên độ điện phát hành đầu tiên",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_dy21qlag4j.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-Power-Grid-Issues-Fresh-Warning-as-Wind-Generation-Slumps.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-07 18:00"
+    },
     {
       "id": "1o8itja",
       "title": "Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery",
@@ -121,17 +132,6 @@
       "source": "OilPrice",
       "category": "macro",
       "published": "2026-12-07 01:00"
-    },
-    {
-      "id": "1cz62c9",
-      "title": "How the Iran War Is Permanently Reshaping Global Energy Markets",
-      "title_vi": "Chiến tranh Iran đang định hình lại vĩnh viễn thị trường năng lượng toàn cầu như thế nào",
-      "summary_vi": "Một số tổ chức quốc tế và chuyên gia năng lượng hiện mong đợi sự thay đổi lâu dài trong bối cảnh năng lượng toàn cầu để ứng phó với việc đóng cửa eo biển Hormuz và những thách thức địa chính trị đang diễn ra. Mặc dù những hạn chế về thương mại qua đường thủy ban đầu được dự kiến ​​sẽ bao gồm",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-03_pbdogy78ew.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
-      "source": "OilPrice",
-      "category": "macro",
-      "published": "2026-12-06 23:00"
     },
     {
       "id": "m23s1c",
@@ -365,6 +365,17 @@
       "published": "2026-12-04 23:26"
     },
     {
+      "id": "116vmi3",
+      "title": "US natural gas futures fall on mild weather forecast",
+      "title_vi": "Giá khí đốt tự nhiên của Mỹ giảm do dự báo thời tiết ôn hòa",
+      "summary_vi": "Giá khí đốt tự nhiên của Mỹ giảm vào thứ Sáu do dự báo chỉ ra nhiệt độ trên mức bình thường trên khắp nửa phía đông đất nước. Thời tiết ấm hơn làm giảm nhu cầu dự kiến ​​về nhiên liệu sưởi ấm và tồn kho cao hơn mức trung bình 5 năm. Giá khí đốt tự nhiên giao tháng 1 trên Nymex giảm 0,032 USD, tương đương 0,9%, xuống 3,627 USD/triệu",
+      "image": "/media/2026/04/Market-Research_1200x600_15-1.jpg",
+      "link": "https://primexbt.com/news/us-natural-gas-futures-fall-on-mild-weather-forecast/",
+      "source": "PrimeXBT",
+      "category": "energy",
+      "published": "2026-12-04 23:03"
+    },
+    {
       "id": "p3b4is",
       "title": "Corn and Soybean Markets Watch USDA Reports as Harvest Nears Completion",
       "title_vi": "Thị trường ngô và đậu nành theo dõi báo cáo của USDA khi vụ thu hoạch sắp hoàn thành",
@@ -539,17 +550,6 @@
       "source": "Farm Progress",
       "category": "agri",
       "published": "2026-12-04 15:03"
-    },
-    {
-      "id": "my7osy",
-      "title": "Ready, set, sell! Tips for moving out stored grain",
-      "title_vi": "Sẵn sàng, thiết lập, bán! Mẹo để di chuyển ngũ cốc được lưu trữ",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
-      "source": "Farm Progress",
-      "category": "agri",
-      "published": "2026-12-04 15:00"
     }
   ]
 }

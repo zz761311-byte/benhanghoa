@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-08 20:01",
+  "updated_at": "2026-12-08 21:01",
   "items": [
+    {
+      "id": "1spovcv",
+      "title": "Grid Constraints Prompt Frequent UK Warnings of Tight Power Supply",
+      "title_vi": "Các hạn chế về lưới điện khiến Vương quốc Anh thường xuyên phải cảnh báo về việc cung cấp điện chặt chẽ",
+      "summary_vi": "Nhà điều hành lưới điện của Vương quốc Anh đã thường xuyên đưa ra cảnh báo về biên độ cung cấp điện bị thu hẹp trong những tuần gần đây, khi tốc độ gió thấp làm giảm khả năng cung cấp năng lượng gió và lưới điện gặp khó khăn trong việc cung cấp điện ở nơi cần thiết. Nhà điều hành Hệ thống Năng lượng Quốc gia (NESO) của Vương quốc Anh trên",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_tzwcvrjrac.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Prompt-Frequent-UK-Warnings-of-Tight-Power-Supply.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-08 20:30"
+    },
     {
       "id": "13y8q6a",
       "title": "Papua LNG Signs Marubeni to 15-Year Supply Deal",
@@ -13,6 +24,17 @@
       "published": "2026-12-08 19:30"
     },
     {
+      "id": "fd7z1n",
+      "title": "Corn Futures Lost More Than $1 in Weeks. How Can Farmers Prepare for the Next Rally?",
+      "title_vi": "Hợp đồng tương lai ngô mất hơn 1 USD trong nhiều tuần. Nông dân có thể chuẩn bị như thế nào cho đợt tăng giá tiếp theo?",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.agriculture.com/corn-futures-lost-more-than-usd1-in-weeks-how-can-farmers-prepare-for-the-next-rally-12353198",
+      "source": "Successful Farming",
+      "category": "agri",
+      "published": "2026-12-08 19:05"
+    },
+    {
       "id": "1lcsvo2",
       "title": "TotalEnergies Threatens to Sue Germany Over Offshore Wind Reform",
       "title_vi": "TotalEnergies đe dọa kiện Đức về cải cách gió ngoài khơi",
@@ -22,6 +44,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-08 18:30"
+    },
+    {
+      "id": "kcwto6",
+      "title": "Commodities Quick-Take",
+      "title_vi": "Hàng hóa nhanh chóng",
+      "summary_vi": "Hàng hóa nhanh chóng",
+      "image": "https://economics.td.com/folder/images/commodity-price-report.png",
+      "link": "https://economics.td.com/commodity-price-report",
+      "source": "TD Economics",
+      "category": "energy",
+      "published": "2026-12-08 17:59"
     },
     {
       "id": "1ldnark",
@@ -110,17 +143,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-08 08:00"
-    },
-    {
-      "id": "6zfvdl",
-      "title": "Qatar LNG Squeeze to Extend into 2029",
-      "title_vi": "Qatar LNG siết chặt kéo dài đến năm 2029",
-      "summary_vi": "Qatar sẽ cần đến năm 2029 để khôi phục sản xuất khí đốt tự nhiên hóa lỏng và hoàn thành dự án mở rộng tại North Field. Tin tức do Bộ trưởng năng lượng nước này đưa ra cho thấy cuộc khủng hoảng LNG toàn cầu sẽ không sớm kết thúc. Nó cũng gợi ý nói về normali",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-07_b8t2dpipm0.jpg",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-08 07:00"
     },
     {
       "id": "14l1b49",
@@ -528,28 +550,6 @@
       "source": "StockInvest.us",
       "category": "metal",
       "published": "2026-12-05 05:50"
-    },
-    {
-      "id": "1bly6ab",
-      "title": "Copper price pares losses after US jobs data, set for weekly gain",
-      "title_vi": "Giá đồng giảm bớt sau số liệu việc làm của Mỹ, có thể tăng hàng tuần",
-      "summary_vi": "Đồng đã giảm lỗ vào thứ Sáu và dự kiến ​​sẽ đạt mức tăng hàng tuần sau khi dữ liệu việc làm tồi tệ hơn dự kiến ​​của Mỹ làm giảm khả năng tăng lãi suất vào năm tới và đồng đô la suy yếu. Điểm chuẩn…",
-      "image": "https://images.kitco.com/img/extract_0_0_999_563,width_1200,enlarge,format_jpeg/icms/33cc40c7-7ccd-4702-815e-773eca53a24b.gif",
-      "link": "https://www.kitco.com/news/off-the-wire/2026-12-04/copper-price-pares-losses-after-us-jobs-data-set-weekly-gain",
-      "source": "Kitco",
-      "category": "metal",
-      "published": "2026-12-05 03:43"
-    },
-    {
-      "id": "rsg3us",
-      "title": "Registration Opens For Silver Anniversary Forecast Event",
-      "title_vi": "Đăng ký mở cho sự kiện dự báo kỷ niệm bạc",
-      "summary_vi": "25 năm trước, các giám đốc điều hành đài truyền hình đã bắt đầu có thói quen tụ tập để cùng nhau nhìn về phía trước và họ vẫn tiếp tục quay lại. Dự báo năm 2028 đánh dấu kỷ niệm bạc của hội nghị vào tháng 11 tới tại New York, với số ghế hiện có sẵn ở mức giá tốt nhất.",
-      "image": "https://rbr.com/wp-content/uploads/Forecast-2028.jpg",
-      "link": "https://rbr.com/registration-opens-for-silver-anniversary-forecast-event/",
-      "source": "Radio & Television Business Report",
-      "category": "metal",
-      "published": "2026-12-05 03:21"
     }
   ]
 }

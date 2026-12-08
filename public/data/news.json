@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 13:01",
+  "updated_at": "2026-12-08 14:01",
   "items": [
     {
       "id": "1yi7wdq",
@@ -11,6 +11,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-08 13:00"
+    },
+    {
+      "id": "15wft28",
+      "title": "Silver Price Forecast: Rally Stalls Ahead of Fed Decision",
+      "title_vi": "Dự báo giá bạc: đợt tăng giá bị đình trệ trước quyết định của Fed",
+      "summary_vi": "đợt tăng giá của bạc bị đình trệ ở mức 47,29 USD khi các nhà giao dịch chờ đợi quyết định của Fed. Việc di chuyển xuống dưới 45,96 USD có thể làm suy yếu triển vọng tăng giá ngắn hạn.",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/silver-precious-metal-price-chart-02-1.jpg?width=1201",
+      "link": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rally-stalls-ahead-of-fed-decision-1650483",
+      "source": "FXEmpire",
+      "category": "metal",
+      "published": "2026-12-08 11:49"
     },
     {
       "id": "1lsugkz",
@@ -255,6 +266,17 @@
       "published": "2026-12-07 19:58"
     },
     {
+      "id": "3yzkhg",
+      "title": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
+      "title_vi": "Giá dầu giảm khi các nhà giao dịch cân nhắc mối lo ngại về nguồn cung mới ở Trung Đông",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd2N2NFV5UGJxTU9ka1ByWGc5Q0hVLTJsdF8wQ3B4UVp6M3Bwc0VWT0VlTmtJZWJSdWhOVi1VNzZabWFZSEJ1ZnpaSU9zQkQ2Zm5tTnN4LXVRaExkUVpoSE4yaXVKNlpGTndhX0hqMklaM1F6dlEzSkpuX2FiN1hoR0Y0Q0ZfWDMtUnRwSi1PTVNtekRDY1RzUUUzbDNHQnJUSnVMYVVQMkNWYzJSTDl3UGFTRTZYbzZiZlE?oc=5",
+      "source": "WSJ",
+      "category": "energy",
+      "published": "2026-12-07 19:56"
+    },
+    {
       "id": "1mj7z3u",
       "title": "Get Ready for the Natural-Gas Building Boom",
       "title_vi": "Hãy sẵn sàng cho sự bùng nổ xây dựng khí đốt tự nhiên",
@@ -275,17 +297,6 @@
       "source": "FarmWeekNow",
       "category": "agri",
       "published": "2026-12-07 14:00"
-    },
-    {
-      "id": "r8nsv7",
-      "title": "Oil Prices Rebound as Fresh Attacks Renew Middle East Supply Concerns",
-      "title_vi": "Giá dầu phục hồi khi các cuộc tấn công mới làm gia tăng mối lo ngại về nguồn cung ở Trung Đông",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3",
-      "source": "WSJ",
-      "category": "energy",
-      "published": "2026-12-07 13:51"
     },
     {
       "id": "4d3d2h",
@@ -539,17 +550,6 @@
       "source": "Oklahoma Farm Report",
       "category": "agri",
       "published": "2026-12-04 22:21"
-    },
-    {
-      "id": "1b6q5ig",
-      "title": "This Commodities ETF Could Be a 2027 Star",
-      "title_vi": "ETF hàng hóa này có thể trở thành ngôi sao năm 2027",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://etfdb.com/etf-building-blocks-content-hub/commodities-etf-sdci-could-2027-star/",
-      "source": "ETF Database",
-      "category": "macro",
-      "published": "2026-12-04 22:00"
     }
   ]
 }

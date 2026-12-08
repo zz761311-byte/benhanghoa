@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-08 16:01",
+  "updated_at": "2026-12-08 17:01",
   "items": [
+    {
+      "id": "1kljegg",
+      "title": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
+      "title_vi": "Tàu chở dầu LNG của Qatar bốc cháy sau cuộc đình công ở eo biển Hormuz",
+      "summary_vi": "Theo báo cáo sự cố của cơ quan Hoạt động Thương mại Hàng hải Vương quốc Anh, một viên đạn không xác định đã tấn công một tàu chở LNG ở eo biển Hormuz vào cuối ngày thứ Hai, khiến tàu bốc cháy. Báo cáo cho biết đám cháy trên tàu vẫn chưa được khống chế tính đến thời điểm công bố. các",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-08_msplj4wtgq.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-08 16:15"
+    },
     {
       "id": "acg18u",
       "title": "China’s Oil Imports Surge Above Pre-War Levels",
@@ -110,17 +121,6 @@
       "source": "Reuters",
       "category": "metal",
       "published": "2026-12-08 02:12"
-    },
-    {
-      "id": "bmv21n",
-      "title": "How Qatar’s Latest LNG Deal Fits Into Trump’s New World Order",
-      "title_vi": "Thỏa thuận LNG mới nhất của Qatar phù hợp với trật tự thế giới mới của Trump như thế nào",
-      "summary_vi": "Việc công bố một thỏa thuận dài hạn để QatarEnergy cung cấp cho Công ty TNHH Năng lượng Gujarat (GEL) của Ấn Độ 0,4 triệu tấn mỗi năm (mtpa) khí đốt tự nhiên hóa lỏng (LNG) trong thời gian 10 năm, bắt đầu từ năm 2028, thể hiện một chiến thắng kép cho Washington, theo Presi.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-07_euggovii1n.jpg",
-      "link": "https://oilprice.com/Geopolitics/Africa/How-Qatars-Latest-LNG-Deal-Fits-Into-Trumps-New-World-Order.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-08 02:00"
     },
     {
       "id": "i5kciv",
@@ -286,6 +286,17 @@
       "source": "WSJ",
       "category": "energy",
       "published": "2026-12-07 19:56"
+    },
+    {
+      "id": "146qv5e",
+      "title": "European Gas Falls Below 80 for First Time Since October",
+      "title_vi": "Khí đốt châu Âu lần đầu tiên giảm xuống dưới 80 kể từ tháng 10",
+      "summary_vi": "Giá khí đốt ở châu Âu lần đầu tiên giảm xuống dưới 80 euro/MWh kể từ tháng 10 khi LNG của Mỹ chảy sang châu Âu, mặc dù kho dự trữ của EU chỉ đầy 61%.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-07_keml8vrqex.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Falls-Below-80-for-First-Time-Since-October.html",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "category": "energy",
+      "published": "2026-12-07 19:30"
     },
     {
       "id": "1mj7z3u",
@@ -539,17 +550,6 @@
       "source": "Mining.com",
       "category": "metal",
       "published": "2026-12-04 23:46"
-    },
-    {
-      "id": "p36m7h",
-      "title": "Todd Hubbs on Oklahoma Grain Markets as Producers Eye 2027 Crop Risks and Input Costs",
-      "title_vi": "Todd Hubbs về thị trường ngũ cốc ở Oklahoma với tư cách là nhà sản xuất theo dõi rủi ro cây trồng năm 2027 và chi phí đầu vào",
-      "summary_vi": "Thị trường ngũ cốc và hạt có dầu trên khắp Oklahoma và Đồng bằng phía Nam tiếp tục đi ngang khi lịch sắp kết thúc năm, khiến các nhà sản xuất cân nhắc ...",
-      "image": "https://oklahomafarmreport.com/assets/images/blogs/2026/toddhubbs2-849e0d48fc216fdeafca.png",
-      "link": "https://oklahomafarmreport.com/ag-news-blog/969478",
-      "source": "Oklahoma Farm Report",
-      "category": "agri",
-      "published": "2026-12-04 23:26"
     }
   ]
 }

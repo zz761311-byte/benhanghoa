@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 15:01",
+  "updated_at": "2026-12-08 15:41",
   "items": [
     {
       "id": "acg18u",
@@ -242,6 +242,17 @@
       "source": "GoldSilver",
       "category": "metal",
       "published": "2026-12-07 21:11"
+    },
+    {
+      "id": "1x9yn3e",
+      "title": "Natural Gas Futures Sink as Mild Outlook Set to Double Storage Surplus to 200 Bcf",
+      "title_vi": "Hợp đồng tương lai khí đốt tự nhiên giảm do triển vọng nhẹ được đặt ở mức dư thừa lưu trữ gấp đôi lên 200 Bcf",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://naturalgasintel.com/news/natural-gas-futures-sink-as-mild-outlook-set-to-double-storage-surplus-to-200-bcf/",
+      "source": "Natural Gas Intelligence",
+      "category": "energy",
+      "published": "2026-12-07 20:44"
     },
     {
       "id": "1t88xda",
@@ -539,17 +550,6 @@
       "source": "Oklahoma Farm Report",
       "category": "agri",
       "published": "2026-12-04 23:26"
-    },
-    {
-      "id": "p3b4is",
-      "title": "Corn and Soybean Markets Watch USDA Reports as Harvest Nears Completion",
-      "title_vi": "Thị trường ngô và đậu nành theo dõi báo cáo của USDA khi vụ thu hoạch sắp hoàn thành",
-      "summary_vi": "Giá ngũ cốc và hạt có dầu tập trung vào thị trường xuất khẩu, vụ thu hoạch ở Mỹ và kỳ vọng về đợt báo cáo tiếp theo của USDA. Trọng tâm sẽ chuyển sang triển vọng cây trồng ở Nam Mỹ và Biển Đen do nguồn cung dồi dào...",
-      "image": "https://oklahomafarmreport.linkedupradio.com/assets/images/wordpress/2cd601832aad/image-36-1024x663-42c49e270505552dbe7f.png",
-      "link": "https://oklahomafarmreport.com/ag-news-blog/963998",
-      "source": "Oklahoma Farm Report",
-      "category": "agri",
-      "published": "2026-12-04 22:21"
     }
   ]
 }

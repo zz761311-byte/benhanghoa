@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 02:01",
+  "updated_at": "2026-12-10 02:30",
   "items": [
     {
       "id": "2qwtic",
@@ -99,6 +99,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-09 23:30"
+    },
+    {
+      "id": "pew1j0",
+      "title": "Gold climbs toward $3,800 as Fed rate decision takes center stage",
+      "title_vi": "Vàng tăng lên mức 3.800 USD khi quyết định lãi suất của Fed chiếm vị trí trung tâm",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.fxstreet.com/news/gold-gains-ground-ahead-of-fed-rate-decision-2027-outlook-in-focus-202612091114",
+      "source": "FXStreet",
+      "category": "metal",
+      "published": "2026-12-09 23:01"
     },
     {
       "id": "1e84rl5",
@@ -209,17 +220,6 @@
       "source": "The New York Times",
       "category": "energy",
       "published": "2026-12-09 17:01"
-    },
-    {
-      "id": "5hrfov",
-      "title": "Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally",
-      "title_vi": "Dự báo giá vàng và bạc: Hướng dẫn của Fed có thể phục hồi đà tăng",
-      "summary_vi": "Vàng và bạc có thể kéo dài thời gian phục hồi nếu Fed phát tín hiệu ít tăng lãi suất hơn, nhưng người mua vẫn cần vượt qua các ngưỡng kháng cự quan trọng.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/10/gold-and-silver-precious-metals-02-1.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-fed-guidance-could-revive-the-rally-1650830",
-      "source": "FXEmpire",
-      "category": "metal",
-      "published": "2026-12-09 14:33"
     },
     {
       "id": "1cr3pt8",
@@ -354,6 +354,17 @@
       "published": "2026-12-09 02:26"
     },
     {
+      "id": "63hb0u",
+      "title": "EIA lowers forecasts for 2027 gasoline prices",
+      "title_vi": "EIA hạ dự báo giá xăng năm 2027",
+      "summary_vi": "Cơ quan Thông tin Năng lượng đã giảm giá xăng bán lẻ dự kiến ​​vào năm 2027 xuống mức trung bình 3,52 USD/gallon, giảm từ mức 3,73 USD/gallon dự kiến ​​vào tháng 11.",
+      "image": "https://www.ttnews.com/sites/default/files/styles/social_media_1200x630/public/2026-12/Fuel-Gas-Nozzle.jpg",
+      "link": "https://www.ttnews.com/articles/eia-lowers-forecast-2027-gas",
+      "source": "Transport Topics",
+      "category": "energy",
+      "published": "2026-12-09 02:23"
+    },
+    {
       "id": "1h7pnqg",
       "title": "Why does sugar cost more in America?",
       "title_vi": "Tại sao đường lại đắt hơn ở Mỹ?",
@@ -374,17 +385,6 @@
       "source": "AAA",
       "category": "energy",
       "published": "2026-12-09 01:52"
-    },
-    {
-      "id": "afstrq",
-      "title": "US Lowers Forecasts for 2027 Gasoline Prices as Oil Crunch Eases",
-      "title_vi": "Mỹ hạ dự báo giá xăng năm 2027 khi khủng hoảng dầu giảm bớt",
-      "summary_vi": "Mỹ hạ dự báo giá xăng bán lẻ vào năm 2027, lùi lại kỳ vọng trước đó về chi phí cao hơn đối với người tiêu dùng khi thị trường dầu mỏ bình thường hóa sau cú sốc nguồn cung từ chiến tranh Iran.",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iu0zZPpVkCxU/v0/1200x800.jpg",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/us-lowers-forecasts-for-2027-gasoline-prices-as-oil-crunch-eases",
-      "source": "Bloomberg.com",
-      "category": "energy",
-      "published": "2026-12-09 01:45"
     },
     {
       "id": "1o8u3vi",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 14:02",
+  "updated_at": "2026-12-09 15:01",
   "items": [
     {
       "id": "14ewbwq",
@@ -77,6 +77,17 @@
       "source": "GoldSilver",
       "category": "metal",
       "published": "2026-12-09 07:27"
+    },
+    {
+      "id": "u9c6bk",
+      "title": "Soybeans Rally on SA Weather, Corn and Cattle Fall",
+      "title_vi": "Đậu nành tăng giá do thời tiết ở SA, mùa thu ngô và gia súc",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQWV5Z1FGWWxYVmVLQVFYa0d5UllHWlF1VmdjeTAtUUtRa2prNVVEbUUtZWczUklWYXJ1MW8wWmxTOVFNMFFMUXJYS0tfajY1WWpRN1Z3Z3RVRGZFaTQxWWJrZW1NT0J1VjdsYUNEeGZZS3p3VVNibThGemdyWDF1TUN3?oc=5",
+      "source": "AgWeb",
+      "category": "agri",
+      "published": "2026-12-09 07:23"
     },
     {
       "id": "4d3d2h",
@@ -539,17 +550,6 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "category": "energy",
       "published": "2026-12-07 23:24"
-    },
-    {
-      "id": "60d08q",
-      "title": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
-      "title_vi": "Lúa mì sụt giảm xuống gần mức thấp nhất trong hai tuần do triển vọng nguồn cung mạnh hơn",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/wheat-slumps-to-near-two-week-low-on-stronger-supply-outlook",
-      "source": "Bloomberg",
-      "category": "agri",
-      "published": "2026-12-07 23:03"
     }
   ]
 }

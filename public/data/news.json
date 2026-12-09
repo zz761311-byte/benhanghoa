@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 10:01",
+  "updated_at": "2026-12-09 11:01",
   "items": [
     {
       "id": "vnp5ea",
@@ -431,6 +431,17 @@
       "published": "2026-12-08 02:12"
     },
     {
+      "id": "8lyr72",
+      "title": "Corn Starting Monday Mixed",
+      "title_vi": "Ngô bắt đầu thứ hai hỗn hợp",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RcXh0OFU5aUpZVDRGWUV0NHF4eHg1RUVhZXNfMTY2WmVObnQ1YVBuT3pmQjUzZGhNSkpsUUFJY0ZIMWFKZV8zZFp3U2cyQy1yOVJqaGJDU3BNTHA2WElZSXBOZlhnRG9JWXc?oc=5",
+      "source": "Nasdaq",
+      "category": "agri",
+      "published": "2026-12-08 01:46"
+    },
+    {
       "id": "i5kciv",
       "title": "Europe is Awash in LNG, Sending Natural Gas Prices to Lowest Point in Months",
       "title_vi": "Châu Âu tràn ngập LNG, đẩy giá khí đốt tự nhiên xuống mức thấp nhất trong nhiều tháng",
@@ -539,17 +550,6 @@
       "source": "Institutional Investor",
       "category": "agri",
       "published": "2026-12-07 21:17"
-    },
-    {
-      "id": "1x9yn3e",
-      "title": "Natural Gas Futures Sink as Mild Outlook Set to Double Storage Surplus to 200 Bcf",
-      "title_vi": "Hợp đồng tương lai khí đốt tự nhiên giảm do triển vọng nhẹ được đặt ở mức dư thừa lưu trữ gấp đôi lên 200 Bcf",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://naturalgasintel.com/news/natural-gas-futures-sink-as-mild-outlook-set-to-double-storage-surplus-to-200-bcf/",
-      "source": "Natural Gas Intelligence",
-      "category": "energy",
-      "published": "2026-12-07 20:44"
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10 03:01",
+  "updated_at": "2026-12-10 04:01",
   "items": [
+    {
+      "id": "pvp4go",
+      "title": "Iraq’s Pivot Toward Egypt Could Reshape Middle Eastern Energy Flows",
+      "title_vi": "Việc Iraq xoay trục sang Ai Cập có thể định hình lại dòng năng lượng ở Trung Đông",
+      "summary_vi": "Mỹ có thể chưa giành chiến thắng trong cuộc chiến chống lại Iran, nhưng nước này quyết tâm giành được hòa bình và một phần quan trọng của việc này là đưa đồng minh chủ chốt của Iran trong khu vực là Iraq vào phạm vi ảnh hưởng của Washington. Một phần quan trọng của quá trình này được thấy trong thỏa thuận tuần trước giữa Iraq và",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_mqnyzybez0.jpg",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Iraqs-Pivot-Toward-Egypt-Could-Reshape-Middle-Eastern-Energy-Flows.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-10 04:00"
+    },
     {
       "id": "6cv6oj",
       "title": "Battery Storage Is Repurposing a Third of UK Coal Power Plants",
@@ -123,15 +134,15 @@
       "published": "2026-12-09 23:30"
     },
     {
-      "id": "1e84rl5",
-      "title": "U.S. Oil Inventories Climb Again",
-      "title_vi": "Tồn kho dầu của Mỹ tăng trở lại",
-      "summary_vi": "Theo dữ liệu mới từ Cơ quan Thông tin Năng lượng Hoa Kỳ (EIA) công bố hôm thứ Tư, tồn kho dầu thô ở Mỹ đã tăng 2,4 triệu thùng trong tuần kết thúc vào ngày 4 tháng 12. Sự gia tăng này đưa dự trữ thương mại lên 424,6 triệu barre",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_gn4nmxgkzc.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventories-Climb-Again.html",
-      "source": "OilPrice",
+      "id": "1mn646u",
+      "title": "Natural Gas Higher Even With Weaker Fundamentals",
+      "title_vi": "Khí tự nhiên cao hơn ngay cả với các yếu tố cơ bản yếu hơn",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclFZanl6Y3hKTmhMWUxJZThSakVUV3VfV1pRZExxTzVTYWd5cVg2bXFPNF9BTzFLblZ4bzMxUHVDY0tzY00tU1FaR0Q5U2tuV1laV3J4Tng5TTl3WmtNYVlWTWVTX3ZMQmtnQnhuYzktRFZsWG1KanhqZ0h4d3lMSWhQM29aUml3cVc5Yk8tWVZiMWxNTUhVQlIzeFJhRGltNFJDMTNQZzQ?oc=5",
+      "source": "WSJ",
       "category": "energy",
-      "published": "2026-12-09 22:44"
+      "published": "2026-12-09 22:18"
     },
     {
       "id": "104a2n8",
@@ -539,17 +550,6 @@
       "source": "Successful Farming",
       "category": "agri",
       "published": "2026-12-08 19:05"
-    },
-    {
-      "id": "kcwto6",
-      "title": "Commodities Quick-Take",
-      "title_vi": "Hàng hóa nhanh chóng",
-      "summary_vi": "Hàng hóa nhanh chóng",
-      "image": "https://economics.td.com/folder/images/commodity-price-report.png",
-      "link": "https://economics.td.com/commodity-price-report",
-      "source": "TD Economics",
-      "category": "energy",
-      "published": "2026-12-08 17:59"
     }
   ]
 }

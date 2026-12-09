@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-09 17:01",
+  "updated_at": "2026-12-09 18:01",
   "items": [
+    {
+      "id": "4q2c2q",
+      "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
+      "title_vi": "Cơ sở dầu mỏ của Nga ở Ấn Độ đang gửi nhiên liệu về nước như thế nào",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
+      "source": "The New York Times",
+      "category": "energy",
+      "published": "2026-12-09 17:01"
+    },
     {
       "id": "gixvad",
       "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms",
@@ -22,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-09 15:30"
+    },
+    {
+      "id": "5hrfov",
+      "title": "Gold and Silver Price Forecast: Fed Guidance Could Revive the Rally",
+      "title_vi": "Dự báo giá vàng và bạc: Hướng dẫn của Fed có thể phục hồi đà tăng",
+      "summary_vi": "Vàng và bạc có thể kéo dài thời gian phục hồi nếu Fed phát tín hiệu ít tăng lãi suất hơn, nhưng người mua vẫn cần vượt qua các ngưỡng kháng cự quan trọng.",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/10/gold-and-silver-precious-metals-02-1.jpg?width=1201",
+      "link": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-fed-guidance-could-revive-the-rally-1650830",
+      "source": "FXEmpire",
+      "category": "metal",
+      "published": "2026-12-09 14:33"
     },
     {
       "id": "14ewbwq",
@@ -442,17 +464,6 @@
       "published": "2026-12-08 12:29"
     },
     {
-      "id": "15wft28",
-      "title": "Silver Price Forecast: Rally Stalls Ahead of Fed Decision",
-      "title_vi": "Dự báo giá bạc: đợt tăng giá bị đình trệ trước quyết định của Fed",
-      "summary_vi": "đợt tăng giá của bạc bị đình trệ ở mức 47,29 USD khi các nhà giao dịch chờ đợi quyết định của Fed. Việc di chuyển xuống dưới 45,96 USD có thể làm suy yếu triển vọng tăng giá ngắn hạn.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/silver-precious-metal-price-chart-02-1.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/silver-price-forecast-rally-stalls-ahead-of-fed-decision-1650483",
-      "source": "FXEmpire",
-      "category": "metal",
-      "published": "2026-12-08 11:49"
-    },
-    {
       "id": "1g238ac",
       "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
       "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
@@ -530,25 +541,14 @@
       "published": "2026-12-08 04:04"
     },
     {
-      "id": "khnskv",
-      "title": "Gold retreats from over two-week high, Fed rate decision in focus",
-      "title_vi": "Vàng rút lui khỏi mức cao nhất trong hơn hai tuần, quyết định lãi suất của Fed đang tập trung",
+      "id": "i5kciv",
+      "title": "Europe Is Awash in LNG, Sending Natural Gas Prices to Lowest Point in Months",
+      "title_vi": "Châu Âu tràn ngập LNG, đẩy giá khí đốt tự nhiên xuống mức thấp nhất trong nhiều tháng",
       "summary_vi": "",
       "image": "",
-      "link": "https://www.reuters.com/world/india/gold-retreats-over-two-week-high-fed-decision-focus-2026-12-07/",
-      "source": "Reuters",
-      "category": "metal",
-      "published": "2026-12-08 02:12"
-    },
-    {
-      "id": "8lyr72",
-      "title": "Corn Starting Monday Mixed",
-      "title_vi": "Ngô bắt đầu thứ hai hỗn hợp",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RcXh0OFU5aUpZVDRGWUV0NHF4eHg1RUVhZXNfMTY2WmVObnQ1YVBuT3pmQjUzZGhNSkpsUUFJY0ZIMWFKZV8zZFp3U2cyQy1yOVJqaGJDU3BNTHA2WElZSXBOZlhnRG9JWXc?oc=5",
-      "source": "Nasdaq",
-      "category": "agri",
+      "link": "https://naturalgasintel.com/news/europe-is-awash-in-lng-sending-natural-gas-prices-to-lowest-point-in-months/",
+      "source": "Natural Gas Intelligence",
+      "category": "energy",
       "published": "2026-12-08 01:46"
     }
   ]

@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-09 11:01",
+  "updated_at": "2026-12-09 12:01",
   "items": [
+    {
+      "id": "1pbu6jy",
+      "title": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply",
+      "title_vi": "Rio Tinto đặt cược 2,9 tỷ USD để tăng cường nguồn cung đồng của Mỹ",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/business/rio-tinto-makes-2-9-billion-bet-to-bolster-u-s-copper-supply-f8101454",
+      "source": "WSJ",
+      "category": "metal",
+      "published": "2026-12-09 11:29"
+    },
+    {
+      "id": "1q3zlgx",
+      "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting",
+      "title_vi": "Đồng tăng khi thị trường yêu cầu tín hiệu từ cuộc họp của Fed",
+      "summary_vi": "Đồng tăng giá khi các nhà đầu tư chờ đợi quyết định lãi suất của Cục Dự trữ Liên bang vào cuối ngày thứ Tư, cũng như những manh mối về chính sách tiền tệ trong năm tới sẽ tác động đến nhu cầu hàng hóa.",
+      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i4XNPzUDZkzY/v1/1200x800.jpg",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-09/copper-rises-as-market-eyes-demand-signals-from-fed-meeting",
+      "source": "Bloomberg.com",
+      "category": "metal",
+      "published": "2026-12-09 09:35"
+    },
+    {
+      "id": "1yo76ih",
+      "title": "Oil Flat; Middle East Flows Seem Resilient",
+      "title_vi": "dầu phẳng; Dòng chảy Trung Đông có vẻ kiên cường",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/business/energy-oil/oil-flat-middle-east-flows-seem-resilient-6b2bddab",
+      "source": "WSJ",
+      "category": "energy",
+      "published": "2026-12-09 09:21"
+    },
     {
       "id": "vnp5ea",
       "title": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia&#039;s",
@@ -22,6 +55,17 @@
       "source": "GoldSilver",
       "category": "metal",
       "published": "2026-12-09 07:27"
+    },
+    {
+      "id": "4d3d2h",
+      "title": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+      "title_vi": "Các tuyến đường thay thế cho dầu khí Trung Đông do sự gián đoạn của Hormuz",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/04/alternative-routes-for-middle-east-oil-and-gas-due-to-hormuz-disruption/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-09 07:19"
     },
     {
       "id": "xu6g5h",
@@ -187,6 +231,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-09 01:30"
+    },
+    {
+      "id": "1o8u3vi",
+      "title": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
+      "title_vi": "Mỹ trừng phạt mạng lưới buôn lậu dầu có quan hệ với Nga",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX1BydFYxbjVDWDF0Q2E0UV9Rd1JQNm1rR3dLN0hQb0pWbFFnclEwc1NzeURDaFY2dGp0SVhwams4eDJ2RXRGMzY4cTF5YUV4V1VVRERuUXVEaEhBNndRM2lCMkRvdWlqWnBrbERNYnZZVTFsRVR6NjQ4RHZDNlZKWnFqdFlGV1RfUXMwYVZDSjB0d1d4ZDJvcUpieXVwU01FSER3TnE1UVpsQTRa0gGyAUFVX3lxTE44SlVGVjc0YThMVG56bmV0MzE2NzVvblVaRWlPdXhpWVpIb25nWjdaWkxKa2tGY1REa1JQaHZDdzN6U2lxYmFBVFhOOVNEYWRiY1dRdW5LQ21oV2dsX2R4TTVKb09xVEgyVFJEX3pNWlFIVjRiRGMteVhfTURlN2lTcnhEWm1hVm11ZzJNcEVpVUpCcjV3c2hCNHVUU25BWjUxWWRRd3BHQy1RTDMycWdjdEE?oc=5",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "category": "energy",
+      "published": "2026-12-09 00:30"
     },
     {
       "id": "5u2103",
@@ -409,6 +464,17 @@
       "published": "2026-12-08 04:27"
     },
     {
+      "id": "1fe5p9v",
+      "title": "Corn Prices Face Upside Risks Despite Recent Declines",
+      "title_vi": "Giá ngô phải đối mặt với rủi ro tăng giá bất chấp sự sụt giảm gần đây",
+      "summary_vi": "Giá ngô phải đối mặt với rủi ro tăng giá bất chấp sự sụt giảm gần đây",
+      "image": "https://webapi.czapp.com/api/v1/attachments/138338fe-a2e9-44b4-b754-ea932ea6f47d.png",
+      "link": "https://www.czapp.com/analyst-insights/corn-prices-face-upside-risks-despite-recent-declines/",
+      "source": "Czapp",
+      "category": "agri",
+      "published": "2026-12-08 04:12"
+    },
+    {
       "id": "14l1b49",
       "title": "Natural Gas Price Forecast — NGF27 ($3.490) $3.66 Upside Target on 21 Bcf/d LNG",
       "title_vi": "Dự báo giá khí đốt tự nhiên - NGF27 ($3,490) $3,66 Mục tiêu tăng giá trên 21 Bcf/ngày LNG",
@@ -484,72 +550,6 @@
       "source": "Bloomberg",
       "category": "agri",
       "published": "2026-12-07 23:03"
-    },
-    {
-      "id": "1wvojqm",
-      "title": "Dollar eases before likely Fed rate hike this week",
-      "title_vi": "Đồng đô la giảm trước khả năng Fed tăng lãi suất trong tuần này",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-stands-tall-traders-turn-010557244.html",
-      "source": "Yahoo Finance",
-      "category": "macro",
-      "published": "2026-12-07 22:26"
-    },
-    {
-      "id": "1wtf935",
-      "title": "Robusta Falls for Third Day on Vietnam, Brazil Supply Outlook",
-      "title_vi": "Robusta giảm ngày thứ ba đối với triển vọng nguồn cung của Việt Nam và Brazil",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-07/robusta-falls-for-third-day-on-vietnam-brazil-supply-outlook",
-      "source": "Bloomberg",
-      "category": "soft",
-      "published": "2026-12-07 22:16"
-    },
-    {
-      "id": "1nkcrc5",
-      "title": "Glencore flags faster copper project progress, lifts trading earnings outlook",
-      "title_vi": "Glencore đánh dấu tiến độ dự án đồng nhanh hơn, nâng cao triển vọng thu nhập từ giao dịch",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/business/retail-consumer/glencore-flags-faster-copper-project-progress-lifts-trading-earnings-outlook-2026-12-07/",
-      "source": "Reuters",
-      "category": "metal",
-      "published": "2026-12-07 21:36"
-    },
-    {
-      "id": "di9sbe",
-      "title": "Platinum Price Forecast: Weak Jobs Fuel Rebound as Fed Decision Nears",
-      "title_vi": "Dự báo giá bạch kim: Việc làm yếu thúc đẩy đà phục hồi khi quyết định của Fed đến gần",
-      "summary_vi": "Đà phục hồi của bạch kim đối mặt với kháng cự gần 1.450 USD trong bối cảnh giới giao dịch cân nhắc triển vọng lãi suất của Fed và lực mua vật chất thận trọng tại Trung Quốc.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/10/platinum2.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/platinum-price-forecast-weak-jobs-fuel-rebound-as-fed-decision-nears-1650155",
-      "source": "FXEmpire",
-      "category": "macro",
-      "published": "2026-12-07 21:23"
-    },
-    {
-      "id": "1mgydxi",
-      "title": "Corn Prices Gain Momentum as Soybeans Face Growing Pressure",
-      "title_vi": "Giá ngô tăng do đậu nành đối mặt với áp lực ngày càng tăng",
-      "summary_vi": "Giá ngô kỳ hạn cho thấy khả năng phục hồi khi đậu nành tiếp cận các mức hỗ trợ quan trọng, trong khi kỳ vọng về chính sách nông nghiệp và lãi suất làm tăng thêm sự bất ổn cho thị trường ngũ cốc.",
-      "image": "https://www.agrolatam.com/files/image/85/85164/6b16be93a554a_600_315!.jpg?s=7fb90302df28fe4e32af1a6e6676772c&d=1796652959",
-      "link": "https://www.agrolatam.com/usa/news/corn-prices-gain-momentum-as-soybeans-face-growing-pressure/",
-      "source": "AgroLatam",
-      "category": "agri",
-      "published": "2026-12-07 21:23"
-    },
-    {
-      "id": "xppce3",
-      "title": "A Look at the Soybean Boom, From Farm to Global Markets",
-      "title_vi": "Nhìn lại sự bùng nổ đậu nành, từ trang trại đến thị trường toàn cầu",
-      "summary_vi": "Debbie Carlson, đại diện cho CME GroupTóm tắt:",
-      "image": "https://www.institutionalinvestor.com/sites/inv/files/styles/featured_article_image/public/images/261113SoyBoom_2000x1000B.jpg.webp?itok=nLEpOl2s",
-      "link": "https://www.institutionalinvestor.com/article/sponsored-content/look-soybean-boom-farm-global-markets",
-      "source": "Institutional Investor",
-      "category": "agri",
-      "published": "2026-12-07 21:17"
     }
   ]
 }

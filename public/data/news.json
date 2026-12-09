@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-09 16:01",
+  "updated_at": "2026-12-09 17:01",
   "items": [
+    {
+      "id": "gixvad",
+      "title": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms",
+      "title_vi": "Morgan Stanley cắt giảm dự báo giá dầu khi nguồn cung dư thừa năm 2027 sắp xuất hiện",
+      "summary_vi": "Khả năng dư thừa toàn cầu khoảng 2,8 triệu thùng/ngày (bpd) vào năm 2027 đã khiến Morgan Stanley cắt giảm triển vọng giá Brent trong quý đầu tiên năm tới xuống còn 95 USD từ mức 100 USD/thùng dự kiến ​​trước đó. Trong khi thừa nhận rằng rủi ro đối với vận tải dầu ở Trung Đông",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_9frbghmiuu.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-09 16:45"
+    },
     {
       "id": "f4io19",
       "title": "Asian Diesel Premiums Triple as Buyers Scramble to Secure 2027 Supplies",
@@ -22,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-09 14:00"
+    },
+    {
+      "id": "1cr3pt8",
+      "title": "Natural Gas and Oil Forecast: WTI Stalls Below $82.65 as EIA Sees Oil Stocks Building",
+      "title_vi": "Dự báo về khí đốt và dầu tự nhiên: WTI dừng ở mức dưới 82,65 USD khi EIA nhận thấy tồn kho dầu tăng",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbDJsSDU2MWZwREFEdGsyMmpRRmdQaDRpRDdsU2d1aFA5Z2hEOW5BbTdIRGVxUVY2QVNWQ0Vpbk1DejNhRnQ5dGdqM2g4dF93VWt1ZDVoejBTelVKb1JkT3JaUGZsVmRPQ1NDb2tnV1BGeDVWeWVnNENnLU1mSFkzZVdBVmpBa0lUM1UzNHRrMm9XR0dFWlhpbjVSU05uazN4NEJUTDliN3BYelhTRHhHYnZELVBDM0ctMkw0S2ZVdDZsMjNneEhjeXdYT0otWGc?oc=5",
+      "source": "FXEmpire",
+      "category": "energy",
+      "published": "2026-12-09 13:38"
     },
     {
       "id": "s7xnkl",
@@ -154,17 +176,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-09 06:00"
-    },
-    {
-      "id": "cain4y",
-      "title": "5 Energy Stocks to Watch as a Record El Niño Warms the Winter",
-      "title_vi": "5 cổ phiếu năng lượng đáng chú ý khi El Niño kỷ lục làm ấm mùa đông",
-      "summary_vi": "Mùa tuyết ở Hoa Kỳ diễn ra ở mức trung bình 51% vào cuối tháng 11 và nhà khí tượng học Ben Noll, viết về Thung lũng Hudson của New York, đã khuyên rằng \"Cần có sự kiên nhẫn cho ngày tuyết đầu tiên.\" Nguyên nhân là do El Niño mà Tổ chức Khí tượng Thế giới cho biết",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_a1wsdp2ybr.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-a-Record-El-Nio-Warms-the-Winter.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-09 05:00"
     },
     {
       "id": "y58nlq",
@@ -538,17 +549,6 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5RcXh0OFU5aUpZVDRGWUV0NHF4eHg1RUVhZXNfMTY2WmVObnQ1YVBuT3pmQjUzZGhNSkpsUUFJY0ZIMWFKZV8zZFp3U2cyQy1yOVJqaGJDU3BNTHA2WElZSXBOZlhnRG9JWXc?oc=5",
       "source": "Nasdaq",
       "category": "agri",
-      "published": "2026-12-08 01:46"
-    },
-    {
-      "id": "i5kciv",
-      "title": "Europe is Awash in LNG, Sending Natural Gas Prices to Lowest Point in Months",
-      "title_vi": "Châu Âu tràn ngập LNG, đẩy giá khí đốt tự nhiên xuống mức thấp nhất trong nhiều tháng",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://naturalgasintel.com/news/europe-is-awash-in-lng-sending-natural-gas-prices-to-lowest-point-in-months/",
-      "source": "Natural Gas Intelligence",
-      "category": "energy",
       "published": "2026-12-08 01:46"
     }
   ]

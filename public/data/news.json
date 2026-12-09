@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-09 19:01",
+  "updated_at": "2026-12-09 20:02",
   "items": [
+    {
+      "id": "dyfg32",
+      "title": "U.S.-Japan Row over $550 Billion Japanese Investment Escalates",
+      "title_vi": "Tranh cãi Mỹ-Nhật về khoản đầu tư 550 tỷ USD của Nhật Bản leo thang",
+      "summary_vi": "Quan hệ thương mại Mỹ-Nhật đã trở nên căng thẳng trong những tuần gần đây khi Mỹ yêu cầu Nhật Bản thanh toán trong những ngày tới số tiền đã cam kết theo thỏa thuận đầu tư trị giá 550 tỷ USD từ năm ngoái. Vào mùa hè năm 2025, Mỹ và Nhật Bản đàm phán một thỏa thuận thương mại, theo đó Tokyo cam kết",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-09_rydpk2xhle.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Japan-Row-over-550-Billion-Japanese-Investment-Escalates.html",
+      "source": "OilPrice",
+      "category": "macro",
+      "published": "2026-12-09 19:30"
+    },
+    {
+      "id": "19phvux",
+      "title": "Third Planet Opens a World of Specialty Coffee in State College, PA",
+      "title_vi": "Hành tinh thứ ba mở ra một thế giới cà phê đặc sản ở State College, PA",
+      "summary_vi": "Với cà phê của nhiều nhà rang xay ra vào quỹ đạo của nó, Third Planet Coffee được mở tại State College, Pennsylvania, mang đến nhiều hương vị trong một không gian ấm cúng, hiện đại...",
+      "image": "",
+      "link": "https://dailycoffeenews.com/2026/12/09/third-planet-opens-a-world-of-specialty-coffee-in-state-college-pa/",
+      "source": "Daily Coffee News",
+      "category": "soft",
+      "published": "2026-12-09 19:17"
+    },
+    {
+      "id": "48wwlp",
+      "title": "Gold rises as dollar pauses ahead of Fed rate decision",
+      "title_vi": "Vàng tăng khi đồng đô la chững lại trước quyết định lãi suất của Fed",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/world/india/gold-subdued-us-fed-rate-decision-looms-2026-12-09/",
+      "source": "Reuters",
+      "category": "metal",
+      "published": "2026-12-09 18:58"
+    },
     {
       "id": "vpjxgm",
       "title": "India Ramps Up Iraqi Oil Purchases as Hormuz Flows Recover",
@@ -200,28 +233,6 @@
       "published": "2026-12-09 07:12"
     },
     {
-      "id": "3j6zz3",
-      "title": "Soaring Freight Costs Wipe Out Asian Refiners’ Profits",
-      "title_vi": "Chi phí vận chuyển hàng hóa tăng vọt xóa sạch lợi nhuận của các nhà lọc dầu châu Á",
-      "summary_vi": "Các nhà máy lọc dầu nằm trong số ít những người được hưởng lợi từ cuộc khủng hoảng dầu mỏ do cuộc chiến mới nhất ở Trung Đông gây ra. Tỷ suất lợi nhuận cao kỷ lục do tình trạng thiếu nguồn cung đã mang lại lợi nhuận chưa từng có—nhưng không phải dành cho tất cả mọi người. Ở châu Á, một số nhà máy lọc dầu đang thua lỗ về nhiên liệu vì giá cắt cổ",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-08_duxyy2m0iz.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-09 07:00"
-    },
-    {
-      "id": "545mpb",
-      "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
-      "title_vi": "Giao dịch vàng trong phạm vi hẹp trước quyết định lãi suất của Fed",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
-      "source": "Bloomberg.com",
-      "category": "metal",
-      "published": "2026-12-09 06:26"
-    },
-    {
       "id": "y58nlq",
       "title": "Oil prices rise as Middle East supply concerns offset demand fears",
       "title_vi": "Giá dầu tăng do lo ngại về nguồn cung ở Trung Đông bù đắp cho lo ngại về nhu cầu",
@@ -352,6 +363,17 @@
       "source": "OpenSnow",
       "category": "metal",
       "published": "2026-12-08 22:10"
+    },
+    {
+      "id": "1bg2ogw",
+      "title": "9-Hour Forecast: Hot coffee kind of day",
+      "title_vi": "Dự báo 9 giờ: Loại cà phê nóng trong ngày",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY1dmQTFyZVl3a1RaMzRDN3VnOE52RlVESUp0WVRGRjlGVUF5UXV5NDcweUJMS3RVRzNRcFhsYTRKcGM1VlNyaDZTX0o5bkJLVW84cXVqOGI5VV9icEI5VDN4eWRCLWNzNkpOdGE2MzlHSjNvWGRHZ3Z4Tk1zbFdtRA?oc=5",
+      "source": "KTSM 9 News",
+      "category": "soft",
+      "published": "2026-12-08 22:02"
     },
     {
       "id": "13o9w61",
@@ -528,28 +550,6 @@
       "source": "U.S. Gold Bureau",
       "category": "metal",
       "published": "2026-12-08 04:27"
-    },
-    {
-      "id": "1fe5p9v",
-      "title": "Corn Prices Face Upside Risks Despite Recent Declines",
-      "title_vi": "Giá ngô phải đối mặt với rủi ro tăng giá bất chấp sự sụt giảm gần đây",
-      "summary_vi": "Giá ngô phải đối mặt với rủi ro tăng giá bất chấp sự sụt giảm gần đây",
-      "image": "https://webapi.czapp.com/api/v1/attachments/138338fe-a2e9-44b4-b754-ea932ea6f47d.png",
-      "link": "https://www.czapp.com/analyst-insights/corn-prices-face-upside-risks-despite-recent-declines/",
-      "source": "Czapp",
-      "category": "agri",
-      "published": "2026-12-08 04:12"
-    },
-    {
-      "id": "14l1b49",
-      "title": "Natural Gas Price Forecast — NGF27 ($3.490) $3.66 Upside Target on 21 Bcf/d LNG",
-      "title_vi": "Dự báo giá khí đốt tự nhiên - NGF27 ($3,490) $3,66 Mục tiêu tăng giá trên 21 Bcf/ngày LNG",
-      "summary_vi": "Tin tức giao dịch Khí đốt tự nhiên tháng 1 giảm 2,6% xuống còn 3,490 USD do các mô hình nhẹ cắt giảm nhu cầu sưởi ấm và lượng dự trữ dư thừa đạt 200 Bcf, nhưng khí cấp LNG là 21 Bcf/ngày ...",
-      "image": "/Warehouse/content/pics/pic_88_d_42baf6b2-d65d-4b4b-a98b-f6cab8a6c198.png?1=1",
-      "link": "https://www.tradingnews.com/news/january-natural-gas-slides-26-to-3490-on-mild-models-21-bcfd-lng-keeps-366-usd-in-play",
-      "source": "TradingNEWS",
-      "category": "energy",
-      "published": "2026-12-08 04:04"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-11 02:06",
+  "updated_at": "2026-12-11 03:01",
   "items": [
+    {
+      "id": "80hsqp",
+      "title": "Copper price pulls back on strong dollar, worries of higher rates after US data",
+      "title_vi": "Giá đồng giảm do đồng đô la mạnh, lo lắng về tỷ giá cao hơn sau dữ liệu của Mỹ",
+      "summary_vi": "Giá đồng giảm hôm thứ Năm, do bị đè nặng bởi đồng đô la tăng giá và lo ngại rằng lãi suất của Mỹ vững hơn sẽ hạn chế tăng trưởng kinh tế và nhu cầu kim loại sau lạm phát trong nước…",
+      "image": "https://images.kitco.com/img/extract_0_0_1000_562,width_1200,enlarge,format_jpeg/icms/8f0230eb-bf0e-4706-802f-9b47503d68e6.jpeg",
+      "link": "https://www.kitco.com/news/off-the-wire/2026-12-10/copper-price-pulls-back-strong-dollar-worries-higher-rates-after-us",
+      "source": "Kitco",
+      "category": "metal",
+      "published": "2026-12-11 02:45"
+    },
+    {
+      "id": "o8uw2f",
+      "title": "JPMorgan Sees Bigger AI Opportunity in Power Than Data Centers",
+      "title_vi": "JPMorgan nhận thấy cơ hội AI lớn hơn về sức mạnh so với trung tâm dữ liệu",
+      "summary_vi": "Theo Jed Laskowitz, người đứng đầu thị trường tư nhân toàn cầu của công ty, JPMorgan Asset Management nhận thấy cơ hội đầu tư tiềm năng lớn hơn trong việc cung cấp điện cho các trung tâm dữ liệu AI so với việc tự xây dựng cơ sở vật chất. Phát biểu trên Open Interests của Bloomberg",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_gvg1upcz7f.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/JPMorgan-Sees-Bigger-AI-Opportunity-in-Power-Than-Data-Centers.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-11 02:30"
+    },
     {
       "id": "7cz18d",
       "title": "Azerbaijan Looks Beyond Oil in Its Bid to Become a Eurasian Middle Power",
@@ -11,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-11 02:00"
+    },
+    {
+      "id": "i9qujr",
+      "title": "USDA cuts corn export forecast, raises soybean export outlook - Agri-Pulse Communications, Inc.",
+      "title_vi": "USDA cắt giảm dự báo xuất khẩu ngô, tăng triển vọng xuất khẩu đậu tương - Agri-Pulse Communications, Inc.",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.agri-pulse.com/articles/25647-usda-cuts-corn-export-forecast-raises-soybean-export-outlook",
+      "source": "Agri-Pulse Communications, Inc.",
+      "category": "agri",
+      "published": "2026-12-11 01:58"
     },
     {
       "id": "34wxmk",
@@ -101,17 +134,6 @@
       "published": "2026-12-10 22:48"
     },
     {
-      "id": "1nw5qnb",
-      "title": "Russia’s Baltic Crude Oil Exports Rise 7.3% as Refining Slumps",
-      "title_vi": "Xuất khẩu dầu thô vùng Baltic của Nga tăng 7,3% do hoạt động lọc dầu sụt giảm",
-      "summary_vi": "Xuất khẩu loại dầu thô Urals hàng đầu của Nga từ các cảng của Nga trên Biển Baltic đã tăng 7,3% trong tháng 11 so với tháng 10, do các nhà máy lọc dầu bị hư hại do các cuộc tấn công bằng máy bay không người lái của Ukraine đã hạn chế công suất lọc dầu trong nước. Ước tính sơ bộ chỉ ra xuất khẩu Urals từ các cảng Biển Baltic",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_pgdkfenza6.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Baltic-Crude-Oil-Exports-Rise-73-as-Refining-Slumps.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-10 22:30"
-    },
-    {
       "id": "168laxc",
       "title": "Fair Mountain Coffee Roasters Climbs to Three New Jersey Cafes",
       "title_vi": "Fair Mountain Coffee Roasters leo lên ba quán cà phê ở New Jersey",
@@ -187,6 +209,17 @@
       "source": "Bloomberg.com",
       "category": "metal",
       "published": "2026-12-10 11:21"
+    },
+    {
+      "id": "4d3d2h",
+      "title": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+      "title_vi": "Các tuyến đường thay thế cho dầu khí Trung Đông do sự gián đoạn của Hormuz",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/04/alternative-routes-for-middle-east-oil-and-gas-due-to-hormuz-disruption/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-10 09:53"
     },
     {
       "id": "1vrr4u8",
@@ -517,39 +550,6 @@
       "source": "Bloomberg.com",
       "category": "metal",
       "published": "2026-12-09 09:35"
-    },
-    {
-      "id": "1yo76ih",
-      "title": "Oil Flat; Middle East Flows Seem Resilient",
-      "title_vi": "dầu phẳng; Dòng chảy Trung Đông có vẻ kiên cường",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.wsj.com/business/energy-oil/oil-flat-middle-east-flows-seem-resilient-6b2bddab",
-      "source": "WSJ",
-      "category": "energy",
-      "published": "2026-12-09 09:21"
-    },
-    {
-      "id": "1iplhyf",
-      "title": "December Silver Price Outlook: What Could Sustain the Rebound?",
-      "title_vi": "Triển vọng giá bạc tháng 12: Điều gì có thể duy trì sự phục hồi?",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeTVPa3o0anRMSmwzZWd1SkxSTjI1MzZLWExpcFg4ZlExTGJvQmhPWFdwZWMxQWh1MzBRaHpfZ0VrVzZsOGFNcU5RZlVqb09vZW9Za2lhNXpQZFpqSTJ5TXAwRWFDRjFXY3Zrb2pYRVhaVTNycjZCM000SzNpQnZUbjgydDd2RUE?oc=5",
-      "source": "GoldSilver",
-      "category": "metal",
-      "published": "2026-12-09 07:27"
-    },
-    {
-      "id": "u9c6bk",
-      "title": "Soybeans Rally on SA Weather, Corn and Cattle Fall",
-      "title_vi": "Đậu nành tăng giá do thời tiết ở SA, mùa thu ngô và gia súc",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQWV5Z1FGWWxYVmVLQVFYa0d5UllHWlF1VmdjeTAtUUtRa2prNVVEbUUtZWczUklWYXJ1MW8wWmxTOVFNMFFMUXJYS0tfajY1WWpRN1Z3Z3RVRGZFaTQxWWJrZW1NT0J1VjdsYUNEeGZZS3p3VVNibThGemdyWDF1TUN3?oc=5",
-      "source": "AgWeb",
-      "category": "agri",
-      "published": "2026-12-09 07:23"
     }
   ]
 }

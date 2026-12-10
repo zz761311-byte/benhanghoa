@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10 09:01",
+  "updated_at": "2026-12-10 10:01",
   "items": [
+    {
+      "id": "182ng",
+      "title": "Oil Falls as Market Assesses Supply Outlook Against Geopolitical Tensions",
+      "title_vi": "Dầu giảm khi thị trường đánh giá triển vọng nguồn cung trước căng thẳng địa chính trị",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-as-market-assesses-supply-outlook-against-geopolitical-tensions-ad165846",
+      "source": "WSJ",
+      "category": "energy",
+      "published": "2026-12-10 09:03"
+    },
     {
       "id": "1262m57",
       "title": "China’s Crude Buying Spree May Be Short-Lived",
@@ -101,6 +112,17 @@
       "published": "2026-12-10 03:00"
     },
     {
+      "id": "z91dyv",
+      "title": "FAO Food Price Index declines further in November, driven by lower sugar and cereal price indices",
+      "title_vi": "Chỉ số giá thực phẩm FAO tiếp tục giảm trong tháng 11 do chỉ số giá đường và ngũ cốc thấp hơn",
+      "summary_vi": "Chỉ số giá thực phẩm của FAO giảm 1,3% xuống 132,0 điểm vào tháng 11 năm 2026. Giá đường, ngũ cốc, dầu thực vật và thịt giảm, trong khi giá sữa tăng. Chỉ số tổng thể vẫn cao hơn 5,4% so với cùng kỳ năm ngoái.",
+      "image": "https://media.potatopro.com/fao-dec-2026-1200.jpg",
+      "link": "https://www.potatopro.com/news/2026/fao-food-price-index-declines-further-november-driven-lower-sugar-and-cereal-price",
+      "source": "PotatoPro",
+      "category": "soft",
+      "published": "2026-12-10 02:39"
+    },
+    {
       "id": "178axnm",
       "title": "Gold prices hit with wave of selling as Fed raises rates signals two more hikes in 2027",
       "title_vi": "Giá vàng gặp phải làn sóng bán ra khi Fed tăng lãi suất báo hiệu sẽ tăng thêm hai lần nữa vào năm 2027",
@@ -110,6 +132,17 @@
       "source": "Kitco",
       "category": "metal",
       "published": "2026-12-10 02:11"
+    },
+    {
+      "id": "1kfmil8",
+      "title": "Think tank proposes steel, auto, tariff deals to end U.S.-Mexico impasse",
+      "title_vi": "Think tank đề xuất các thỏa thuận về thép, ô tô, thuế quan để chấm dứt tình trạng bế tắc Mỹ-Mexico",
+      "summary_vi": "Một báo cáo của Hội đồng Đại Tây Dương phác thảo ba thỏa thuận thu hẹp giữa Mỹ và Mexico về thép, ô tô và thuế quan trong bối cảnh USMCA xem xét.",
+      "image": "https://www.autonews.com/resizer/v2/SIK7MTWGOFHW7B6E7DRRNCYXFU.jpg?auth=465021ddfd0f867497ae7e90d828e5a5ba92a5ed5242e27cb309d24d365ab9c2&width=1200",
+      "link": "https://www.autonews.com/manufacturing/an-us-mexico-trade-deal-1209/",
+      "source": "Automotive News",
+      "category": "metal",
+      "published": "2026-12-10 02:08"
     },
     {
       "id": "2qwtic",
@@ -255,6 +288,17 @@
       "published": "2026-12-09 13:38"
     },
     {
+      "id": "73djpb",
+      "title": "Coffee price hits a strong support– Forecast today – 9-12-2026",
+      "title_vi": "Giá cà phê chạm ngưỡng hỗ trợ mạnh – Dự báo hôm nay – 12-9-2026",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.economies.com/commodities/coffee-analysis/coffee-price-hits-a-strong-support%E2%80%93-forecast-today-%E2%80%93-9-12-2026-135737",
+      "source": "Economies.com",
+      "category": "soft",
+      "published": "2026-12-09 12:34"
+    },
+    {
       "id": "1pbu6jy",
       "title": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply",
       "title_vi": "Rio Tinto đặt cược 2,9 tỷ USD để tăng cường nguồn cung đồng của Mỹ",
@@ -330,6 +374,17 @@
       "source": "EnergyNow.com",
       "category": "energy",
       "published": "2026-12-09 07:19"
+    },
+    {
+      "id": "vqdlrm",
+      "title": "Seed Industry Outlook: Dan Basse’s 7 Takeaways for 2027",
+      "title_vi": "Triển vọng ngành hạt giống: 7 bài học rút ra của Dan Basse cho năm 2027",
+      "summary_vi": "Dan Basse vạch ra bảy cơ hội và thách thức mà ngành hạt giống phải đối mặt vào năm 2027, từ sự phục hồi của thị trường hàng hóa đến nhu cầu toàn cầu và AI.",
+      "image": "https://seedworld.com/cdn/wp-content/uploads/20261208165701/AdobeStock_695901483-scaled.jpeg",
+      "link": "https://www.seedworld.com/us/2026/12/08/seed-industry-outlook-2027/",
+      "source": "SeedWorld",
+      "category": "agri",
+      "published": "2026-12-09 05:01"
     },
     {
       "id": "y58nlq",
@@ -495,61 +550,6 @@
       "source": "Bloomberg",
       "category": "energy",
       "published": "2026-12-08 21:43"
-    },
-    {
-      "id": "iilo7m",
-      "title": "George: West Africa faces a bleak cocoa production outlook for 2026/27",
-      "title_vi": "George: Tây Phi phải đối mặt với triển vọng sản xuất ca cao ảm đạm trong niên vụ 2026/27",
-      "summary_vi": "Tedd George, Giám đốc tường thuật tại Kleos Advisory, cho biết triển vọng mùa ca cao 2026/2027 của Tây Phi rất ảm đạm, với điều kiện thời tiết liên quan đến El Niño dự kiến ​​sẽ ảnh hưởng đến sản xuất ở Ghana và Côte d'Ivoire. Ông tham gia CNBC Châu Phi để thảo luận về vị thế đang thay đổi của khu vực trên thị trường ca cao toàn cầu, giá cả",
-      "image": "https://videocdn.cnbc.africa/metadata/7796739898234-poster.0000010.jpg",
-      "link": "https://www.cnbcafrica.com/media/7796739898234/george-west-africa-faces-a-bleak-cocoa-production-outlook-for-202627",
-      "source": "CNBC Africa",
-      "category": "soft",
-      "published": "2026-12-08 21:40"
-    },
-    {
-      "id": "egc6mk",
-      "title": "What to watch in Thursday’s WASDE: South American crop signals, global wheat and U.S. stocks",
-      "title_vi": "Những gì cần xem trong WASDE thứ Năm: Tín hiệu mùa vụ Nam Mỹ, lúa mì toàn cầu và dự trữ Hoa Kỳ",
-      "summary_vi": "Bông có thể thu hút sự chú ý khi các nhà phân tích dự đoán giá ngô và lúa mì Mỹ tăng nhẹ, dự trữ đậu nành thắt chặt hơn và chú ý đến thông tin cập nhật về sản xuất Nam Mỹ.",
-      "image": "https://assets.farmjournal.com/dims4/default/6f508e1/2147483647/strip/true/crop/3872x2178+0+207/resize/1440x810!/quality/90/?url=https%3A%2F%2Ffj-corp-pub.s3.us-east-2.amazonaws.com%2Fs3fs-public%2F2021-04%2FSemi%20next%20to%20grain%20bins%202.JPG",
-      "link": "https://www.profarmer.com/news/agriculture-news/what-watch-thursdays-wasde-south-american-crop-signals-global-wheat-and-u-s-stocks",
-      "source": "Pro Farmer",
-      "category": "agri",
-      "published": "2026-12-08 21:36"
-    },
-    {
-      "id": "8jgjbb",
-      "title": "2027 Midstream/MLP Outlook Steady Amid Macro Shifts",
-      "title_vi": "Triển vọng giữa dòng/MLP năm 2027 ổn định trong bối cảnh những thay đổi vĩ mô",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://etfdb.com/energy-infrastructure-content-hub/2027-midstream-mlp-outlook-steady-macro-shifts/",
-      "source": "ETF Database",
-      "category": "energy",
-      "published": "2026-12-08 21:34"
-    },
-    {
-      "id": "x1mp2c",
-      "title": "Oil Prices Rebound as Traders Weigh Middle East Shipping Risks, Supply Outlook",
-      "title_vi": "Giá dầu phục hồi khi các thương nhân cân nhắc rủi ro vận chuyển ở Trung Đông, triển vọng nguồn cung",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac",
-      "source": "WSJ",
-      "category": "energy",
-      "published": "2026-12-08 21:12"
-    },
-    {
-      "id": "ylkqkn",
-      "title": "Primavera Coffee Roasters Sprouts a Rhode Island Roastery Cafe",
-      "title_vi": "Primavera Coffee Roasters mọc lên một quán cà phê rang xay ở Rhode Island",
-      "summary_vi": "Mặc dù lá đã rụng và thủy ngân đang rơi nhưng mùa xuân vẫn mãi tràn ngập ở Cranston, Rhode Island, nơi Primavera Coffee Roasters mới mở cửa. Màu sắc sống động...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/08/primavera-coffee-roasters-sprouts-a-rhode-island-roastery-cafe/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-08 20:37"
     }
   ]
 }

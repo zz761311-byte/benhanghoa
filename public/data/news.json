@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-10 15:01",
+  "updated_at": "2026-12-10 15:35",
   "items": [
+    {
+      "id": "1zhbo8",
+      "title": "China Faces Its Biggest Oil Demand Slump on Record",
+      "title_vi": "Trung Quốc đối mặt với sự sụt giảm nhu cầu dầu lớn nhất kỷ lục",
+      "summary_vi": "Theo công ty năng lượng quốc doanh Sinopec, nhu cầu dầu thô tại quốc gia nhập khẩu lớn nhất thế giới có thể giảm 8% trong năm nay. Bloomberg hôm nay đưa tin đây sẽ là mức giảm nhu cầu mạnh nhất ở Trung Quốc trong lịch sử. Nhu cầu dầu thô trong nước có thể giảm xuống 716 triệu tấn trong năm nay",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-10_2amggjcl4h.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/China-Faces-Its-Biggest-Oil-Demand-Slump-on-Record.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-10 15:30"
+    },
     {
       "id": "fx0goc",
       "title": "Shell Eyes Revival of Idled Louisiana Oil Refinery",
@@ -167,17 +178,6 @@
       "published": "2026-12-10 04:00"
     },
     {
-      "id": "6cv6oj",
-      "title": "Battery Storage Is Repurposing a Third of UK Coal Power Plants",
-      "title_vi": "Bộ lưu trữ pin đang tái sử dụng một phần ba các nhà máy điện than của Vương quốc Anh",
-      "summary_vi": "Than cung cấp điện cho Vương quốc Anh trong 142 năm, từ khi khai trương máy phát điện đốt than công cộng đầu tiên trên thế giới tại Holborn Viaduct ở London vào năm 1882 cho đến khi nhà máy cuối cùng đóng cửa vào ngày 30 tháng 9 năm 2024. Anh đã xây dựng lưới điện quốc gia đầu tiên sau khi thông qua đạo luật ở Vương quốc Anh.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_k1jdjqgdef.jpg",
-      "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Battery-Storage-Is-Repurposing-a-Third-of-UK-Coal-Power-Plants.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-10 03:00"
-    },
-    {
       "id": "z91dyv",
       "title": "FAO Food Price Index declines further in November, driven by lower sugar and cereal price indices",
       "title_vi": "Chỉ số giá thực phẩm FAO tiếp tục giảm trong tháng 11 do chỉ số giá đường và ngũ cốc thấp hơn",
@@ -310,6 +310,17 @@
       "published": "2026-12-09 17:29"
     },
     {
+      "id": "oybwue",
+      "title": "August WASDE Report Analysis: Corn Leads Market Shifting Trends as Wheat and Soybeans Face Dynamic Demand",
+      "title_vi": "Phân tích báo cáo WASDE tháng 8: Ngô dẫn đầu xu hướng thay đổi thị trường khi lúa mì và đậu nành đối mặt với nhu cầu năng động",
+      "summary_vi": "Báo cáo Ước tính Cung và Cầu Nông nghiệp Thế giới (WASDE) tháng 8 đã cung cấp dữ liệu biến động thị trường quan trọng cho các nhà sản xuất nông nghiệp, trong đó ngô mới nổi...",
+      "image": "https://oklahomafarmreport.linkedupradio.com/assets/images/wordpress/2cd601832aad/image-110-1024x573-723ad1af1043e695db91.png",
+      "link": "https://oklahomafarmreport.com/ag-news-blog/939489",
+      "source": "Oklahoma Farm Report",
+      "category": "agri",
+      "published": "2026-12-09 17:28"
+    },
+    {
       "id": "4q2c2q",
       "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
       "title_vi": "Cơ sở dầu mỏ của Nga ở Ấn Độ đang gửi nhiên liệu về nước như thế nào",
@@ -341,6 +352,17 @@
       "source": "Economies.com",
       "category": "soft",
       "published": "2026-12-09 12:34"
+    },
+    {
+      "id": "3fw9cc",
+      "title": "Platinum price needs a new momentum– Forecast today – 9-12-2026",
+      "title_vi": "Giá bạch kim cần động lực mới – Dự báo hôm nay – 12-9-2026",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.economies.com/commodities/platinum-analysis/platinum-price-needs-a-new-momentum%E2%80%93-forecast-today-%E2%80%93-9-12-2026-135733",
+      "source": "Economies.com",
+      "category": "metal",
+      "published": "2026-12-09 12:30"
     },
     {
       "id": "1pbu6jy",
@@ -528,28 +550,6 @@
       "source": "OC3D",
       "category": "metal",
       "published": "2026-12-08 23:57"
-    },
-    {
-      "id": "5u2103",
-      "title": "Bessent says Iran's economy is collapsing as more sanctions target oil transport",
-      "title_vi": "Bessent nói rằng nền kinh tế Iran đang sụp đổ khi có nhiều lệnh trừng phạt nhắm vào vận tải dầu",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/world/middle-east/us-issues-fresh-iran-sanctions-2026-12-08/",
-      "source": "Reuters",
-      "category": "energy",
-      "published": "2026-12-08 23:48"
-    },
-    {
-      "id": "ywn6xc",
-      "title": "Experimental E-Nose in Indonesia Sniffs Out Arabica Quality Differences",
-      "title_vi": "Mũi điện tử thử nghiệm ở Indonesia phát hiện sự khác biệt về chất lượng Arabica",
-      "summary_vi": "Các nhà nghiên cứu ở Indonesia đã phát triển một chiếc mũi điện tử hỗ trợ trí tuệ nhân tạo để phân biệt giữa hai nhóm cà phê Arabica rang chất lượng với độ chính xác 95% trong thử nghiệm có kiểm soát. Mặc dù hiện tại chưa sẵn sàng...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/08/experimental-e-nose-in-indonesia-sniffs-out-arabica-quality-differences/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-08 23:12"
     }
   ]
 }

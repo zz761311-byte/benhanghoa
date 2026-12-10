@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-10 21:00",
+  "updated_at": "2026-12-10 22:00",
   "items": [
+    {
+      "id": "kkbu8v",
+      "title": "Iran Shuts Down Public Institutions as Energy Crisis Deepens",
+      "title_vi": "Iran đóng cửa các tổ chức công khi khủng hoảng năng lượng ngày càng sâu sắc",
+      "summary_vi": "Các văn phòng chính phủ và các cơ sở công cộng khác, bao gồm trường học và đại học, đã đóng cửa vào ngày 9 tháng 12 khi Iran phải vật lộn với tình trạng thiếu năng lượng liên tục. Người Iran đã phải chịu đựng các biện pháp tương tự trong những năm gần đây, nhưng các quan chức ở Tehran cho biết năm nay tình hình đã được cải thiện.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_h7kmubacdx.jpg",
+      "link": "https://oilprice.com/Energy/Energy-General/Iran-Shuts-Down-Public-Institutions-as-Energy-Crisis-Deepens.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-10 22:00"
+    },
+    {
+      "id": "3hf510",
+      "title": "Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz",
+      "title_vi": "Chủ tàu chở dầu ngày càng cảnh giác với việc chuyển tiền ra bên ngoài Hormuz",
+      "summary_vi": "Ít nhất nửa tá tàu chở dầu, ban đầu đi nhận hàng từ các tàu khác bên ngoài eo biển Hormuz, dường như đang chạy không tải trên biển và không vội tiếp cận các khu vực trọng điểm ngoài khơi Oman và UAE được sử dụng rộng rãi trong hoạt động vận chuyển tàu con thoi ra khỏi điểm thắt cổ chai. S",
+      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Owners-Grow-Increasingly-Wary-of-Transfers-Outside-Hormuz.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-10 21:30"
+    },
     {
       "id": "rczv7o",
       "title": "China’s Solar Overcapacity Set to Persist into 2027",
@@ -123,17 +145,6 @@
       "published": "2026-12-10 12:41"
     },
     {
-      "id": "49qrdv",
-      "title": "Oil Prices Slip as Glut Fears Overshadow Middle East Tensions",
-      "title_vi": "Giá dầu trượt dốc do lo ngại dư thừa làm lu mờ căng thẳng ở Trung Đông",
-      "summary_vi": "Kỳ vọng về tình trạng dư thừa dầu tiếp tục gây áp lực lên giá, dẫn đến sự đảo ngược mức tăng trước đó khi các nhà giao dịch bác bỏ các cuộc tấn công mới nhất của Houthi vào Ả Rập Saudi và không có bất kỳ tiến triển nào trong các cuộc đàm phán giữa Mỹ và Iran. Tại thời điểm viết bài, dầu thô Brent",
-      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Glut-Fears-Overshadow-Middle-East-Tensions.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-10 12:40"
-    },
-    {
       "id": "1rm4eee",
       "title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
       "title_vi": "Đồng giảm khi Fed thắt chặt áp lực lên triển vọng nhu cầu",
@@ -165,17 +176,6 @@
       "source": "WSJ",
       "category": "energy",
       "published": "2026-12-10 09:03"
-    },
-    {
-      "id": "1262m57",
-      "title": "China’s Crude Buying Spree May Be Short-Lived",
-      "title_vi": "Cơn sốt mua dầu thô của Trung Quốc có thể chỉ tồn tại trong thời gian ngắn",
-      "summary_vi": "Tháng 11, Trung Quốc đã nhập khẩu khối lượng dầu thô cao nhất kể từ khi bắt đầu xung đột ở Trung Đông, làm gián đoạn dòng chảy qua eo biển Hormuz. Giá dầu thấp hơn vào thời điểm các chuyến hàng cho tháng 11 được sắp xếp, nhiều khả năng là vào tháng 8, và giá dầu phục hồi",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-09_d6fupk8qeq.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Chinas-Crude-Buying-Spree-May-Be-Short-Lived.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-10 08:00"
     },
     {
       "id": "rbsdh9",
@@ -242,6 +242,17 @@
       "source": "Robinhood",
       "category": "metal",
       "published": "2026-12-10 02:15"
+    },
+    {
+      "id": "195xegg",
+      "title": "Dollar Weakness Boosts Sugar Prices",
+      "title_vi": "Sự suy yếu của đồng đô la làm tăng giá đường",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.nasdaq.com/articles/dollar-weakness-boosts-sugar-prices-1",
+      "source": "Nasdaq",
+      "category": "soft",
+      "published": "2026-12-10 02:11"
     },
     {
       "id": "178axnm",
@@ -539,17 +550,6 @@
       "source": "Reuters",
       "category": "energy",
       "published": "2026-12-09 03:43"
-    },
-    {
-      "id": "1eviet6",
-      "title": "EIA expects global crude oil to drop to average $85",
-      "title_vi": "EIA dự đoán dầu thô toàn cầu sẽ giảm xuống mức trung bình 85 USD",
-      "summary_vi": "Bất chấp tình trạng ngừng sản xuất đang diễn ra ở Trung Đông, Cơ quan Thông tin Năng lượng (EIA) ước tính trữ lượng dầu toàn cầu đang tăng khi Trung Đông",
-      "image": "https://okenergytoday.com/wp-content/uploads/2026/05/energy-default-feature.webp",
-      "link": "https://okenergytoday.com/2026/12/eia-expects-global-crude-oil/",
-      "source": "Oklahoma Energy Today",
-      "category": "energy",
-      "published": "2026-12-09 03:36"
     }
   ]
 }

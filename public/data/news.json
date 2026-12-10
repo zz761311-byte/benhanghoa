@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 08:01",
+  "updated_at": "2026-12-10 09:01",
   "items": [
     {
       "id": "1262m57",
@@ -33,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-10 06:00"
+    },
+    {
+      "id": "rbsdh9",
+      "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
+      "title_vi": "Vàng tăng gần 2%, bạc tăng hơn 4% sau khi Fed tăng lãi suất - Báo cáo của Kitco PM",
+      "summary_vi": "(Kitco NewsWire) - Giá vàng và bạc giao ngay tăng mạnh vào cuối phiên giao dịch tại Hoa Kỳ hôm thứ Tư, kéo dài thời gian phục hồi bất chấp quyết định tăng lãi suất của Cục Dự trữ Liên bang và…",
+      "image": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
+      "link": "https://www.kitco.com/news/article/2026-12-09/gold-jumps-nearly-2-silver-surges-over-4-after-fed-rate-hike-kitco-pm",
+      "source": "Kitco",
+      "category": "metal",
+      "published": "2026-12-10 05:11"
     },
     {
       "id": "1nu0c5n",
@@ -121,17 +132,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-10 01:30"
-    },
-    {
-      "id": "1n2oz99",
-      "title": "Gold Gains Ahead Of Fed Rate Decision — Strategist Says It’s Making Him ‘A Little Nervous’",
-      "title_vi": "Vàng tăng trước quyết định về lãi suất của Fed - Chiến lược gia cho biết điều đó khiến ông 'Hơi lo lắng'",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-gains-ahead-fed-rate-173151533.html",
-      "source": "Yahoo Finance",
-      "category": "metal",
-      "published": "2026-12-10 00:31"
     },
     {
       "id": "1sbxfqq",

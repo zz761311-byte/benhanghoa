@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 10:01",
+  "updated_at": "2026-12-10 11:01",
   "items": [
     {
       "id": "182ng",
@@ -88,6 +88,17 @@
       "source": "Kitco",
       "category": "metal",
       "published": "2026-12-10 04:27"
+    },
+    {
+      "id": "t0wvwy",
+      "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
+      "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.google.com/recaptcha/enterprise.js",
+      "source": "EnergyNow.com",
+      "category": "macro",
+      "published": "2026-12-10 04:12"
     },
     {
       "id": "pvp4go",
@@ -539,17 +550,6 @@
       "source": "KTSM 9 News",
       "category": "soft",
       "published": "2026-12-08 22:02"
-    },
-    {
-      "id": "13o9w61",
-      "title": "Russia Ships More Crude as Pacific ESPO Flows Fully Restored",
-      "title_vi": "Nga vận chuyển nhiều dầu thô hơn khi dòng ESPO Thái Bình Dương được khôi phục hoàn toàn",
-      "summary_vi": "Bão mùa đông dịu bớt, cho phép các chuyến hàng từ Kozmino được vận chuyển trọn tuần không bị gián đoạn",
-      "image": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1DV1nix.B.Y/v1/1200x800.jpg",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-08/russia-s-oil-exports-rebound-with-pacific-espo-flows-fully-restored",
-      "source": "Bloomberg",
-      "category": "energy",
-      "published": "2026-12-08 21:43"
     }
   ]
 }

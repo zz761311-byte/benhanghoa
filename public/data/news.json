@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-11 12:00",
+  "updated_at": "2026-12-11 13:00",
   "items": [
+    {
+      "id": "1ftky2q",
+      "title": "Gold vs silver outlook: which metal has the better 2027 setup",
+      "title_vi": "Triển vọng vàng và bạc: kim loại nào có thiết lập tốt hơn vào năm 2027",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.investing.com/news/stock-market-news/gold-vs-silver-outlook-which-metal-has-the-better-2027-setup-93CH-5081010",
+      "source": "Investing.com",
+      "category": "metal",
+      "published": "2026-12-11 11:33"
+    },
     {
       "id": "5ex9cb",
       "title": "China’s appetite for gold vital to buck headwinds, support 2027 prices: report",
@@ -44,6 +55,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-11 07:00"
+    },
+    {
+      "id": "48rtsq",
+      "title": "USDA: December WASDE maintains 2026-’27 forecast for soybean oil use in biofuel",
+      "title_vi": "USDA: WASDE tháng 12 duy trì dự báo sử dụng dầu đậu nành trong nhiên liệu sinh học từ năm 2026-27",
+      "summary_vi": "USDA vẫn giữ nguyên dự báo về việc sử dụng dầu đậu nành trong sản xuất nhiên liệu sinh học từ năm 2026 đến năm 2027 trong báo cáo WASDE mới nhất của mình, công bố ngày 10 tháng 12. Tuy nhiên, cơ quan này đã cập nhật",
+      "image": "https://bbi-strapi.s3.us-east-2.amazonaws.com/archived/biodieselmagazine/posts/web/2020/08/SoybeanField_15977898496687.jpg",
+      "link": "https://biomassmagazine.com/articles/usda-december-wasde-maintains-2026-27-forecast-for-soybean-oil-use-in-biofuel",
+      "source": "Biomass Magazine",
+      "category": "energy",
+      "published": "2026-12-11 06:47"
     },
     {
       "id": "ksszup",
@@ -387,17 +409,6 @@
       "published": "2026-12-10 09:03"
     },
     {
-      "id": "ap9to0",
-      "title": "Gold (XAUUSD), Silver, Platinum Forecast – Gold Gains Ground As Traders Prepare For Fed Decision",
-      "title_vi": "Dự báo giá vàng (XAUUSD), bạc, bạch kim – Vàng tăng giá khi giới đầu tư chuẩn bị đón chờ quyết định của Fed",
-      "summary_vi": "Giá bạc và bạch kim bật tăng mạnh bất chấp lo ngại về Fed theo đuổi chính sách diều hâu",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/gold-precious-metal-price-chart-03-3.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecast-gold-gains-ground-as-traders-prepare-for-fed-decision-1651045",
-      "source": "FXEmpire",
-      "category": "metal",
-      "published": "2026-12-10 09:00"
-    },
-    {
       "id": "t0wvwy",
       "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
       "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
@@ -539,17 +550,6 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-09 21:13"
-    },
-    {
-      "id": "nvova0",
-      "title": "India expects higher sugar output than industry forecast, government sources say",
-      "title_vi": "Nguồn tin chính phủ cho biết Ấn Độ dự kiến ​​sản lượng đường cao hơn dự báo của ngành",
-      "summary_vi": "Theo Mayank Bhardwaj và Rajendra Jadhav, Ấn Độ dự kiến ​​sản lượng đường năm nay sẽ vượt ước tính của ngành, nguồn tin chính phủ cho biết, mang lại sự trợ giúp cho nước tiêu thụ đường lớn nhất thế giới, mặc dù sản lượng dự kiến ​​vẫn không đủ tiêu thụ, dẫn đến nhập khẩu thêm. Các nhà máy…",
-      "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-      "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K0UG:0-india-expects-higher-sugar-output-than-industry-forecast-government-sources-say/",
-      "source": "TradingView",
-      "category": "soft",
-      "published": "2026-12-09 20:40"
     }
   ]
 }

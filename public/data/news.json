@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-12 02:01",
+  "updated_at": "2026-12-12 03:00",
   "items": [
+    {
+      "id": "8v26kl",
+      "title": "U.S. Oil Drilling Inches Up Just as Prices Crash",
+      "title_vi": "Hoạt động khoan dầu của Mỹ tăng lên đúng lúc giá giảm",
+      "summary_vi": "Các nhà bán lẻ nhiên liệu ở Anh đang phải đối mặt với yêu cầu giảm giá xăng và dầu diesel sau khi cơ quan giám sát cạnh tranh của nước này phát hiện ra rằng tỷ suất lợi nhuận đã tăng lên và một số trạm đang tính phí cho người lái xe đơn giản hơn đáng kể vì họ có thể. Thủ tướng John Healey nói với các nhà bán lẻ trên Frid",
+      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-12 02:30"
+    },
     {
       "id": "1co77ks",
       "title": "Inside the New Law Designed to Unlock America’s Energy Potential",
@@ -11,17 +22,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-12 02:00"
-    },
-    {
-      "id": "zobc5k",
-      "title": "U.S. Oil Rig Count Inches Up Just as Prices Crash",
-      "title_vi": "Số lượng giàn khoan dầu của Mỹ tăng lên đúng lúc giá giảm",
-      "summary_vi": "Theo dữ liệu mới mà Baker Hughes công bố hôm thứ Sáu, tổng số giàn khoan dầu khí đang hoạt động ở Mỹ đã tăng trong kỳ báo cáo mới nhất. Tổng số giàn khoan ở Mỹ hiện nay là 608, tăng 60 so với cùng thời điểm này năm ngoái. Số giàn khoan dầu đang hoạt động",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_erfem9uto3.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-12 01:14"
     },
     {
       "id": "44fipn",
@@ -200,6 +200,17 @@
       "published": "2026-12-11 16:56"
     },
     {
+      "id": "4d3d2h",
+      "title": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
+      "title_vi": "Các tuyến đường thay thế cho dầu khí Trung Đông do sự gián đoạn của Hormuz",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/04/alternative-routes-for-middle-east-oil-and-gas-due-to-hormuz-disruption/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-11 15:28"
+    },
+    {
       "id": "1lrkwix",
       "title": "US Natural Gas Supply Outlook Hinges on Three Key Shale Basins: Maguire",
       "title_vi": "Triển vọng cung cấp khí đốt tự nhiên của Hoa Kỳ phụ thuộc vào ba lưu vực đá phiến chính: Maguire",
@@ -308,6 +319,17 @@
       "source": "GoldSilver",
       "category": "metal",
       "published": "2026-12-11 06:19"
+    },
+    {
+      "id": "158z07d",
+      "title": "Corn sinks near 6-month low after USDA slashes exports",
+      "title_vi": "Ngô giảm gần mức thấp nhất 6 tháng sau khi USDA cắt giảm xuất khẩu",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.farmprogress.com/crops/corn-sinks-to-2-week-low-after-usda-slashes-exports",
+      "source": "Farm Progress",
+      "category": "agri",
+      "published": "2026-12-11 04:45"
     },
     {
       "id": "7gefvn",
@@ -528,28 +550,6 @@
       "source": "FXEmpire",
       "category": "energy",
       "published": "2026-12-10 13:05"
-    },
-    {
-      "id": "lwoyih",
-      "title": "Indonesian Tofu Makers Cancel Strike After Soybean Price Pledge",
-      "title_vi": "Các nhà sản xuất đậu phụ Indonesia hủy đình công sau khi cam kết giá đậu nành",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/indonesian-tofu-makers-cancel-strike-after-soybean-price-pledge",
-      "source": "Bloomberg",
-      "category": "agri",
-      "published": "2026-12-10 12:41"
-    },
-    {
-      "id": "1rm4eee",
-      "title": "Copper Declines as Fed Tightening Pressures Demand Outlook",
-      "title_vi": "Đồng giảm khi Fed thắt chặt áp lực lên triển vọng nhu cầu",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-10/copper-declines-as-fed-tightening-pressures-demand-outlook",
-      "source": "Bloomberg.com",
-      "category": "metal",
-      "published": "2026-12-10 11:21"
     }
   ]
 }

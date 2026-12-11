@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-12 04:00",
+  "updated_at": "2026-12-12 05:00",
   "items": [
+    {
+      "id": "1cipsqb",
+      "title": "Will America&#039;s New Permitting Law Actually Lower Your Power Bill?",
+      "title_vi": "Luật cấp phép mới của Mỹ có thực sự làm giảm hóa đơn tiền điện của bạn không?",
+      "summary_vi": "Hoa Kỳ vừa ban hành một đạo luật cải cách cấp phép lớn được thiết kế nhằm cắt giảm thủ tục hành chính và tăng tốc phát triển các dự án năng lượng trên khắp đất nước. Dự luật lưỡng đảng nhằm mục đích giải quyết các thủ tục quan liêu phức tạp và kéo dài có vấn đề, giảm chi phí và giảm bớt căng thẳng.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_6iukcyln8n.jpg",
+      "link": "https://oilprice.com/Energy/Energy-General/Will-Americas-New-Permitting-Law-Actually-Lower-Your-Power-Bill.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-12 05:00"
+    },
     {
       "id": "8v26kl",
       "title": "U.S. Oil Drilling Inches Up Just as Prices Crash",
@@ -112,17 +123,6 @@
       "published": "2026-12-11 22:36"
     },
     {
-      "id": "1ou73ab",
-      "title": "Nigeria Is Selling More Oil but Still Pumping Well Short of 2 Million Bpd",
-      "title_vi": "Nigeria đang bán nhiều dầu hơn nhưng vẫn sản xuất thiếu 2 triệu thùng/ngày",
-      "summary_vi": "Dữ liệu của Công ty Dầu khí Quốc gia Nigeria (NNPC) cho thấy Nigeria đã tăng doanh số bán dầu thô và khí ngưng tụ trong tháng 10, trong bối cảnh sản lượng về cơ bản không thay đổi so với tháng trước. Sản lượng dầu thô của Nigeria giảm nhẹ xuống 1,44 triệu thùng/ngày (bpd) trong tháng 10",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-11_fk1qzetyy3.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Is-Selling-More-Oil-but-Still-Pumping-Well-Short-of-2-Million-Bpd.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-11 22:30"
-    },
-    {
       "id": "4q2c2q",
       "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
       "title_vi": "Cơ sở dầu mỏ của Nga ở Ấn Độ đang gửi nhiên liệu về nước như thế nào",
@@ -154,6 +154,17 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-11 20:52"
+    },
+    {
+      "id": "1bue0f1",
+      "title": "Europe's Gas Prices Slide as LNG Imports Near Record Highs",
+      "title_vi": "Giá khí đốt châu Âu trượt dốc khi nhập khẩu LNG gần mức cao kỷ lục",
+      "summary_vi": "Giá khí đốt tự nhiên ở châu Âu đang giảm do nhập khẩu LNG tăng mạnh, bất chấp lượng tồn kho cực kỳ thấp và rủi ro nguồn cung mùa đông kéo dài.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-11_i4dcyl6vnq.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Slide-as-LNG-Imports-Near-Record-Highs.html",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "category": "energy",
+      "published": "2026-12-11 19:30"
     },
     {
       "id": "mora85",
@@ -539,17 +550,6 @@
       "source": "Czapp",
       "category": "soft",
       "published": "2026-12-10 16:00"
-    },
-    {
-      "id": "e9qcar",
-      "title": "Platinum Borrowing Costs Signal a Tighter Market Than Falling Prices Show",
-      "title_vi": "Chi phí vay bạch kim báo hiệu một thị trường thắt chặt hơn so với mức giá giảm",
-      "summary_vi": "Tỷ lệ cho thuê bạch kim trên 7% cho thấy kim loại ngay lập tức khan hiếm mặc dù giá trung bình đã giảm 42% kể từ tháng 1, với lượng tồn kho trên mặt đất thưa thớt và dự báo thâm hụt vào năm 2027.",
-      "image": "https://cdn.prod.website-files.com/64523461a75e4b406281bdba/6b1a4bef604af1190f2aecbf_Silver_Metal_under_1MB.jpg",
-      "link": "https://www.cruxinvestor.com/posts/platinum-borrowing-costs-signal-a-tighter-market-than-falling-prices-show",
-      "source": "Crux Investor",
-      "category": "metal",
-      "published": "2026-12-10 15:00"
     }
   ]
 }

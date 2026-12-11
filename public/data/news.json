@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-11 17:00",
+  "updated_at": "2026-12-11 18:00",
   "items": [
+    {
+      "id": "145mzde",
+      "title": "Goldman Sachs Sees Gulf Oil Exports Rising Despite Attacks",
+      "title_vi": "Goldman Sachs nhận thấy xuất khẩu dầu vùng Vịnh tăng bất chấp các cuộc tấn công",
+      "summary_vi": "Goldman Sachs cho biết, bất chấp các cuộc tấn công tăng cường nhằm vào các tàu chở dầu trong và gần eo biển Hormuz, xuất khẩu dầu thô từ Vịnh Ba Tư dự kiến ​​sẽ tăng trong tháng 12 so với tháng 11 do các chủ tàu chở dầu và các nhà xuất khẩu vùng Vịnh tiếp tục thích ứng với các mối đe dọa. “Kể từ khi sta",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-11_zx4tmfoasn.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Rising-Despite-Attacks.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-11 17:30"
+    },
     {
       "id": "28dr8r",
       "title": "Data Center Boom Could Triple Texas Electricity Demand by 2032",
@@ -11,6 +22,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-11 16:15"
+    },
+    {
+      "id": "1lrkwix",
+      "title": "US Natural Gas Supply Outlook Hinges on Three Key Shale Basins: Maguire",
+      "title_vi": "Triển vọng cung cấp khí đốt tự nhiên của Hoa Kỳ phụ thuộc vào ba lưu vực đá phiến chính: Maguire",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/04/us-natural-gas-supply-outlook-hinges-on-three-key-shale-basins-maguire/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-11 15:28"
     },
     {
       "id": "1hi2y3s",
@@ -165,17 +187,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-11 05:00"
-    },
-    {
-      "id": "e9hj3f",
-      "title": "Higher Costs Could Derail The Next U.S. LNG Expansion Wave",
-      "title_vi": "Chi phí cao hơn có thể làm chệch hướng làn sóng mở rộng LNG tiếp theo của Hoa Kỳ",
-      "summary_vi": "Người đề xuất một trong những cơ sở LNG mới nhất của Mỹ cảnh báo, việc mở rộng công suất xuất khẩu LNG của Hoa Kỳ có thể gặp khó khăn trong trung hạn do chi phí phát triển cao hơn và hạn chế về địa điểm. Làn sóng mở rộng công suất LNG hiện nay của Mỹ đang thúc đẩy đáng kể nguồn cung toàn cầu",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-10_jlivgdkwyc.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Higher-Costs-Could-Derail-The-Next-US-LNG-Expansion-Wave.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-11 04:00"
     },
     {
       "id": "7gefvn",
@@ -539,17 +550,6 @@
       "source": "Kitco",
       "category": "macro",
       "published": "2026-12-09 23:57"
-    },
-    {
-      "id": "1mn646u",
-      "title": "Natural Gas Higher Even With Weaker Fundamentals",
-      "title_vi": "Khí tự nhiên cao hơn ngay cả với các yếu tố cơ bản yếu hơn",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclFZanl6Y3hKTmhMWUxJZThSakVUV3VfV1pRZExxTzVTYWd5cVg2bXFPNF9BTzFLblZ4bzMxUHVDY0tzY00tU1FaR0Q5U2tuV1laV3J4Tng5TTl3WmtNYVlWTWVTX3ZMQmtnQnhuYzktRFZsWG1KanhqZ0h4d3lMSWhQM29aUml3cVc5Yk8tWVZiMWxNTUhVQlIzeFJhRGltNFJDMTNQZzQ?oc=5",
-      "source": "WSJ",
-      "category": "energy",
-      "published": "2026-12-09 22:18"
     }
   ]
 }

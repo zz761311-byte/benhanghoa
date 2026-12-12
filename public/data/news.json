@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 10:00",
+  "updated_at": "2026-12-12 11:00",
   "items": [
     {
       "id": "17kfri3",
@@ -22,6 +22,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-12 05:00"
+    },
+    {
+      "id": "tel9n5",
+      "title": "Consolidated oil market breaks out on possible peace",
+      "title_vi": "Thị trường dầu hợp nhất bùng nổ vì hòa bình có thể xảy ra",
+      "summary_vi": "Thủ tướng Israel mới đắc cử Gadi Eisenkot được coi là ít diều hâu hơn người tiền nhiệm, điều này mang lại cho thị trường dầu mỏ sự lạc quan về việc chấm dứt chiến tranh ở Iran.",
+      "image": "https://img.ogj.com/files/base/ebm/ogj/image/website/logos/1752245958870-ogj_horizontalcolor_reg2.png?auto=format,compress&fit=fill&fill=solid&fill-color=&w=1200&h=627",
+      "link": "https://www.ogj.com/general-interest/economics-markets/article/55424766/consolidated-oil-market-breaks-out-on-possible-peace",
+      "source": "Oil & Gas Journal",
+      "category": "energy",
+      "published": "2026-12-12 04:54"
     },
     {
       "id": "1tgm13p",
@@ -539,17 +550,6 @@
       "source": "StoneX",
       "category": "metal",
       "published": "2026-12-10 19:25"
-    },
-    {
-      "id": "d8kcbe",
-      "title": "Smucker’s CEO Says Coffee Prices Should Ease, With a Lag. 7 Ways to Pay Less Now",
-      "title_vi": "Giám đốc điều hành của Smucker cho biết giá cà phê sẽ giảm nhưng có độ trễ. 7 cách để trả ít hơn bây giờ",
-      "summary_vi": "Việc tích trữ cà phê ngay bây giờ thực sự có thể khiến bạn phải trả giá. Đây là những gì cần làm thay thế.",
-      "image": "https://www.moneytalksnews.com/workers/images/width=1920,height=1280,fit=crop,gravity=auto/wp-content/uploads/2024/07/14165558/shutterstock_2080527715-scaled.jpg?s=31e386ed52290b45842ecdd9f78de717e037c84fcc633f625cb44c61a9bc7d49",
-      "link": "https://www.moneytalksnews.com/smuckers-ceo-says-coffee-prices-should-ease-with-a-lag-ways-to-pay-less-now/",
-      "source": "Money Talks News",
-      "category": "soft",
-      "published": "2026-12-10 18:30"
     }
   ]
 }

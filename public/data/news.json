@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 06:00",
+  "updated_at": "2026-12-12 07:00",
   "items": [
     {
       "id": "17kfri3",
@@ -209,6 +209,17 @@
       "source": "FOREX.com",
       "category": "metal",
       "published": "2026-12-11 18:44"
+    },
+    {
+      "id": "l7bhnf",
+      "title": "Navy officer takes charge of Middle East supply operations",
+      "title_vi": "Sĩ quan hải quân phụ trách các hoạt động tiếp tế ở Trung Đông",
+      "summary_vi": "Đại úy Johnny Mincey đảm nhận quyền chỉ huy đơn vị Hải quân chịu trách nhiệm cung cấp nhiên liệu, vật tư và thiết bị trên khắp Trung Đông.",
+      "image": "https://www.stripes.com/incoming/a4as5s-141226commandchangephoto01.jpg/alternates/LANDSCAPE_480/141226COMMANDCHANGEphoto01.jpg",
+      "link": "https://www.stripes.com/branches/navy/2026-12-11/middle-east-5th-fleet-navy-taylor-mincey-23729475.html",
+      "source": "Stars and Stripes",
+      "category": "energy",
+      "published": "2026-12-11 17:31"
     },
     {
       "id": "110vuwb",
@@ -539,17 +550,6 @@
       "source": "Reuters",
       "category": "energy",
       "published": "2026-12-10 16:57"
-    },
-    {
-      "id": "1jvh92",
-      "title": "India’s Crop Cut Widens Deficit, but Sugar More Balanced in 2027/28",
-      "title_vi": "Cắt giảm cây trồng của Ấn Độ làm tăng thâm hụt nhưng lượng đường cân bằng hơn trong niên vụ 2027/28",
-      "summary_vi": "Cắt giảm cây trồng của Ấn Độ làm tăng thâm hụt nhưng lượng đường cân bằng hơn trong niên vụ 2027/28",
-      "image": "https://www.czapp.com/wp-content/uploads/2026/12/ee034225-5cc5-468a-8baa-ba404392bffd.jpg",
-      "link": "https://www.czapp.com/analyst-insights/indias-crop-cut-widens-deficit-but-sugar-more-balanced-in-2027-28/",
-      "source": "Czapp",
-      "category": "soft",
-      "published": "2026-12-10 16:00"
     }
   ]
 }

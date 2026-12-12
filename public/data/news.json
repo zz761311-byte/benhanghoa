@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 09:00",
+  "updated_at": "2026-12-12 10:00",
   "items": [
     {
       "id": "17kfri3",
@@ -132,6 +132,17 @@
       "source": "Yahoo Finance",
       "category": "energy",
       "published": "2026-12-11 22:36"
+    },
+    {
+      "id": "1t9b253",
+      "title": "Best Keurig deal: Save $20 on Keurig K-Mini Mate Plus",
+      "title_vi": "Ưu đãi Keurig tốt nhất: Tiết kiệm $ 20 khi mua Keurig K-Mini Mate Plus",
+      "summary_vi": "Các màu đen mờ, đá ấm và phong lan dại đều đang được giảm giá ngay bây giờ và sẽ đến tay bạn trước Giáng sinh.",
+      "image": "https://helios-i.mashable.com/imagery/articles/06Uni6Yr8GLsPg5ygpAS6xK/hero-image.fill.size_1200x675.v1796990222.jpg",
+      "link": "https://mashable.com/life/dec-11-keurig-k-mini-mate-plus-coffee-maker-deal",
+      "source": "Mashable",
+      "category": "soft",
+      "published": "2026-12-11 22:30"
     },
     {
       "id": "4q2c2q",
@@ -539,17 +550,6 @@
       "source": "Money Talks News",
       "category": "soft",
       "published": "2026-12-10 18:30"
-    },
-    {
-      "id": "qw25d",
-      "title": "COMMENTARY: Iran war risks fracturing Saudi-Russia oil pact",
-      "title_vi": "BÌNH LUẬN: Chiến tranh Iran có nguy cơ phá vỡ hiệp ước dầu mỏ Saudi-Nga",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/commentary/reuters-open-interest/iran-war-risks-fracturing-saudi-russia-oil-pact-2026-12-10/",
-      "source": "Reuters",
-      "category": "energy",
-      "published": "2026-12-10 18:02"
     }
   ]
 }

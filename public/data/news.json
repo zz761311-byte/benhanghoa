@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 04:01",
+  "updated_at": "2026-12-13 05:00",
   "items": [
     {
       "id": "u0c3hz",
@@ -11,6 +11,17 @@
       "source": "OilPrice",
       "category": "metal",
       "published": "2026-12-13 03:00"
+    },
+    {
+      "id": "u4hx9g",
+      "title": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure",
+      "title_vi": "Thỏa thuận thương mại Mỹ-Mexico tại G20 khó có thể xảy ra khi Washington tăng áp lực thuế quan",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/business/autos-transportation/us-calls-mexicos-manufacturing-practices-unreasonable-actionable-under-trade-2026-12-12/",
+      "source": "Reuters",
+      "category": "macro",
+      "published": "2026-12-13 02:43"
     },
     {
       "id": "v9vw5e",
@@ -539,17 +550,6 @@
       "source": "Oklahoma Farm Report",
       "category": "agri",
       "published": "2026-12-10 23:38"
-    },
-    {
-      "id": "1v4gdaj",
-      "title": "American copper project updates tackle supply chain, AI demands",
-      "title_vi": "Cập nhật dự án đồng của Mỹ giải quyết chuỗi cung ứng, nhu cầu AI",
-      "summary_vi": "Hudbay Minerals khởi công Copper World, nhằm mục đích tăng cường nguồn cung đồng ở Mỹ với sản lượng dự kiến ​​đáng kể.",
-      "image": "https://www.fastmarkets.com/uploads/2024/10/MM_BaseMetals_CopperMine_Getty-1796568852_Med-1024x683.jpg",
-      "link": "https://www.fastmarkets.com/insights/american-copper-project-updates-tackle-supply-chain-ai-demands/",
-      "source": "Fastmarkets",
-      "category": "metal",
-      "published": "2026-12-10 22:37"
     }
   ]
 }

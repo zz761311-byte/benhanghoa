@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 17:00",
+  "updated_at": "2026-12-12 18:00",
   "items": [
     {
       "id": "17kfri3",
@@ -33,6 +33,17 @@
       "source": "Oil & Gas Journal",
       "category": "energy",
       "published": "2026-12-12 04:54"
+    },
+    {
+      "id": "qjt3bg",
+      "title": "Corn and wheat futures tumble as falling oil prices pressure grain markets",
+      "title_vi": "Giá ngô và lúa mì giảm do giá dầu giảm gây áp lực lên thị trường ngũ cốc",
+      "summary_vi": "Giá ngô và lúa mì kỳ hạn kết thúc tuần giảm mạnh do dầu thô suy yếu và doanh số xuất khẩu ngũ cốc chậm lại, trong khi bông tăng do nhu cầu của Trung Quốc mạnh hơn.",
+      "image": "https://www.agrolatam.com/files/image/85/85408/6b1c6957047d2_600_315!.jpg?s=9a4b948fbde06cf941151a392b0dd495&d=1797024270",
+      "link": "https://www.agrolatam.com/usa/news/corn-and-wheat-futures-tumble-as-falling-oil-prices-pressure-grain-markets/",
+      "source": "AgroLatam",
+      "category": "agri",
+      "published": "2026-12-12 04:26"
     },
     {
       "id": "1tgm13p",
@@ -539,17 +550,6 @@
       "source": "FXEmpire",
       "category": "energy",
       "published": "2026-12-10 20:40"
-    },
-    {
-      "id": "10n0mqs",
-      "title": "Study links genetically higher blood sugar in pregnancy to larger placentas and increased preeclampsia risk",
-      "title_vi": "Nghiên cứu liên kết lượng đường trong máu cao hơn về mặt di truyền trong thai kỳ với nhau thai lớn hơn và tăng nguy cơ tiền sản giật",
-      "summary_vi": "Một nghiên cứu của Đại học Exeter sử dụng dữ liệu di truyền từ hơn 750.000 ca mang thai cho thấy lượng đường trong máu cao hơn có thể làm nhau thai to ra và tăng nguy cơ tiền sản giật.",
-      "image": "https://d.medicaldaily.com/en/full/489655/pregnant-woman-receiving-prenatal-ultrasound.jpg",
-      "link": "https://www.medicaldaily.com/higher-blood-sugar-pregnancy-placenta-preeclampsia-study-482241",
-      "source": "Medical Daily",
-      "category": "soft",
-      "published": "2026-12-10 20:36"
     }
   ]
 }

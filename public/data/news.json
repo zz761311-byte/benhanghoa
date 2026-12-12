@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 20:00",
+  "updated_at": "2026-12-12 21:00",
   "items": [
     {
       "id": "17kfri3",
@@ -343,6 +343,17 @@
       "published": "2026-12-11 11:33"
     },
     {
+      "id": "3uad0a",
+      "title": "CONNECT WITH MARKET-MAKING FIRMS FOR GRAINS AND OILSEED PRODUCTS",
+      "title_vi": "KẾT NỐI VỚI CÁC DOANH NGHIỆP THỊ TRƯỜNG VẬT LIỆU VÀ SẢN PHẨM HẠT DẦU",
+      "summary_vi": "Giao dịch hoặc phòng ngừa rủi ro với nhiều hợp đồng tương lai và quyền chọn hàng hóa nông nghiệp của CME Group, bao gồm ngũ cốc và hạt có dầu, vật nuôi, sữa và lâm sản.",
+      "image": "https://www.cmegroup.com/content/dam/cmegroup/markets/agriculture/images/grain-oilseed-pgp-leadspace.jpg",
+      "link": "https://www.cmegroup.com/markets/agriculture/grain-and-oilseed",
+      "source": "CME Group",
+      "category": "agri",
+      "published": "2026-12-11 10:55"
+    },
+    {
       "id": "14l1b49",
       "title": "Natural Gas Price Forecast — NGF27 ($3.490) $3.66 Upside Target on 21 Bcf/d LNG",
       "title_vi": "Dự báo giá khí đốt tự nhiên - NGF27 ($3,490) $3,66 Mục tiêu tăng giá trên 21 Bcf/d LNG",
@@ -539,17 +550,6 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-10 20:55"
-    },
-    {
-      "id": "ab6rq8",
-      "title": "Silver Price Forecast: A Break Below $44 Could Fuel More Selling",
-      "title_vi": "Dự báo giá bạc: Việc phá vỡ dưới 44 USD có thể thúc đẩy lực bán nhiều hơn",
-      "summary_vi": "Bạc phải đối mặt với rủi ro giảm giá khi các vị thế bán khống đầu cơ ngày càng tăng và áp lực chính sách tiền tệ có nguy cơ gây ra lực bán kéo dài dưới 44 USD.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/silver-precious-metal-price-chart-04.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/silver-price-forecast-a-break-below-44-could-fuel-more-selling-1651254",
-      "source": "FXEmpire",
-      "category": "energy",
-      "published": "2026-12-10 20:40"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 20:01",
+  "updated_at": "2026-12-13 21:00",
   "items": [
     {
       "id": "1pi5g34",
@@ -343,6 +343,28 @@
       "published": "2026-12-11 15:18"
     },
     {
+      "id": "my7osy",
+      "title": "Should we be losing sleep over sluggish corn exports?",
+      "title_vi": "Chúng ta có nên mất ngủ vì xuất khẩu ngô trì trệ?",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+      "source": "Farm Progress",
+      "category": "agri",
+      "published": "2026-12-11 15:00"
+    },
+    {
+      "id": "1rmhr0i",
+      "title": "Live Platinum Price in Brazilian Real (BRL)",
+      "title_vi": "Giá bạch kim trực tiếp bằng Real Brazil (BRL)",
+      "summary_vi": "Giá bạch kim trực tiếp bằng đồng real Brazil (BRL), 24/5. Theo dõi giá bạch kim trên troy ounce, gam và kg trên các thị trường kim loại quý lớn trên thế giới.",
+      "image": "https://goldbroker.com/assets/og/og-image-en.png",
+      "link": "https://goldbroker.com/charts/platinum-price/brl",
+      "source": "GoldBroker",
+      "category": "metal",
+      "published": "2026-12-11 15:00"
+    },
+    {
       "id": "opa1pb",
       "title": "November 2026 — Monthly analysis of Russian fossil fuel exports and sanctions",
       "title_vi": "Tháng 11 năm 2026 — Phân tích hàng tháng về hoạt động xuất khẩu nhiên liệu hóa thạch của Nga và các biện pháp trừng phạt",
@@ -528,28 +550,6 @@
       "source": "Agri-Pulse Communications, Inc.",
       "category": "agri",
       "published": "2026-12-11 01:58"
-    },
-    {
-      "id": "gtzffn",
-      "title": "WASDE: Corn suffers from ‘lackluster’ exports, while soybeans thrive",
-      "title_vi": "WASDE: Ngô chịu áp lực từ xuất khẩu ‘kém sắc’, trong khi đậu tương khởi sắc",
-      "summary_vi": "Thứ Năm, USDA đã công bố báo cáo Ước tính Cung cầu Nông sản Thế giới (WASDE) mới nhất, cho thấy xuất khẩu đậu tương tăng 20 triệu bushel nhưng ngô lại chịu thiệt hại, “đúng như lo ngại, do mức cầu ảm đạm",
-      "image": "https://www.michiganfarmnews.com/sites/default/files/styles/default_share_image/public/2026-12/4-wasde-grain-freighter-getty-web.jpg?h=4362216e&itok=2su3r7_3",
-      "link": "https://www.michiganfarmnews.com/about/news-media/corn-suffers-lackluster-exports-while-soybeans-thrive",
-      "source": "Michigan Farm News",
-      "category": "agri",
-      "published": "2026-12-11 01:17"
-    },
-    {
-      "id": "16axxd8",
-      "title": "Tight global supplies support cotton, rice and sugar prices in 2027",
-      "title_vi": "Nguồn cung toàn cầu thắt chặt hỗ trợ giá bông, gạo và đường vào năm 2027",
-      "summary_vi": "Nguồn cung khan hiếm hỗ trợ giá bông, gạo và đường vào năm 2027, trong khi diện tích, nhu cầu và thời tiết định hình triển vọng.",
-      "image": "https://images.contentstack.io/v3/assets/bltea445f1b4314cae7/blt3d6ce3ae7cf727b4/6b0768bf60c81c26173f7e44/YearAhead2027Headers_cottonricesugar.jpg",
-      "link": "https://www.cobank.com/knowledge-exchange/tight-global-supplies-support-cotton-rice-and-sugar-prices-in-2027",
-      "source": "CoBank",
-      "category": "soft",
-      "published": "2026-12-11 01:06"
     }
   ]
 }

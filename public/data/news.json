@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 05:01",
+  "updated_at": "2026-12-14 06:00",
   "items": [
     {
       "id": "yfm791",
@@ -354,6 +354,17 @@
       "published": "2026-12-11 15:18"
     },
     {
+      "id": "1rmhcdr",
+      "title": "Live Platinum Price in West African CFA Franc (XOF)",
+      "title_vi": "Giá bạch kim trực tiếp bằng Franc CFA Tây Phi (XOF)",
+      "summary_vi": "Giá bạch kim trực tiếp bằng franc CFA Tây Phi (XOF), 24/5. Theo dõi giá bạch kim trên troy ounce, gram và kg trên các thị trường kim loại quý lớn trên thế giới.",
+      "image": "https://goldbroker.com/assets/og/og-image-en.png",
+      "link": "https://goldbroker.com/charts/platinum-price/xof",
+      "source": "GoldBroker",
+      "category": "metal",
+      "published": "2026-12-11 15:00"
+    },
+    {
       "id": "1rmhlmk",
       "title": "Live Platinum Price in Macedonian Denar (MKD)",
       "title_vi": "Giá bạch kim trực tiếp theo Denar Macedonia (MKD)",
@@ -539,17 +550,6 @@
       "source": "S&P Global",
       "category": "macro",
       "published": "2026-12-11 04:32"
-    },
-    {
-      "id": "7gefvn",
-      "title": "The ‘Precious’ Metals That Trade More Like Factory Stocks Than Safe Havens",
-      "title_vi": "Những kim loại 'quý' được giao dịch giống như cổ phiếu của nhà máy hơn là nơi trú ẩn an toàn",
-      "summary_vi": "Bốn kim loại có cùng nhãn hiệu \"quý\", tuy nhiên năm nay chúng không có hành vi giống nhau. Khi cổ phiếu hoảng loạn, thứ mà bạn có thể tin tưởng làm tấm đệm đã không mang lại hiệu quả và những người về hưu đang có thu nhập có thể phải trả giá.",
-      "image": "https://247wallst.com/wp-content/uploads/2022/10/imageForEntry2-sJE.jpg",
-      "link": "https://247wallst.com/personal-finance/2026/12/10/the-precious-metals-that-trade-more-like-factory-stocks-than-safe-havens/",
-      "source": "24/7 Wall St.",
-      "category": "metal",
-      "published": "2026-12-11 03:13"
     }
   ]
 }

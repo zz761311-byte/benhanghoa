@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 00:00",
+  "updated_at": "2026-12-14 01:00",
   "items": [
     {
       "id": "162z4a5",
@@ -66,6 +66,17 @@
       "source": "OilPrice",
       "category": "macro",
       "published": "2026-12-12 23:00"
+    },
+    {
+      "id": "nqgees",
+      "title": "US gasoline tumbles to lowest price since March on geopolitical selloff",
+      "title_vi": "Xăng của Mỹ giảm xuống mức giá thấp nhất kể từ tháng 3 do bán tháo địa chính trị",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/121126-us-gasoline-tumbles-to-lowest-price-since-march-on-geopolitical-selloff",
+      "source": "S&P Global",
+      "category": "energy",
+      "published": "2026-12-12 17:57"
     },
     {
       "id": "17kfri3",
@@ -539,17 +550,6 @@
       "source": "WSJ",
       "category": "energy",
       "published": "2026-12-11 03:07"
-    },
-    {
-      "id": "1rn29al",
-      "title": "Silver Price Forecast: Bearish engulfing pattern threatens $40.00 support",
-      "title_vi": "Dự báo giá bạc: Mô hình nhấn chìm giảm giá đe dọa hỗ trợ $ 40,00",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.fxstreet.com/news/silver-price-forecast-bearish-engulfing-threatens-4000-support-202612102000",
-      "source": "FXStreet",
-      "category": "metal",
-      "published": "2026-12-11 03:00"
     }
   ]
 }

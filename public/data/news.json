@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 14:01",
+  "updated_at": "2026-12-13 15:00",
   "items": [
     {
       "id": "1pi5g34",
@@ -354,6 +354,17 @@
       "published": "2026-12-11 14:00"
     },
     {
+      "id": "15uuqdi",
+      "title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News",
+      "title_vi": "Ukraine dùng hơn 1.000 máy bay không người lái tấn công Nga, tấn công kho dầu ở St. Petersburg - ABC News",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://abcnews.com/International/ukraine-targets-russia-1000-drones-striking-oil-terminal/story?id",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "category": "energy",
+      "published": "2026-12-11 13:31"
+    },
+    {
       "id": "l9la79",
       "title": "Spot gold slips to $3,650 on Fed rate expectations",
       "title_vi": "Vàng giao ngay giảm xuống 3.650 USD do kỳ vọng về lãi suất của Fed",
@@ -539,17 +550,6 @@
       "source": "CoBank",
       "category": "soft",
       "published": "2026-12-11 01:06"
-    },
-    {
-      "id": "m933q3",
-      "title": "USDA Lowers Corn Exports, Raises Cotton Prices in December Outlook - RFD-TV",
-      "title_vi": "USDA giảm xuất khẩu ngô, tăng giá bông trong tháng 12 - RFD-TV",
-      "summary_vi": "Báo cáo WASDE tháng 12 của USDA cắt giảm 100 triệu giạ dự báo xuất khẩu ngô của Mỹ giai đoạn 2026-2027 và tăng tồn kho cuối kỳ, trong khi xuất khẩu đậu tương tăng và sản lượng bông giảm.",
-      "image": "https://rfdtv.brightspotgocdn.com/dims4/default/38d3348/2147483647/strip/true/crop/1920x1078+0+1/resize/730x410!/quality/90/?url=https%3A%2F%2Fbrightspot-go-k1-rfdtv.s3.us-east-1.amazonaws.com%2Fbrightspot%2F12%2Feb%2Fe60254074536a46c159651fe6aa0%2Fbg-1.png",
-      "link": "https://www.rfdtv.com/usda-lowers-corn-exports-raises-cotton-prices-in-december-outlook",
-      "source": "RFD-TV",
-      "category": "soft",
-      "published": "2026-12-11 00:59"
     }
   ]
 }

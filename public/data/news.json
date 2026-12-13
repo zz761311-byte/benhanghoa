@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 01:00",
+  "updated_at": "2026-12-14 02:01",
   "items": [
     {
       "id": "162z4a5",
@@ -354,6 +354,17 @@
       "published": "2026-12-11 15:18"
     },
     {
+      "id": "1rmhlmk",
+      "title": "Live Platinum Price in Macedonian Denar (MKD)",
+      "title_vi": "Giá bạch kim trực tiếp theo Denar Macedonia (MKD)",
+      "summary_vi": "Giá bạch kim trực tiếp ở Macedonian denari (MKD), 24/5. Theo dõi giá bạch kim trên troy ounce, gram và kg trên các thị trường kim loại quý lớn trên thế giới.",
+      "image": "https://goldbroker.com/assets/og/og-image-en.png",
+      "link": "https://goldbroker.com/charts/platinum-price/mkd",
+      "source": "GoldBroker",
+      "category": "metal",
+      "published": "2026-12-11 15:00"
+    },
+    {
       "id": "1t2ifd3",
       "title": "Live Palladium Price in Norwegian Krone (NOK)",
       "title_vi": "Giá Palladium trực tiếp tính theo Krone Na Uy (NOK)",
@@ -539,17 +550,6 @@
       "source": "24/7 Wall St.",
       "category": "metal",
       "published": "2026-12-11 03:13"
-    },
-    {
-      "id": "mwzn1k",
-      "title": "Crude Oil Prices Expected to Ease in 2027",
-      "title_vi": "Giá dầu thô dự kiến ​​​​sẽ giảm vào năm 2027",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWtzUWdMdG11aF92SGNjT0FTUlVjQWlNTXlHV1J1VlFlaUU5NERkbjdESkI2Y1o5MUd3cm04WGMwQ1lFaGEzR2F0NkF0NmtMQThVcnd2RVdLeGlYVHI4STRhS1hkemQ4VkZFeVM2OGdiWTdMSnJwbXJ3VWl0VlROWDc5M1pzR3p1eGVkcWV5Q1JfVnlfMnVfX3pjRTBxT3R3N1RXOTd1Q210V3hsTmRZVFdNeXFBckRLVEV2bXB5bmR2c2F1SUxSUXdn?oc=5",
-      "source": "WSJ",
-      "category": "energy",
-      "published": "2026-12-11 03:07"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 21:00",
+  "updated_at": "2026-12-13 22:00",
   "items": [
     {
       "id": "1pi5g34",
@@ -343,6 +343,17 @@
       "published": "2026-12-11 15:18"
     },
     {
+      "id": "1t2iiy6",
+      "title": "Live Palladium Price in Japanese Yen (JPY)",
+      "title_vi": "Giá Palladium trực tiếp bằng Yên Nhật (JPY)",
+      "summary_vi": "Giá palladium trực tiếp bằng Yên Nhật (JPY), 24/5. Theo dõi giá palladium trên troy ounce, gram và kilogam trên các thị trường kim loại quý lớn trên thế giới.",
+      "image": "https://goldbroker.com/assets/og/og-image-en.png",
+      "link": "https://goldbroker.com/charts/palladium-price/jpy",
+      "source": "GoldBroker",
+      "category": "metal",
+      "published": "2026-12-11 15:00"
+    },
+    {
       "id": "my7osy",
       "title": "Should we be losing sleep over sluggish corn exports?",
       "title_vi": "Chúng ta có nên mất ngủ vì xuất khẩu ngô trì trệ?",
@@ -539,17 +550,6 @@
       "source": "Kitco",
       "category": "metal",
       "published": "2026-12-11 02:45"
-    },
-    {
-      "id": "i9qujr",
-      "title": "USDA cuts corn export forecast, raises soybean export outlook - Agri-Pulse Communications, Inc.",
-      "title_vi": "USDA cắt giảm dự báo xuất khẩu ngô, tăng triển vọng xuất khẩu đậu tương - Agri-Pulse Communications, Inc.",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.agri-pulse.com/articles/25647-usda-cuts-corn-export-forecast-raises-soybean-export-outlook",
-      "source": "Agri-Pulse Communications, Inc.",
-      "category": "agri",
-      "published": "2026-12-11 01:58"
     }
   ]
 }

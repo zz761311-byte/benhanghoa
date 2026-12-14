@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-15 04:01",
+  "updated_at": "2026-12-15 05:00",
   "items": [
+    {
+      "id": "145kpma",
+      "title": "5 Energy Stocks to Watch as Holiday Trading Thins and Gulf Risks Linger",
+      "title_vi": "5 cổ phiếu năng lượng cần theo dõi khi giao dịch ngày lễ giảm dần và rủi ro vùng Vịnh kéo dài",
+      "summary_vi": "Quỹ giao dịch trao đổi chính của ngành năng lượng đã giảm 4,8% vào thứ Sáu, khi Brent ổn định ở mức 84,77 USD/thùng, mức đóng cửa thấp nhất kể từ tháng 8. Các nhà giao dịch đang đặt cược rằng việc Benjamin Netanyahu bị lật đổ khỏi vị trí thủ tướng Israel và một cuộc bỏ phiếu của Hạ viện nhằm hạn chế hành động quân sự của Hoa Kỳ",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_yux8sjzvig.jpg",
+      "link": "https://oilprice.com/Energy/Energy-General/5-Energy-Stocks-to-Watch-as-Holiday-Trading-Thins-and-Gulf-Risks-Linger.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-15 05:00"
+    },
     {
       "id": "6srz4q",
       "title": "Who Owns Serica, the £2.8 Billon Buyer of BP’s North Sea Business?",
@@ -121,17 +132,6 @@
       "source": "Reuters",
       "category": "metal",
       "published": "2026-12-14 23:49"
-    },
-    {
-      "id": "1kase75",
-      "title": "UK Says Russia Targeted Its Energy Sector in Cyber Attack in June",
-      "title_vi": "Vương quốc Anh cho biết Nga đã nhắm mục tiêu vào ngành năng lượng của mình trong cuộc tấn công mạng vào tháng 6",
-      "summary_vi": "Vương quốc Anh hôm thứ Hai đã trừng phạt Trung tâm 16 của Cơ quan An ninh Liên bang (FSB) của Nga vì Anh nói rằng chương này “gần như chắc chắn đứng đằng sau một cuộc tấn công mạng nhằm vào ngành năng lượng của Anh vào tháng 6, vụ tấn công đầu tiên thuộc loại này được nhà nước Nga biết đến nhằm vào Vương quốc Anh”. U",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-14_lecbjim73v.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/UK-Says-Russia-Targeted-Its-Energy-Sector-in-Cyber-Attack-in-June.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-14 23:30"
     },
     {
       "id": "10twhc8",
@@ -519,6 +519,17 @@
       "published": "2026-12-11 21:49"
     },
     {
+      "id": "1bhnj28",
+      "title": "Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes",
+      "title_vi": "Sản lượng dầu của Nga sụt giảm do sản lượng lọc dầu đạt mức thấp thời hậu Xô Viết do đình công ở Ukraine",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/business/energy/russias-oil-output-plunges-almost-9-november-ukrainian-strikes-iea-says-2026-12-11/",
+      "source": "Reuters",
+      "category": "energy",
+      "published": "2026-12-11 21:36"
+    },
+    {
       "id": "10vxqs9",
       "title": "Weekly Coffee News: Indies Fueling San Francisco Boom + A Coffee Festival Expands",
       "title_vi": "Tin tức cà phê hàng tuần: Ấn Độ thúc đẩy sự bùng nổ ở San Francisco + Lễ hội cà phê mở rộng",
@@ -539,17 +550,6 @@
       "source": "FXEmpire",
       "category": "energy",
       "published": "2026-12-11 20:20"
-    },
-    {
-      "id": "1bue0f1",
-      "title": "Europe's Gas Prices Slide as LNG Imports Near Record Highs",
-      "title_vi": "Giá khí đốt châu Âu trượt dốc khi nhập khẩu LNG gần mức cao kỷ lục",
-      "summary_vi": "Giá khí đốt tự nhiên ở châu Âu đang giảm do nhập khẩu LNG tăng mạnh, bất chấp lượng tồn kho cực kỳ thấp và rủi ro nguồn cung mùa đông kéo dài.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-11_i4dcyl6vnq.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Slide-as-LNG-Imports-Near-Record-Highs.html",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "category": "energy",
-      "published": "2026-12-11 19:30"
     }
   ]
 }

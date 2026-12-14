@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 07:00",
+  "updated_at": "2026-12-14 08:00",
   "items": [
     {
       "id": "1y3mnqw",
@@ -121,6 +121,17 @@
       "source": "Oil & Gas Journal",
       "category": "energy",
       "published": "2026-12-12 04:54"
+    },
+    {
+      "id": "3nlhr7",
+      "title": "Henry Hub Natural Gas Futures",
+      "title_vi": "Hợp đồng tương lai khí thiên nhiên Henry Hub",
+      "summary_vi": "Tìm thông tin về Tổng quan về khí đốt tự nhiên Henry Hub do CME Group cung cấp. Xem tổng quan",
+      "image": "https://www.cmegroup.com/content/dam/cmegroup/images/og-cme-group.jpg",
+      "link": "https://www.cmegroup.com/markets/energy/natural-gas/natural-gas",
+      "source": "CME Group",
+      "category": "energy",
+      "published": "2026-12-12 04:44"
     },
     {
       "id": "qjt3bg",
@@ -539,17 +550,6 @@
       "source": "GoldSilver",
       "category": "metal",
       "published": "2026-12-11 06:19"
-    },
-    {
-      "id": "158z07d",
-      "title": "Corn sinks near 6-month low after USDA slashes exports",
-      "title_vi": "Ngô giảm gần mức thấp nhất 6 tháng sau khi USDA cắt giảm xuất khẩu",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.farmprogress.com/crops/corn-sinks-to-2-week-low-after-usda-slashes-exports",
-      "source": "Farm Progress",
-      "category": "agri",
-      "published": "2026-12-11 04:45"
     }
   ]
 }

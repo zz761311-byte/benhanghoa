@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-14 06:00",
+  "updated_at": "2026-12-14 07:00",
   "items": [
+    {
+      "id": "1y3mnqw",
+      "title": "Europe’s Energy Crisis Forces a Return to Fossil Fuels",
+      "title_vi": "Khủng hoảng năng lượng ở châu Âu buộc phải quay trở lại sử dụng nhiên liệu hóa thạch",
+      "summary_vi": "Liên minh châu Âu chỉ còn chưa đầy ba tuần để tiếp cận khí đốt của Nga trước khi lệnh cấm mua bán của nước này có hiệu lực vào ngày 1 tháng 1. Đức đang đốt than và dầu nhiên liệu vì không có đủ gió để cung cấp năng lượng cho các tua-bin. Khí dự trữ ở mức thấp kỷ lục vào thời điểm này trong năm",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_awovsqgldu.jpg",
+      "link": "https://oilprice.com/Energy/Energy-General/Europes-Energy-Crisis-Forces-a-Return-to-Fossil-Fuels.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-14 07:00"
+    },
     {
       "id": "yfm791",
       "title": "Exxon Hits 1.1 Million Bpd in Guyana, but Its Newest Block Is in Limbo",
@@ -99,17 +110,6 @@
       "source": "S&P Global",
       "category": "energy",
       "published": "2026-12-12 17:57"
-    },
-    {
-      "id": "17kfri3",
-      "title": "The Harsh Economics Behind Venezuela’s Oil Comeback",
-      "title_vi": "Nền kinh tế khắc nghiệt đằng sau sự phục hồi dầu mỏ của Venezuela",
-      "summary_vi": "Đánh giá dựa trên số lượng các thỏa thuận dầu mỏ được ký kết ở Caracas gần đây và các tin tức thông báo nhu cầu dầu thô nặng của Venezuela trên Bờ Vịnh Hoa Kỳ, mức quay trở lại sản lượng 2 triệu thùng/ngày được nhắc đến nhiều có thể nằm trong tầm tay của nhà sản xuất Mỹ Latinh. Bức tranh một",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_m29lycxrxc.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-12 06:00"
     },
     {
       "id": "tel9n5",
@@ -354,6 +354,17 @@
       "published": "2026-12-11 15:18"
     },
     {
+      "id": "uzzd97",
+      "title": "Live Silver Price in Danish Krone (DKK)",
+      "title_vi": "Giá bạc trực tiếp ở Krone Đan Mạch (DKK)",
+      "summary_vi": "Giá bạc trực tiếp bằng đồng kroner Đan Mạch (DKK), 24/5. Theo dõi giá bạc trên troy ounce, gram và kg trên các thị trường kim loại quý lớn trên thế giới.",
+      "image": "https://goldbroker.com/assets/og/og-image-en.png",
+      "link": "https://goldbroker.com/charts/silver-price/dkk",
+      "source": "GoldBroker",
+      "category": "metal",
+      "published": "2026-12-11 15:00"
+    },
+    {
       "id": "1rmhcdr",
       "title": "Live Platinum Price in West African CFA Franc (XOF)",
       "title_vi": "Giá bạch kim trực tiếp bằng Franc CFA Tây Phi (XOF)",
@@ -539,17 +550,6 @@
       "source": "Farm Progress",
       "category": "agri",
       "published": "2026-12-11 04:45"
-    },
-    {
-      "id": "1og7f3a",
-      "title": "COMMODITIES 2027: US coal producers weigh China opportunities as tariff relief stalls",
-      "title_vi": "HÀNG HÓA 2027: Các nhà sản xuất than của Mỹ cân nhắc cơ hội cho Trung Quốc khi việc giảm thuế bị cản trở",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.spglobal.com/energy/en/news-research/latest-news/coal/121026-commodities-2027-us-coal-producers-weigh-china-opportunities-as-tariff-relief-stalls",
-      "source": "S&P Global",
-      "category": "macro",
-      "published": "2026-12-11 04:32"
     }
   ]
 }

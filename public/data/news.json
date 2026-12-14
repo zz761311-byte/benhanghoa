@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 13:00",
+  "updated_at": "2026-12-14 14:00",
   "items": [
     {
       "id": "1auvjeg",
@@ -110,6 +110,17 @@
       "source": "S&P Global",
       "category": "energy",
       "published": "2026-12-12 17:57"
+    },
+    {
+      "id": "rxcfl0",
+      "title": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers",
+      "title_vi": "Đặt cược vào thuế quan của Trump Cắt giảm chi phí nhôm cho người mua Mỹ",
+      "summary_vi": "Trump đã tăng gấp đôi thuế đối với nhôm nhập khẩu vào tháng 6 năm 2025 để khuyến khích đầu tư vào lĩnh vực luyện kim trong nước.",
+      "image": "https://www.mining.com/wp-content/uploads/2025/09/trump-at-white-house.jpg",
+      "link": "https://www.mining.com/web/bets-on-trump-tariff-u-turn-slash-cost-of-aluminum-for-us-buyers/",
+      "source": "Mining.com",
+      "category": "metal",
+      "published": "2026-12-12 11:13"
     },
     {
       "id": "tel9n5",
@@ -539,17 +550,6 @@
       "source": "Biomass Magazine",
       "category": "energy",
       "published": "2026-12-11 06:47"
-    },
-    {
-      "id": "ksszup",
-      "title": "USDA: December WASDE maintains forecast for corn use in ethanol production",
-      "title_vi": "USDA: Tháng 12 WASDE duy trì dự báo sử dụng ngô trong sản xuất ethanol",
-      "summary_vi": "Hoa Kỳ duy trì dự báo về việc sử dụng ngô vào năm 2026-2727 trong sản xuất ethanol trong báo cáo Ước tính Cung và Cầu Nông nghiệp Thế giới mới nhất được công bố",
-      "image": "https://bbi-strapi.s3.us-east-2.amazonaws.com/archived/epm/posts/web/2014/06/CornCobBig_14025216574144.jpg",
-      "link": "https://ethanolproducer.com/articles/usda-december-wasde-maintains-forecast-for-corn-use-in-ethanol-production",
-      "source": "Ethanol Producer Magazine",
-      "category": "agri",
-      "published": "2026-12-11 06:45"
     }
   ]
 }

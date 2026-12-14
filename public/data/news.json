@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 09:00",
+  "updated_at": "2026-12-14 10:00",
   "items": [
     {
       "id": "1y3mnqw",
@@ -365,6 +365,17 @@
       "published": "2026-12-11 15:18"
     },
     {
+      "id": "uzz94t",
+      "title": "Live Silver Price in Guatemalan Quetzal (GTQ)",
+      "title_vi": "Giá bạc trực tiếp ở Quetzal Guatemala (GTQ)",
+      "summary_vi": "Giá bạc trực tiếp bằng quetzals Guatemala (GTQ), 24/5. Theo dõi giá bạc trên troy ounce, gram và kg trên các thị trường kim loại quý lớn trên thế giới.",
+      "image": "https://goldbroker.com/assets/og/og-image-en.png",
+      "link": "https://goldbroker.com/charts/silver-price/gtq",
+      "source": "GoldBroker",
+      "category": "metal",
+      "published": "2026-12-11 15:00"
+    },
+    {
       "id": "uzzd97",
       "title": "Live Silver Price in Danish Krone (DKK)",
       "title_vi": "Giá bạc trực tiếp ở Krone Đan Mạch (DKK)",
@@ -539,17 +550,6 @@
       "source": "Ethanol Producer Magazine",
       "category": "agri",
       "published": "2026-12-11 06:45"
-    },
-    {
-      "id": "h65e8q",
-      "title": "Six signals that could put more pressure on silver",
-      "title_vi": "Sáu tín hiệu có thể gây thêm áp lực lên bạc",
-      "summary_vi": "Bạc đã lấy lại lợi nhuận của phiên trước đó vào ngày 10 tháng 12. Sáu tín hiệu cho thấy cách đánh giá liệu lực bán có tiếp tục hay không.",
-      "image": "https://goldsilver.com/wp-content/uploads/2026/12/silver-downside-stress-test-featured.jpg",
-      "link": "https://goldsilver.com/industry-news/article/will-silver-prices-go-down-further/",
-      "source": "GoldSilver",
-      "category": "metal",
-      "published": "2026-12-11 06:19"
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-14 17:01",
+  "updated_at": "2026-12-14 18:02",
   "items": [
+    {
+      "id": "1yd0gl",
+      "title": "Iran Claims Three More Oil Tankers Hit Mines Near Hormuz",
+      "title_vi": "Iran tuyên bố thêm ba tàu chở dầu nữa trúng mìn gần eo biển Hormuz",
+      "summary_vi": "Hải quân Iran cho biết, vào sáng sớm thứ Hai, ba tàu chở dầu đã va phải mìn hải quân và bốc cháy ở phía đông eo biển Hormuz, đồng thời cho biết thêm rằng các tàu này đang di chuyển trong khu vực mà Iran đã chỉ định là \"khu vực cấm\" ở vùng biển trong và gần điểm nút giao thông quan trọng này. Ba tàu chở dầu đang di chuyển",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-14_qv3jotpjuy.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Claims-Three-More-Oil-Tankers-Hit-Mines-Near-Hormuz.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-14 17:30"
+    },
     {
       "id": "k70nna",
       "title": "Iraq Vows to Stay in OPEC as It Pushes for Higher Oil Production",
@@ -79,17 +90,6 @@
       "published": "2026-12-13 23:00"
     },
     {
-      "id": "1pi5g34",
-      "title": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
-      "title_vi": "Các hãng hàng không phải đối mặt với mức chi tiêu nhiên liệu cao hơn 18% khi hàng rào giá rẻ hết hạn",
-      "summary_vi": "Các hãng hàng không dự kiến ​​sẽ chi thêm 18% cho nhiên liệu trong năm tới mặc dù giá nhiên liệu máy bay được dự báo sẽ tăng chưa đến 4%, phần lớn là do các biện pháp phòng ngừa giá rẻ nhằm giảm mức tăng đột biến trong năm nay đã hết. Những biện pháp phòng ngừa đó chủ yếu gắn liền với dầu thô, trong khi biên lợi nhuận lọc dầu của nhiên liệu máy bay hiện nay đã tăng lên.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-11_lxpykiim98.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-13 07:00"
-    },
-    {
       "id": "u4hx9g",
       "title": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure",
       "title_vi": "Thỏa thuận thương mại Mỹ-Mexico tại G20 khó có thể xảy ra khi Washington tăng áp lực thuế quan",
@@ -154,6 +154,17 @@
       "source": "AgroLatam",
       "category": "agri",
       "published": "2026-12-12 04:26"
+    },
+    {
+      "id": "5jykrj",
+      "title": "Goodyear Tire & Rubber (GT) Stock Price and Data",
+      "title_vi": "Giá cổ phiếu và dữ liệu của Goodyear Tire & Rubber (GT)",
+      "summary_vi": "Giá cổ phiếu, biểu đồ, giá lịch sử và các số liệu chính của Goodyear Tire & Rubber theo thời gian thực từ Markets Insider.",
+      "image": "https://www.businessinsider.com/public/assets/logos/og-image-logo-social.png?v=2023-11",
+      "link": "https://www.businessinsider.com/markets/stocks/gt-stock",
+      "source": "Business Insider",
+      "category": "soft",
+      "published": "2026-12-12 04:15"
     },
     {
       "id": "1tgm13p",
@@ -539,17 +550,6 @@
       "source": "CME Group",
       "category": "agri",
       "published": "2026-12-11 10:55"
-    },
-    {
-      "id": "9pn5aa",
-      "title": "Urban Growth Keeps Copper Demand Rising Through a 2027 Surplus",
-      "title_vi": "Tăng trưởng đô thị khiến nhu cầu về đồng tăng lên thông qua mức dư thừa năm 2027",
-      "summary_vi": "Các thành phố sẽ có thêm 986 triệu cư dân vào năm 2050, khiến nhu cầu đồng tăng cao thông qua dự báo thặng dư tinh chế vào năm 2027 trong khi tinh quặng khai thác vẫn khan hiếm.",
-      "image": "https://cdn.prod.website-files.com/64523461a75e4b406281bdba/6b1ae2718816485d863cdeef_skyscrapers.jpg",
-      "link": "https://www.cruxinvestor.com/posts/urban-growth-keeps-copper-demand-rising-through-a-2027-surplus",
-      "source": "Crux Investor",
-      "category": "metal",
-      "published": "2026-12-11 10:50"
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-15 15:00",
+  "updated_at": "2026-12-15 16:00",
   "items": [
+    {
+      "id": "2jgntb",
+      "title": "China’s Coal Output Hits Six-Month High as Winter Demand Surges",
+      "title_vi": "Sản lượng than của Trung Quốc đạt mức cao nhất trong 6 tháng do nhu cầu mùa đông tăng cao",
+      "summary_vi": "Sản lượng than của Trung Quốc đạt mức cao nhất trong 6 tháng vào tháng 11 và sản lượng khí đốt tự nhiên tăng 2,6% so với cùng kỳ năm ngoái do sản lượng điện từ các nhà máy điện chạy bằng than và khí đốt tăng để đáp ứng nhu cầu trong mùa đông. Các công ty khai thác than Trung Quốc đã sản xuất 396 triệu tấn vào tháng trước, tăng 3% so với cùng kỳ năm ngoái.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-15_2x4fui5hev.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Coal-Output-Hits-Six-Month-High-as-Winter-Demand-Surges.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-15 15:30"
+    },
     {
       "id": "tfifzv",
       "title": "QatarEnergy Signals LNG Supply Recovery in 2027",
@@ -22,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-15 12:45"
+    },
+    {
+      "id": "10li6nx",
+      "title": "palladium price recovery 2026 after crash",
+      "title_vi": "giá palladium phục hồi năm 2026 sau sự cố",
+      "summary_vi": "Các bài viết mới nhất được gắn thẻ phục hồi giá paladi vào năm 2026 sau sự cố trên StartupFortune — công ty khởi nghiệp, AI, tiền điện tử và thông tin thị trường tài chính.",
+      "image": "https://startupfortune.com/wp-content/uploads/2026/10/startup_fortune.jpg",
+      "link": "https://startupfortune.com/tag/palladium-price-recovery-2026-after-crash/",
+      "source": "Startup Fortune",
+      "category": "metal",
+      "published": "2026-12-15 12:43"
     },
     {
       "id": "b7ppa0",
@@ -99,17 +121,6 @@
       "source": "RBN Energy",
       "category": "energy",
       "published": "2026-12-15 02:45"
-    },
-    {
-      "id": "12xgqju",
-      "title": "Iraq’s Kirkuk-Ceyhan Pipeline Faces Fresh Disruption",
-      "title_vi": "Đường ống Kirkuk-Ceyhan của Iraq đối mặt với sự gián đoạn mới",
-      "summary_vi": "Dòng dầu thô qua đường ống Kirkuk-Ceyhan mới được phục hồi gần đây của Iraq đã bị đình chỉ hôm thứ Hai sau vụ rò rỉ, làm nổi bật lỗ hổng của hành lang xuất khẩu ngày càng quan trọng đối với nhà sản xuất lớn thứ hai của OPEC. Một nguồn tin tại Công ty Dầu mỏ miền Bắc Iraq nói với Shafaq",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_z2exnymouh.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Iraqs-Kirkuk-Ceyhan-Pipeline-Faces-Fresh-Disruption.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-15 02:29"
     },
     {
       "id": "1ftp2tu",
@@ -539,17 +550,6 @@
       "source": "Federal Reserve Bank of Richmond",
       "category": "energy",
       "published": "2026-12-12 00:15"
-    },
-    {
-      "id": "n207ij",
-      "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
-      "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/09/what-commodity-markets-can-expect-from-the-trump-xi-summit/",
-      "source": "EnergyNow.com",
-      "category": "macro",
-      "published": "2026-12-11 22:53"
     }
   ]
 }

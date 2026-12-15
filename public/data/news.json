@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-15 20:01",
+  "updated_at": "2026-12-15 21:00",
   "items": [
+    {
+      "id": "10hsdf7",
+      "title": "Russia Bans LPG Exports as Fuel Crisis Deepens",
+      "title_vi": "Nga cấm xuất khẩu LPG khi khủng hoảng nhiên liệu ngày càng trầm trọng",
+      "summary_vi": "Nga đang cấm các tổ chức phi sản xuất xuất khẩu khí đốt hóa lỏng (LPG) trong hơn 4 tháng do cuộc khủng hoảng nhiên liệu đang hoành hành làm cạn kiệt tất cả các nguồn nhiên liệu động cơ trong nước. Chính phủ Nga cho biết hôm thứ Ba rằng lệnh cấm tạm thời có hiệu lực đến ngày 30 tháng 4 năm 2027. “Điều này ám chỉ",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-15_pgwfr8pw0z.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-15 20:30"
+    },
     {
       "id": "1y6ilj9",
       "title": "China Builds Oil Stocks Again as Refining Rates Slide",
@@ -68,6 +79,17 @@
       "published": "2026-12-15 15:30"
     },
     {
+      "id": "14yg0fo",
+      "title": "Corn Prices Steady on Global Exchanges, 15 Dec 2026",
+      "title_vi": "Giá ngô ổn định trên các sàn giao dịch toàn cầu, ngày 15 tháng 12 năm 2026",
+      "summary_vi": "Giá ngô ổn định quanh mức 0,25 EUR/kg FOB Pháp, với lượng tồn kho cao và xuất khẩu yếu được bù đắp bởi nhu cầu tiền mặt vững chắc và rủi ro thời tiết; triển vọng giảm nhẹ.",
+      "image": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/6cc976a2-ba70-412a-1d3d-227db9f02b00/og",
+      "link": "https://commodity-board.com/corn-prices-stabilise-on-futures-exchanges-as-usda-stocks-weigh",
+      "source": "CMB News",
+      "category": "agri",
+      "published": "2026-12-15 14:46"
+    },
+    {
       "id": "tfifzv",
       "title": "QatarEnergy Signals LNG Supply Recovery in 2027",
       "title_vi": "QatarTín hiệu năng lượng Phục hồi nguồn cung LNG vào năm 2027",
@@ -121,17 +143,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-15 08:00"
-    },
-    {
-      "id": "up3t2n",
-      "title": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry",
-      "title_vi": "Trinidad đang cung cấp năng lượng cho nhà máy LNG và bỏ đói ngành công nghiệp hóa chất",
-      "summary_vi": "Trinidad và Tobago không còn sản xuất đủ khí đốt tự nhiên để vận hành cả kho xuất khẩu LNG cũng như các nhà máy amoniac và metanol mà nền kinh tế của nước này đã xây dựng trên đó. Theo chính phủ, sản lượng đã giảm xuống 2,4 tỷ feet khối mỗi ngày từ mức cao nhất 4,4 tỷ feet khối vào năm 2014.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-14_bopfwuyjq8.jpg",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Trinidad-Is-Feeding-Its-LNG-Plant-and-Starving-Its-Chemical-Industry.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-15 07:00"
     },
     {
       "id": "e19o1q",
@@ -539,17 +550,6 @@
       "source": "Oil & Gas Journal",
       "category": "energy",
       "published": "2026-12-12 04:54"
-    },
-    {
-      "id": "3nlhr7",
-      "title": "Henry Hub Natural Gas Futures",
-      "title_vi": "Hợp đồng tương lai khí thiên nhiên Henry Hub",
-      "summary_vi": "Tìm thông tin về Tổng quan về khí đốt tự nhiên Henry Hub do CME Group cung cấp. Xem tổng quan",
-      "image": "https://www.cmegroup.com/content/dam/cmegroup/images/og-cme-group.jpg",
-      "link": "https://www.cmegroup.com/markets/energy/natural-gas/natural-gas",
-      "source": "CME Group",
-      "category": "energy",
-      "published": "2026-12-12 04:44"
     }
   ]
 }

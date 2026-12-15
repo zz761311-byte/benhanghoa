@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 13:01",
+  "updated_at": "2026-12-15 14:00",
   "items": [
     {
       "id": "1iwm7pk",
@@ -11,6 +11,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-15 12:45"
+    },
+    {
+      "id": "b7ppa0",
+      "title": "Attacks in the strait are spiking. So why are US gas prices dropping?",
+      "title_vi": "Các cuộc tấn công ở eo biển đang gia tăng. Vậy tại sao giá xăng ở Mỹ lại giảm?",
+      "summary_vi": "Thị trường năng lượng dường như đang điều chỉnh, nhưng một số nguyên nhân có thể mong manh và tương lai khó đoán định",
+      "image": "https://responsiblestatecraft.org/media-library/u-s-gas-prices-war-with-iran.jpg?id=68927425&width=1200&height=600&coordinates=0%2C43%2C0%2C243",
+      "link": "https://responsiblestatecraft.org/oil-prices-iran-war/",
+      "source": "Responsible Statecraft",
+      "category": "energy",
+      "published": "2026-12-15 12:06"
     },
     {
       "id": "1cp0qyk",
@@ -539,17 +550,6 @@
       "source": "EnergyNow.com",
       "category": "macro",
       "published": "2026-12-11 22:53"
-    },
-    {
-      "id": "1ysate0",
-      "title": "Oil prices plunge to four-month lows as investors bet on Iran war deescalation",
-      "title_vi": "Giá dầu lao dốc xuống mức thấp nhất trong 4 tháng khi các nhà đầu tư đặt cược vào việc giảm căng thẳng chiến tranh Iran",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html",
-      "source": "Yahoo Finance",
-      "category": "energy",
-      "published": "2026-12-11 22:36"
     }
   ]
 }

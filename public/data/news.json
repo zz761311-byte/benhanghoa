@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-16 05:00",
+  "updated_at": "2026-12-16 06:00",
   "items": [
+    {
+      "id": "pqf3ew",
+      "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter",
+      "title_vi": "Lỗi dữ liệu khí đốt tiềm ẩn có thể khiến thị trường khí đốt tự nhiên của Hoa Kỳ trông chặt chẽ hơn",
+      "summary_vi": "Cơ quan Thông tin Năng lượng Hoa Kỳ (EIA) đã xác nhận với Oilprice rằng dự báo nhu cầu khí đốt tự nhiên tháng 12 của họ đã kết hợp dữ liệu tiêu thụ trước đây hiện đang được điều tra về lỗi báo cáo có thể xảy ra liên quan đến khoảng 1 tỷ feet khối khí đốt tự nhiên mỗi ngày.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_fqha8ictkg.jpg",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-16 06:00"
+    },
     {
       "id": "rorjxh",
       "title": "US Crude Oil Inventories Drop Despite Expected Build",
@@ -77,17 +88,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-16 01:00"
-    },
-    {
-      "id": "120fsyx",
-      "title": "UK Hits Russia With New Sanctions Over Energy Cyberattack",
-      "title_vi": "Vương quốc Anh tấn công Nga bằng các lệnh trừng phạt mới về cuộc tấn công mạng năng lượng",
-      "summary_vi": "Andy Burnham cho biết “gần như chắc chắn” rằng Nga đứng sau một cuộc tấn công mạng nhắm vào ngành năng lượng của Vương quốc Anh hồi tháng 6. Thủ tướng cho biết Vương quốc Anh sẽ áp dụng các biện pháp trừng phạt đối với Trung tâm FSB 16, một đơn vị tình báo tín hiệu thuộc Cơ quan An ninh Liên bang Nga, vì hành vi này.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_dnqcx18p9q.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html",
-      "source": "OilPrice",
-      "category": "macro",
-      "published": "2026-12-16 00:00"
     },
     {
       "id": "13m3sfx",
@@ -220,6 +220,17 @@
       "source": "Oklahoma Farm Report",
       "category": "agri",
       "published": "2026-12-15 20:30"
+    },
+    {
+      "id": "25vu5e",
+      "title": "UBS 2027 precious metals outlook: Here are the targets for gold and silver prices",
+      "title_vi": "Triển vọng kim loại quý UBS 2027: Dưới đây là mục tiêu cho giá vàng và bạc",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.investing.com/news/commodities-news/ubs-2027-precious-metals-outlook-here-are-the-targets-for-gold-and-silver-prices-5087279",
+      "source": "Investing.com",
+      "category": "metal",
+      "published": "2026-12-15 19:29"
     },
     {
       "id": "1tx8823",
@@ -385,17 +396,6 @@
       "source": "Baking Business",
       "category": "soft",
       "published": "2026-12-15 00:06"
-    },
-    {
-      "id": "1vg7h3s",
-      "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
-      "title_vi": "Vàng giảm do sức mạnh của đồng đô la, giá năng lượng cao hơn khiến Fed đặt cược diều hâu",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/world/india/gold-holds-steady-with-inflation-data-focus-2026-12-14/",
-      "source": "Reuters",
-      "category": "metal",
-      "published": "2026-12-14 23:49"
     },
     {
       "id": "10twhc8",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 09:00",
+  "updated_at": "2026-12-15 10:00",
   "items": [
     {
       "id": "1cp0qyk",
@@ -55,6 +55,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-15 04:00"
+    },
+    {
+      "id": "je9khv",
+      "title": "Crude-to-Gas Ratio Nosedives as Natgas Price Soars and Crude Falls",
+      "title_vi": "Tỷ lệ dầu thô và khí giảm khi giá Natgas tăng và giá dầu thô giảm",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://rbnenergy.com/daily-posts/analyst-insight/crude-gas-ratio-nosedives-natgas-price-soars-and-crude-falls",
+      "source": "RBN Energy",
+      "category": "energy",
+      "published": "2026-12-15 02:45"
     },
     {
       "id": "12xgqju",
@@ -539,17 +550,6 @@
       "source": "Mashable",
       "category": "soft",
       "published": "2026-12-11 22:30"
-    },
-    {
-      "id": "4q2c2q",
-      "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
-      "title_vi": "Cơ sở dầu mỏ của Nga ở Ấn Độ đang gửi nhiên liệu về nước như thế nào",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
-      "source": "The New York Times",
-      "category": "energy",
-      "published": "2026-12-11 21:53"
     }
   ]
 }

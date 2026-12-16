@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-16 08:00",
+  "updated_at": "2026-12-16 09:03",
   "items": [
+    {
+      "id": "ry2e6s",
+      "title": "UnitedHealth Group Incorporated Announces 2026 Projections and 2027 Outlook",
+      "title_vi": "UnitedHealth Group Incorporated công bố dự báo năm 2026 và triển vọng năm 2027",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.nasdaq.com/articles/unitedhealth-group-incorporated-announces-2026-projections-and-2027-outlook",
+      "source": "Nasdaq",
+      "category": "soft",
+      "published": "2026-12-16 08:30"
+    },
     {
       "id": "45jy1k",
       "title": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
@@ -110,6 +121,17 @@
       "source": "Anadolu Ajansı",
       "category": "energy",
       "published": "2026-12-16 00:36"
+    },
+    {
+      "id": "13m3sfx",
+      "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+      "title_vi": "Giá khí đốt giảm xuống mức thấp nhất kể từ đầu tháng 3 nhưng vẫn cao một cách cứng đầu đối với giữa tháng 12",
+      "summary_vi": "Giá nhiên liệu gần đây đã hạ nhiệt, nhưng tình hình cung ứng tại Trung Đông vẫn rất mỏng manh khi Iran tiếp tục tấn công các tàu chở dầu.",
+      "image": "https://image.cnbcfm.com/api/v1/image/100903883-101574314.jpg?v=1374779605&w=1920&h=1080",
+      "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+      "source": "CNBC",
+      "category": "energy",
+      "published": "2026-12-15 23:35"
     },
     {
       "id": "xo8skx",
@@ -365,6 +387,17 @@
       "published": "2026-12-15 04:14"
     },
     {
+      "id": "je9khv",
+      "title": "Crude-to-Gas Ratio Nosedives as Natgas Price Soars and Crude Falls",
+      "title_vi": "Tỷ lệ giá dầu thô trên khí đốt lao dốc khi giá khí tự nhiên tăng vọt và dầu thô sụt giảm",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://rbnenergy.com/daily-posts/analyst-insight/crude-gas-ratio-nosedives-natgas-price-soars-and-crude-falls",
+      "source": "RBN Energy",
+      "category": "energy",
+      "published": "2026-12-15 02:45"
+    },
+    {
       "id": "1ftp2tu",
       "title": "Corn and soybean prices have room to rally",
       "title_vi": "Giá ngô và đậu nành có cơ hội tăng",
@@ -517,39 +550,6 @@
       "source": "UNITED24 Media",
       "category": "energy",
       "published": "2026-12-14 18:13"
-    },
-    {
-      "id": "6xikn3",
-      "title": "Russia's Nornickel expects a deficit in the palladium and platinum market in 2027, TASS reports",
-      "title_vi": "Nornickel của Nga dự kiến ​​thâm hụt thị trường palladium và bạch kim vào năm 2027, TASS đưa tin",
-      "summary_vi": "Nornickel của Nga dự kiến ​​thâm hụt thị trường palladium và bạch kim vào năm 2027, TASS đưa tin",
-      "image": "https://www.newsquawk.com/assets/placeholder_images_for_news_by_category/Metals/3.png",
-      "link": "https://www.newsquawk.com/headlines/russias-nornickel-expects-a-deficit-in-the-palladium-and-platinum-market-in-2027-tass-reports",
-      "source": "Newsquawk",
-      "category": "metal",
-      "published": "2026-12-14 17:25"
-    },
-    {
-      "id": "s7es5g",
-      "title": "Russia's Nornickel sees 2026 global palladium deficit of 100 000 oz",
-      "title_vi": "Nornickel của Nga dự đoán thâm hụt palladium toàn cầu vào năm 2026 là 100.000 oz",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.miningweekly.com/article/russias-nornickel-sees-2026-global-palladium-deficit-of-100-000-oz-2026-12-14",
-      "source": "Mining Weekly",
-      "category": "metal",
-      "published": "2026-12-14 17:20"
-    },
-    {
-      "id": "1cz8ktv",
-      "title": "Looking ahead: Energy predictions for 2027",
-      "title_vi": "Nhìn về phía trước: Dự đoán năng lượng cho năm 2027",
-      "summary_vi": "Năng lượng toàn cầu bước vào năm 2027 trong bối cảnh bất ổn địa chính trị gia tăng, cùng với cuộc khủng hoảng Trung Đông đang diễn ra tiếp tục đặt ra câu hỏi về an ninh năng lượng, ổn định nguồn cung và dòng chảy thương mại toàn cầu. Căng thẳng trên toàn khu vực, đặc biệt xung quanh các quốc gia sản xuất dầu khí quan trọng và các tuyến đường vận chuyển chiến lược, đã khiến bạn phải lo lắng.",
-      "image": "https://www.datocms-assets.com/75979/1796806320-image-9.png?auto=format&fit=max&w=1200",
-      "link": "https://www.rystadenergy.com/news/energy-predictions-for-2027",
-      "source": "Rystad Energy",
-      "category": "macro",
-      "published": "2026-12-14 15:00"
     }
   ]
 }

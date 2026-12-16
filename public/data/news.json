@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 04:00",
+  "updated_at": "2026-12-17 05:00",
   "items": [
     {
       "id": "1lc5ugw",
@@ -99,6 +99,17 @@
       "source": "Reuters",
       "category": "metal",
       "published": "2026-12-16 23:56"
+    },
+    {
+      "id": "1ktgpht",
+      "title": "Copper price rises from one-year low as supply worries offset demand concerns",
+      "title_vi": "Giá đồng tăng từ mức thấp nhất một năm do lo ngại về nguồn cung bù đắp lo ngại về nhu cầu",
+      "summary_vi": "Kim loại được sử dụng trong điện và xây dựng đã chạm mức thấp nhất trong 12 tháng là 11.479,5 USD vào thứ Ba.",
+      "image": "https://www.mining.com/wp-content/uploads/2021/04/codelco.jpg",
+      "link": "https://www.mining.com/web/copper-price-rises-from-one-year-low-as-supply-worries-offset-demand-concerns/",
+      "source": "Mining.com",
+      "category": "metal",
+      "published": "2026-12-16 23:39"
     },
     {
       "id": "12a1fad",
@@ -539,17 +550,6 @@
       "source": "The Ecologist",
       "category": "soft",
       "published": "2026-12-15 14:00"
-    },
-    {
-      "id": "10li6nx",
-      "title": "palladium price recovery 2026 after crash",
-      "title_vi": "giá palladium phục hồi năm 2026 sau sự cố",
-      "summary_vi": "Các bài viết mới nhất được gắn thẻ phục hồi giá paladi vào năm 2026 sau sự cố trên StartupFortune — công ty khởi nghiệp, AI, tiền điện tử và thông tin thị trường tài chính.",
-      "image": "https://startupfortune.com/wp-content/uploads/2026/10/startup_fortune.jpg",
-      "link": "https://startupfortune.com/tag/palladium-price-recovery-2026-after-crash/",
-      "source": "Startup Fortune",
-      "category": "metal",
-      "published": "2026-12-15 12:43"
     }
   ]
 }

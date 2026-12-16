@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 10:00",
+  "updated_at": "2026-12-16 11:01",
   "items": [
     {
       "id": "ry2e6s",
@@ -55,6 +55,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-16 04:58"
+    },
+    {
+      "id": "1tfgyru",
+      "title": "CONAB cuts Brazil corn outlook, still above a year ago",
+      "title_vi": "CONAB cắt giảm triển vọng ngô Brazil, vẫn cao hơn một năm trước",
+      "summary_vi": "USDA tương đương của Brazil đã hạ thấp ước tính sản lượng ngô một chút. CONAB hiện có vụ ngô đầu tiên của quốc gia đạt 31,707 triệu tấn, giảm 1,2% so với tháng 11 do ước tính năng suất cắt giảm một chút, nhưng vẫn cao hơn 7,5% so với một năm trước. Điều đó đã kéo tổng sản lượng ngô lên 147,6 triệu […]",
+      "image": "https://brownfieldagnews.com/wp-content/uploads/2026/08/BRNGeneral400x400-1.jpg",
+      "link": "https://brownfieldagnews.com/news/conab-cuts-brazil-corn-outlook-still-above-a-year-ago/",
+      "source": "Brownfield Ag News",
+      "category": "agri",
+      "published": "2026-12-16 04:35"
     },
     {
       "id": "1bklqhf",
@@ -354,6 +365,17 @@
       "published": "2026-12-15 06:47"
     },
     {
+      "id": "1qcicbe",
+      "title": "Should You Trust Silver Price Predictions? A Field Guide to Analyst Targets",
+      "title_vi": "Bạn có nên tin vào dự đoán giá bạc? Hướng dẫn thực địa về mục tiêu phân tích",
+      "summary_vi": "Bạn có thể tin tưởng dự đoán giá bạc? Sử dụng năm bước kiểm tra để so sánh các mục tiêu của nhà phân tích, đọc các giả định và kiểm tra các cuộc gọi so với giá bạc thực tế.",
+      "image": "https://goldsilver.com/wp-content/uploads/2026/12/silver-forecast-evaluation-featured.jpg",
+      "link": "https://goldsilver.com/industry-news/article/can-you-trust-silver-price-predictions/",
+      "source": "GoldSilver",
+      "category": "metal",
+      "published": "2026-12-15 06:32"
+    },
+    {
       "id": "771214",
       "title": "Copper Price News: A $4 Billion Reason to Watch Rio Tinto Stock Closely Today",
       "title_vi": "Tin tức về giá đồng: Lý do trị giá 4 tỷ USD để theo dõi chặt chẽ cổ phiếu Rio Tinto ngay hôm nay",
@@ -528,28 +550,6 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-14 19:55"
-    },
-    {
-      "id": "luwc3y",
-      "title": "Lady Falcon Coffee Club Swoops Into New San Francisco Roastery",
-      "title_vi": "Câu lạc bộ cà phê Lady Falcon đột nhập vào quán cà phê mới ở San Francisco",
-      "summary_vi": "Sau gần một thập kỷ bay khắp San Francisco với một thương hiệu cà phê rang và một chiếc xe tải cà phê cổ điển đầy phong cách, Câu lạc bộ Cà phê Lady Falcon đã cập bến...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/14/lady-falcon-coffee-club-swoops-into-new-san-francisco-roastery/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-14 19:50"
-    },
-    {
-      "id": "yxpeml",
-      "title": "Ukraine Reportedly Hits Key Druzhba Oil Station Again, Setting Russian Facility Ablaze",
-      "title_vi": "Ukraine được cho là tấn công trạm dầu Druzhba quan trọng một lần nữa, khiến cơ sở của Nga bốc cháy",
-      "summary_vi": "Trạm Nikolskoe liên kết với Druzhba lại bị tấn công trong đêm, khi các vệ tinh của NASA phát hiện ra đám cháy tại địa điểm này.",
-      "image": "https://storage.united24media.com/og/4/a4/736326e50bcb023655283e222e28ba44.jpeg",
-      "link": "https://united24media.com/war-in-ukraine/ukraine-reportedly-hits-key-druzhba-oil-station-again-setting-russian-facility-ablaze-25195",
-      "source": "UNITED24 Media",
-      "category": "energy",
-      "published": "2026-12-14 18:13"
     }
   ]
 }

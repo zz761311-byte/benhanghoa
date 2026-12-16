@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-17 03:00",
+  "updated_at": "2026-12-17 04:00",
   "items": [
+    {
+      "id": "1lc5ugw",
+      "title": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
+      "title_vi": "Giá dầu tăng vọt khi máy bay không người lái tấn công các tàu chở dầu ngoài khơi Iraq trong ngày thứ hai liên tiếp",
+      "summary_vi": "Giá dầu tăng hơn 3% vào thứ Tư, phục hồi từ mức thấp nhất trong 4 tháng sau khi dự trữ dầu thô của Mỹ bất ngờ giảm và máy bay không người lái tấn công tàu chở dầu ngoài khơi Iraq trong ngày thứ hai. Tính đến 15:10 sáng theo giờ ET, giá dầu Brent tăng 4,18% ở mức 86,65 USD/thùng, trong khi West Texas Middle (WTI) tăng 3,60% ở mức 78 USD.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_cnmroqwbea.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-as-Drones-Hit-Tankers-Off-Iraq-for-a-Second-Day.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-17 03:00"
+    },
     {
       "id": "i5jwoc",
       "title": "Oman Pitches AI Investors Cheap Power Outside Hormuz",
@@ -110,17 +121,6 @@
       "source": "Oil & Gas Journal",
       "category": "energy",
       "published": "2026-12-16 23:02"
-    },
-    {
-      "id": "qa6omo",
-      "title": "US Oil Inventory Rise Falters",
-      "title_vi": "Tồn kho dầu của Mỹ tăng chậm lại",
-      "summary_vi": "Theo dữ liệu mới từ Cơ quan Thông tin Năng lượng Hoa Kỳ (EIA) công bố hôm thứ Tư, tồn kho dầu thô ở Mỹ đã giảm 2,1 triệu thùng trong tuần kết thúc vào ngày 11 tháng 12. Mức giảm này đưa dự trữ thương mại lên 422,5 triệu barre",
-      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
-      "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-16 22:45"
     },
     {
       "id": "dvyd7z",
@@ -319,6 +319,17 @@
       "source": "American Oil & Gas Reporter",
       "category": "energy",
       "published": "2026-12-16 00:37"
+    },
+    {
+      "id": "9jx7lp",
+      "title": "US gasoline prices fall to lowest since early March as crude oil slides 25% from late October",
+      "title_vi": "Giá xăng Mỹ giảm xuống thấp nhất kể từ đầu tháng 3 do dầu thô giảm 25% từ cuối tháng 10",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.aa.com.tr/en/economy/us-gasoline-prices-fall-to-lowest-since-early-march-as-crude-oil-slides-25-from-late-october/4160337",
+      "source": "Anadolu Ajansı",
+      "category": "energy",
+      "published": "2026-12-16 00:36"
     },
     {
       "id": "13m3sfx",
@@ -539,17 +550,6 @@
       "source": "Startup Fortune",
       "category": "metal",
       "published": "2026-12-15 12:43"
-    },
-    {
-      "id": "b7ppa0",
-      "title": "Attacks in the strait are spiking. So why are US gas prices dropping?",
-      "title_vi": "Các cuộc tấn công ở eo biển đang gia tăng. Vậy tại sao giá xăng ở Mỹ lại giảm?",
-      "summary_vi": "Thị trường năng lượng dường như đang điều chỉnh, nhưng một số nguyên nhân có thể mong manh và tương lai khó đoán định",
-      "image": "https://responsiblestatecraft.org/media-library/u-s-gas-prices-war-with-iran.jpg?id=68927425&width=1200&height=600&coordinates=0%2C43%2C0%2C243",
-      "link": "https://responsiblestatecraft.org/oil-prices-iran-war/",
-      "source": "Responsible Statecraft",
-      "category": "energy",
-      "published": "2026-12-15 12:06"
     }
   ]
 }

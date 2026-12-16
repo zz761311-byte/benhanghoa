@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 01:01",
+  "updated_at": "2026-12-17 02:00",
   "items": [
     {
       "id": "1edffy7",
@@ -55,6 +55,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-17 00:00"
+    },
+    {
+      "id": "1f52wh0",
+      "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
+      "title_vi": "Vàng giảm xuống mức thấp nhất trong hai tuần do đồng đô la, lợi suất tăng; Mối lo ngại về việc tăng lãi suất của Fed xuất hiện",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/world/india/gold-slips-fed-rate-hike-bets-2026-12-16/",
+      "source": "Reuters",
+      "category": "metal",
+      "published": "2026-12-16 23:56"
     },
     {
       "id": "12a1fad",
@@ -123,6 +134,17 @@
       "published": "2026-12-16 22:14"
     },
     {
+      "id": "16vojkw",
+      "title": "World Wheat Supplies Grow, U.S. Prices Face Pressure",
+      "title_vi": "Nguồn cung lúa mì thế giới tăng, giá cả Mỹ đối mặt với áp lực",
+      "summary_vi": "Theo ước tính cung cầu tháng 12 của USDA, sản lượng lúa mì toàn cầu đang tăng lên, trong khi giá lúa mì Mỹ tiếp tục phải đối mặt với áp lực. USDA đã nâng dự báo sản lượng lúa mì toàn cầu thêm 1,7 triệu tấn từ tháng 11 lên hơn",
+      "image": "https://dehayf5mhw1h7.cloudfront.net/wp-content/uploads/sites/2470/2024/09/20224354/wheat-24-845x563.jpg",
+      "link": "https://www.americanagnetwork.com/2026/12/16/world-wheat-supplies-grow-u-s-prices-face-pressure/",
+      "source": "American Ag Network",
+      "category": "agri",
+      "published": "2026-12-16 22:06"
+    },
+    {
       "id": "1ps9qr5",
       "title": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul",
       "title_vi": "Cổ phiếu BP chìm khi CEO mới tiết lộ cuộc đại tu chiến lược lớn",
@@ -187,17 +209,6 @@
       "source": "Anadolu Ajansı",
       "category": "metal",
       "published": "2026-12-16 17:22"
-    },
-    {
-      "id": "1to4i94",
-      "title": "Gold Prices Decline as Stronger Dollar and Expectations of Further Fed Rate Hikes Weigh on Demand",
-      "title_vi": "Giá vàng giảm khi đồng đô la mạnh hơn và kỳ vọng về việc tăng lãi suất tiếp theo của Fed ảnh hưởng đến nhu cầu",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-decline-stronger-dollar-100547465.html",
-      "source": "Yahoo Finance",
-      "category": "metal",
-      "published": "2026-12-16 17:05"
     },
     {
       "id": "1jdfnk1",
@@ -539,17 +550,6 @@
       "source": "Responsible Statecraft",
       "category": "energy",
       "published": "2026-12-15 12:06"
-    },
-    {
-      "id": "e19o1q",
-      "title": "Wheat and Soybean Markets Face Downward Pressure Amid Weak Exports and Bearish Fundamentals",
-      "title_vi": "Thị trường lúa mì và đậu nành đối mặt với áp lực giảm giá trong bối cảnh xuất khẩu yếu và các nguyên tắc cơ bản giảm giá",
-      "summary_vi": "Trong bản tin hàng tuần, chuyên gia Tiếp thị Cây trồng của OSU, Todd Hubbs, ông cho biết giá Ngũ cốc tiếp tục giảm vào tuần trước do bức tranh cơ bản giảm giá được đưa ra bởi loạt báo cáo gần đây của USDA...",
-      "image": "https://oklahomafarmreport.com/images/fb_icon.jpg",
-      "link": "https://oklahomafarmreport.com/ag-news-blog/938927/wheat-and-soybean-markets-face-downward-pressure-amid-weak-exports-and-bearish-fundamentals",
-      "source": "Oklahoma Farm Report",
-      "category": "agri",
-      "published": "2026-12-15 06:47"
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-17 05:00",
+  "updated_at": "2026-12-17 06:01",
   "items": [
+    {
+      "id": "q2hfz0",
+      "title": "Oil Glut Forecasts Face a Major Wild Card in 2027",
+      "title_vi": "Dự báo dư thừa dầu phải đối mặt với một vấn đề lớn vào năm 2027",
+      "summary_vi": "Câu chuyện về cung dầu vượt cầu vào năm 2027 đang ngày càng có nhiều động lực. Và bây giờ, có vẻ như mọi người đều mong đợi tình trạng dư cung này - và dẫn đến sự sụt giảm giá, mà theo một dự báo cực đoan trích dẫn phân tích kỹ thuật, dầu Brent theo giả thuyết đạt 23 USD/thùng. Nhưng ev",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_xspiuqgthw.jpg",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-17 06:00"
+    },
     {
       "id": "1lc5ugw",
       "title": "Oil Jumps as Drones Hit Tankers Off Iraq for a Second Day",
@@ -112,17 +123,6 @@
       "published": "2026-12-16 23:39"
     },
     {
-      "id": "12a1fad",
-      "title": "Canadian Oil and Gas M&A Hits Highest Level Since 2014",
-      "title_vi": "M&A Dầu khí Canada đạt mức cao nhất kể từ năm 2014",
-      "summary_vi": "Các thương vụ mua bán và sáp nhập dầu khí của Canada đã tăng 54% trong năm nay lên hơn 48,8 tỷ đô la Canada (33,9 tỷ USD), do giá dầu thô cao và nỗ lực mở rộng phát triển dầu khí của Ottawa thúc đẩy làn sóng hợp nhất. Dữ liệu do Sayer Energy Advisors cung cấp cho Reuters cho thấy 202",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_grx5zincuv.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Canadian-Oil-and-Gas-MA-Hits-Highest-Level-Since-2014.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-16 23:30"
-    },
-    {
       "id": "1bsf3y3",
       "title": "Oil & Gas Journal 2027 Forecast and Review Webinar",
       "title_vi": "Hội thảo trực tuyến về Dự báo và Đánh giá Tạp chí Dầu khí 2027",
@@ -165,6 +165,17 @@
       "source": "American Ag Network",
       "category": "agri",
       "published": "2026-12-16 22:06"
+    },
+    {
+      "id": "10nhhc9",
+      "title": "Gunnison Copper: An Unusual, Though Very Credible, Growth Outlook (NYSE:GUNN)",
+      "title_vi": "Gunnison Copper: Triển vọng tăng trưởng bất thường nhưng rất đáng tin cậy (NYSE:GUNN)",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://seekingalpha.com/article/4978283-gunnison-copper-stock-unusual-though-very-credible-growth-outlook",
+      "source": "Seeking Alpha",
+      "category": "metal",
+      "published": "2026-12-16 21:58"
     },
     {
       "id": "1jqo8sx",
@@ -539,17 +550,6 @@
       "source": "CMB News",
       "category": "agri",
       "published": "2026-12-15 14:46"
-    },
-    {
-      "id": "198tn9n",
-      "title": "Cocoa prices eating into Christmas budgets",
-      "title_vi": "Giá ca cao ăn vào ngân sách Giáng sinh",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://theecologist.org/2026/dec/15/cocoa-prices-eating-christmas-budgets",
-      "source": "The Ecologist",
-      "category": "soft",
-      "published": "2026-12-15 14:00"
     }
   ]
 }

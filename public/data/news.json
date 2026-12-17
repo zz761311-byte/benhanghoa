@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-17 20:01",
+  "updated_at": "2026-12-17 21:00",
   "items": [
+    {
+      "id": "16ov6ix",
+      "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
+      "title_vi": "Giá khí đốt châu Âu phục hồi khi mức lưu trữ giảm xuống 56%",
+      "summary_vi": "Giá khí đốt tự nhiên chuẩn của châu Âu đã tăng vào sáng sớm thứ Năm lần đầu tiên sau nhiều ngày, trong bối cảnh giá dầu tăng ngày thứ hai và mức khí đốt còn lại trong các kho lưu trữ của EU liên tục giảm. Giá tháng trước tại Cơ sở Chuyển nhượng Quyền sở hữu Hà Lan (TTF), cơ quan chuẩn bị",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_weug475m9o.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-17 20:30"
+    },
     {
       "id": "hx03cm",
       "title": "Shifting AI Tasks Could Help China Ease Power Constraints",
@@ -123,17 +134,6 @@
       "published": "2026-12-17 08:00"
     },
     {
-      "id": "1miwrds",
-      "title": "Six Weeks That Will Decide Namibia&#039;s Oil Future",
-      "title_vi": "Sáu tuần sẽ quyết định tương lai dầu mỏ của Namibia",
-      "summary_vi": "Hai câu trả lời sẽ có vào cuối tháng 1 sẽ quyết định hướng đi của ngành dầu mỏ Namibia. TotalEnergies cho biết quyết định đầu tư cuối cùng (FID) vào Sao Kim, một dự án mà Bloomberg cho biết sẽ sản xuất khoảng 160.000 thùng mỗi ngày, phải đến trước năm 2027.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_01dlp64yn5.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Six-Weeks-That-Will-Decide-Namibias-Oil-Future.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-17 07:00"
-    },
-    {
       "id": "fqzyex",
       "title": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report",
       "title_vi": "Giá vàng và bạc giảm khi đồng đô la Mỹ kiểm tra mức cao hàng năm, Phố Wall phục hồi - Báo cáo của Kitco PM",
@@ -167,6 +167,17 @@
       "published": "2026-12-17 04:51"
     },
     {
+      "id": "1xp6qpy",
+      "title": "Corn and wheat prices retreat as soybean crush expands",
+      "title_vi": "Giá ngô và lúa mì giảm do nhu cầu đậu nành tăng",
+      "summary_vi": "Bởi Doug Tenney, Leist Mercantile Tháng trước, tôi đang làm việc tại kho thực phẩm của nhà thờ ngay trước Th.",
+      "image": "https://ocj.com/wp-content/uploads/2026/12/Corn-and-wheat-prices-retreat-as-soybean-crush-expands.png",
+      "link": "https://ocj.com/2026/12/corn-and-wheat-prices-retreat-as-soybean-crush-expands/",
+      "source": "Ohio's Country Journal",
+      "category": "agri",
+      "published": "2026-12-17 03:30"
+    },
+    {
       "id": "1bencp2",
       "title": "Oil and gas activity growth eases as costs rise, delivery times lengthen",
       "title_vi": "Tăng trưởng hoạt động dầu khí giảm bớt khi chi phí tăng, thời gian giao hàng kéo dài",
@@ -189,12 +200,12 @@
       "published": "2026-12-17 03:00"
     },
     {
-      "id": "1ybwqh3",
-      "title": "Palladium Price December 17 2026",
-      "title_vi": "Giá palladium ngày 17 tháng 12 năm 2026",
-      "summary_vi": "Hợp đồng tương lai paladi kỳ hạn tháng 3 năm 2027 sẽ chốt phiên ở mức nào vào ngày 17 tháng 12 năm 2026? Nhận 1 USD cho mỗi hợp đồng khi dự đoán của bạn chính xác, hoặc 0 USD nếu không.",
-      "image": "https://robinhood.com/api/public/og/event?id=b303e5a0-194b-4061-90d4-5f49fa3b98d6",
-      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/palladium-price-december-17-2026-dec-17-2026/",
+      "id": "o27fuh",
+      "title": "Copper Price December 17 2026",
+      "title_vi": "Giá đồng ngày 17 tháng 12 năm 2026",
+      "summary_vi": "Hợp đồng tương lai đồng ngày 27 tháng 3 sẽ kết thúc vào ngày 17 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
+      "image": "https://robinhood.com/api/public/og/event?id=c6449f69-3237-48cd-be84-a41adc03147c",
+      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/copper-price-december-17-2026-dec-17-2026/",
       "source": "Robinhood",
       "category": "metal",
       "published": "2026-12-17 02:32"
@@ -453,6 +464,17 @@
       "published": "2026-12-16 00:36"
     },
     {
+      "id": "3uad0a",
+      "title": "CONNECT WITH MARKET-MAKING FIRMS FOR GRAINS AND OILSEED PRODUCTS",
+      "title_vi": "KẾT NỐI VỚI CÁC DOANH NGHIỆP THỊ TRƯỜNG VẬT LIỆU VÀ SẢN PHẨM HẠT DẦU",
+      "summary_vi": "Giao dịch hoặc phòng ngừa rủi ro với nhiều hợp đồng tương lai và quyền chọn hàng hóa nông nghiệp của CME Group, bao gồm ngũ cốc và hạt có dầu, vật nuôi, sữa và lâm sản.",
+      "image": "https://www.cmegroup.com/content/dam/cmegroup/markets/agriculture/images/grain-oilseed-pgp-leadspace.jpg",
+      "link": "https://www.cmegroup.com/markets/agriculture/grain-and-oilseed",
+      "source": "CME Group",
+      "category": "agri",
+      "published": "2026-12-16 00:22"
+    },
+    {
       "id": "13m3sfx",
       "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
       "title_vi": "Giá khí đốt giảm xuống mức thấp nhất kể từ đầu tháng 3 nhưng vẫn cao một cách cứng đầu đối với giữa tháng 12",
@@ -528,28 +550,6 @@
       "source": "Bloomberg.com",
       "category": "energy",
       "published": "2026-12-15 20:51"
-    },
-    {
-      "id": "19y2fqq",
-      "title": "Ukraine strikes oil facility in Russia's Tambov Oblast, other military targets, General Staff says",
-      "title_vi": "Ukraine tấn công cơ sở dầu mỏ ở Tambov Oblast của Nga và các mục tiêu quân sự khác, Bộ Tổng tham mưu cho biết",
-      "summary_vi": "Bộ Tổng tham mưu cho biết vào ngày 15/12, trạm điều phối và sản xuất tuyến tính Nikolskoye đã trở thành mục tiêu trong cuộc tấn công và một đám cháy đã bùng phát tại cơ sở này.",
-      "image": "https://assets.kyivindependent.com/content/images/2026/12/2026-12-15-13_59_11_20261215-120512_20261215-121435.jpg",
-      "link": "https://kyivindependent.com/ukraine-strikes-oil-facility-in-russias-tambov-oblast-other-military-targets-general-staff-says/",
-      "source": "The Kyiv Independent",
-      "category": "energy",
-      "published": "2026-12-15 20:42"
-    },
-    {
-      "id": "15mnnjj",
-      "title": "Silver Price Forecast: 1.9% Rebound Faces $44 Selling Risk",
-      "title_vi": "Dự báo giá bạc: Mức phục hồi 1,9% đối mặt với rủi ro bán ra 44 USD",
-      "summary_vi": "Bạc phục hồi sau đợt bán tháo hôm thứ Hai, nhưng nhu cầu công nghiệp suy yếu và chính sách tiền tệ thắt chặt hơn đe dọa sự phục hồi, với áp lực bán tiềm năng trên 44 USD và hỗ trợ quan trọng gần 40 USD.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/silver-precious-metal-price-chart-06-2.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/silver-price-forecast-1-9-rebound-faces-44-selling-risk-1652519",
-      "source": "FXEmpire",
-      "category": "metal",
-      "published": "2026-12-15 20:41"
     }
   ]
 }

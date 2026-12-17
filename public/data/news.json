@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 13:00",
+  "updated_at": "2026-12-17 14:00",
   "items": [
     {
       "id": "1ikb6v4",
@@ -11,6 +11,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-17 12:40"
+    },
+    {
+      "id": "1u6uhcd",
+      "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
+      "title_vi": "Vàng tăng cao hơn khi mua giá thấp sau khi đồng đô la giảm giá",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
+      "source": "Bloomberg",
+      "category": "metal",
+      "published": "2026-12-17 12:16"
     },
     {
       "id": "gl39r1",
@@ -266,17 +277,6 @@
       "published": "2026-12-16 19:42"
     },
     {
-      "id": "1whu42g",
-      "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
-      "title_vi": "Vàng ổn định khi các nhà giao dịch cân nhắc giá dầu thấp hơn và lạm phát ổn định ở Mỹ",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
-      "source": "Bloomberg.com",
-      "category": "macro",
-      "published": "2026-12-16 17:30"
-    },
-    {
       "id": "1jdfnk1",
       "title": "Copper Price Forecast: Rebound at Risk as China Investment Slumps",
       "title_vi": "Dự báo giá đồng: Rủi ro phục hồi khi đầu tư Trung Quốc sụt giảm",
@@ -297,6 +297,17 @@
       "source": "Argus Media",
       "category": "agri",
       "published": "2026-12-16 15:59"
+    },
+    {
+      "id": "1kxcssg",
+      "title": "Natural Gas and Oil Forecast: WTI Stays Below $78.29 After API Draw as Brent Tests $82.65",
+      "title_vi": "Dự báo khí đốt tự nhiên và dầu: WTI duy trì dưới 78,29 USD sau khi API rút thăm khi Brent kiểm tra 82,65 USD",
+      "summary_vi": "Dự báo về khí đốt và dầu tự nhiên: mức giảm API bất ngờ và thử nghiệm hoàn vốn SPR 216 triệu thùng WTI dưới 78,29 USD và Brent dưới 84,47 USD, trong khi khí đốt giữ 3,81 USD.",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/images-20.png?width=1201",
+      "link": "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-wti-stays-below-78-29-after-api-draw-as-brent-tests-82-65-1652759",
+      "source": "FXEmpire",
+      "category": "energy",
+      "published": "2026-12-16 13:26"
     },
     {
       "id": "7ai7i0",
@@ -539,17 +550,6 @@
       "source": "MyWabashValley.com",
       "category": "soft",
       "published": "2026-12-15 18:54"
-    },
-    {
-      "id": "t0wvwy",
-      "title": "Platinum Price Forecast: US Dollar Weighs Despite Lower Mine Supply",
-      "title_vi": "Dự báo giá bạch kim: Đồng đô la Mỹ tăng giá mặc dù nguồn cung mỏ thấp hơn",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.google.com/recaptcha/enterprise.js",
-      "source": "FXEmpire",
-      "category": "metal",
-      "published": "2026-12-15 18:14"
     }
   ]
 }

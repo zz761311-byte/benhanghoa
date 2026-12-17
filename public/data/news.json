@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 07:01",
+  "updated_at": "2026-12-17 07:58",
   "items": [
     {
       "id": "1miwrds",
@@ -33,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-17 06:00"
+    },
+    {
+      "id": "hsmuvc",
+      "title": "Corn and wheat hit fresh lows as a stronger dollar outweighs export demand in Chicago",
+      "title_vi": "Ngô và lúa mì đạt mức thấp mới do đồng đô la mạnh hơn nhu cầu xuất khẩu ở Chicago",
+      "summary_vi": "Việc bán 500.000 tấn ngô cho Mexico đã không thể ngăn chặn sự suy giảm ở Chicago, trong khi hoạt động bán đầu cơ và đồng đô la mạnh hơn đã đẩy giá ngũ cốc xuống mức thấp mới.",
+      "image": "https://www.agrolatam.com/files/image/85/85730/6b230722280c0_600_315!.jpg?s=ca466edc67eddae24ec0814ce2d80907&d=1797457929",
+      "link": "https://www.agrolatam.com/usa/news/chicago-grain-prices-corn-wheat-dollar-export-demand/",
+      "source": "AgroLatam",
+      "category": "agri",
+      "published": "2026-12-17 04:51"
     },
     {
       "id": "1bencp2",
@@ -539,17 +550,6 @@
       "source": "FOREX.com",
       "category": "metal",
       "published": "2026-12-15 16:20"
-    },
-    {
-      "id": "1vmlvox",
-      "title": "Platinum Industrial Demand Diversity",
-      "title_vi": "Sự đa dạng về nhu cầu công nghiệp bạch kim",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeXRKelc5akRUU0xuR01DeDRvcXg0eGd5ZTB2alF4ekZKdDBUUTF4aThmaGhtTzZfMXVrZWkwRHZSclg4Mm5QWndITUtUNzlUekJMNVpZOEZjQm1ZV2h6Tk56MlBVd3lvZVRqelJxWk04bE5SSVZueGFwazltVGlIUDQ2WjY3bkE?oc=5",
-      "source": "CME Group",
-      "category": "metal",
-      "published": "2026-12-15 15:00"
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-17 19:04",
+  "updated_at": "2026-12-17 20:01",
   "items": [
+    {
+      "id": "hx03cm",
+      "title": "Shifting AI Tasks Could Help China Ease Power Constraints",
+      "title_vi": "Việc thay đổi nhiệm vụ AI có thể giúp Trung Quốc giảm bớt những hạn chế về quyền lực",
+      "summary_vi": "Một báo cáo mới của New Energy Nexus (NEX) Trung Quốc đã chỉ ra rằng tám cụm điện toán AI quốc gia của Trung Quốc có thể sử dụng tính linh hoạt của khối lượng công việc cho các nhiệm vụ có độ nhạy thấp hơn để giảm chi phí điện năng và trung tâm dữ liệu, giảm tắc nghẽn lưới điện và giảm lượng khí thải. NEX Trung Quốc và Đại học Thanh Hoa",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_dvxqe6lf7h.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Shifting-AI-Tasks-Could-Help-China-Ease-Power-Constraints.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-17 19:30"
+    },
     {
       "id": "u8v589",
       "title": "China’s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
@@ -123,17 +134,6 @@
       "published": "2026-12-17 07:00"
     },
     {
-      "id": "imfjjf",
-      "title": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
-      "title_vi": "Tại sao khoản đầu tư 4 tỷ USD của Trung Quốc vào mỏ khí đốt lớn nhất thế giới không mang lại kết quả",
-      "summary_vi": "Với vị thế của Qatar là 'Đồng minh lớn ngoài NATO', tin tức tuần trước cho biết Công ty Kỹ thuật Dầu khí Ngoài khơi Trung Quốc (COOEC) đã bắt đầu xây dựng hai giàn nén ngoài khơi cho ngành sản xuất khí tự nhiên hóa lỏng (LNG) bền vững ở mỏ phía Bắc (NFPS) của tiểu vương quốc này.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_gv7ok6aulo.jpg",
-      "link": "https://oilprice.com/Energy/Natural-Gas/Why-Chinas-4bn-Push-Into-the-Worlds-Largest-Gas-Field-Isnt-Paying-Off.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-17 07:00"
-    },
-    {
       "id": "fqzyex",
       "title": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report",
       "title_vi": "Giá vàng và bạc giảm khi đồng đô la Mỹ kiểm tra mức cao hàng năm, Phố Wall phục hồi - Báo cáo của Kitco PM",
@@ -143,6 +143,17 @@
       "source": "Kitco",
       "category": "metal",
       "published": "2026-12-17 05:14"
+    },
+    {
+      "id": "1rec3ga",
+      "title": "Another cold front moves through Houston, bringing cooler temperatures Thursday",
+      "title_vi": "Một đợt không khí lạnh khác di chuyển qua Houston, mang đến nhiệt độ mát mẻ hơn vào thứ Năm",
+      "summary_vi": "Houston ấm lên vào thứ Tư những năm 60 trước khi một đợt không khí lạnh khác đến, với khả năng mưa sẽ quay trở lại vào cuối tuần này.",
+      "image": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/NN3WKALW25EARPH26QF45A2HQE.jpg?api_key=click2houston_85fdeb57f8cd3635",
+      "link": "https://www.click2houston.com/weather/2026/12/15/cold-morning-sunny-afternoon-houston-gets-a-taste-of-winter-before-warming-up/",
+      "source": "Click2Houston",
+      "category": "soft",
+      "published": "2026-12-17 05:11"
     },
     {
       "id": "hsmuvc",
@@ -539,17 +550,6 @@
       "source": "FXEmpire",
       "category": "metal",
       "published": "2026-12-15 20:41"
-    },
-    {
-      "id": "e6qyjd",
-      "title": "The Gray Area Between Business and Power Is Exposing American Industry to Geopolitical Risk",
-      "title_vi": "Khoảng cách giữa doanh nghiệp và quyền lực đang khiến ngành công nghiệp Mỹ gặp rủi ro địa chính trị",
-      "summary_vi": "Kinh tế & Răn đe thương mại",
-      "image": "https://globalsecurityreview.com/wp-content/uploads/2026/12/Pen-over-Tennessees-zinc-works-1024x576.png",
-      "link": "https://globalsecurityreview.com/the-gray-area-between-business-and-power-is-exposing-american-industry-to-geopolitical-risk/",
-      "source": "Global Security Review",
-      "category": "macro",
-      "published": "2026-12-15 20:38"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 10:00",
+  "updated_at": "2026-12-17 11:00",
   "items": [
     {
       "id": "10w8qos",
@@ -44,6 +44,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-17 06:00"
+    },
+    {
+      "id": "fqzyex",
+      "title": "Gold and silver prices decline as U.S. dollar tests yearly highs, Wall Street rebounds – Kitco PM Report",
+      "title_vi": "Giá vàng và bạc giảm khi đồng đô la Mỹ kiểm tra mức cao hàng năm, Phố Wall phục hồi - Báo cáo của Kitco PM",
+      "summary_vi": "(Kitco NewsWire) - Giá vàng và bạc giao ngay thấp hơn trong phiên giao dịch cuối chiều thứ Tư của Hoa Kỳ, mặc dù cả hai kim loại quý này đã phục hồi từ mức thấp trong phiên sau khi đồng đô la Mỹ…",
+      "image": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/5768df25-c265-4c2d-a489-e51917a45667.jpeg",
+      "link": "https://www.kitco.com/news/article/2026-12-16/gold-and-silver-prices-decline-us-dollar-tests-yearly-highs-wall-street",
+      "source": "Kitco",
+      "category": "metal",
+      "published": "2026-12-17 05:14"
     },
     {
       "id": "hsmuvc",
@@ -253,17 +264,6 @@
       "source": "Bloomberg.com",
       "category": "macro",
       "published": "2026-12-16 17:30"
-    },
-    {
-      "id": "o86egs",
-      "title": "Gold, silver slip as strong dollar, Fed rate-hike bets weigh",
-      "title_vi": "Vàng, bạc trượt giá khi đồng đô la mạnh, đặt cược tăng lãi suất của Fed đè nặng",
-      "summary_vi": "Vàng giao ngay giảm 1,19% xuống 3.660 USD / ounce và bạc giảm 1,82% xuống 42 USD trước doanh số bán lẻ của Mỹ, quyết định của ngân hàng trung ương | Anadolu",
-      "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/16/thumbs_b_c_eae8d53bc7cc3770c4e4cbdab8267def.jpg",
-      "link": "https://www.aa.com.tr/en/economy/gold-silver-slip-as-strong-dollar-fed-rate-hike-bets-weigh/4161104",
-      "source": "Anadolu Ajansı",
-      "category": "metal",
-      "published": "2026-12-16 17:22"
     },
     {
       "id": "1jdfnk1",

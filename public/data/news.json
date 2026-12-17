@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-17 11:00",
+  "updated_at": "2026-12-17 12:01",
   "items": [
+    {
+      "id": "gl39r1",
+      "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
+      "title_vi": "Đồng tiếp tục phục hồi khi cổ phiếu công nghệ phục hồi thúc đẩy nhu cầu",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-17/copper-extends-rebound-as-rally-in-tech-stocks-bolsters-demand",
+      "source": "Bloomberg.com",
+      "category": "metal",
+      "published": "2026-12-17 10:11"
+    },
     {
       "id": "10w8qos",
       "title": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
@@ -539,17 +550,6 @@
       "source": "FXEmpire",
       "category": "metal",
       "published": "2026-12-15 18:14"
-    },
-    {
-      "id": "1shq69f",
-      "title": "Mapping the Market: US natural gas prices may be set to rise further",
-      "title_vi": "Lập bản đồ thị trường: Giá khí đốt tự nhiên của Mỹ có thể sẽ tăng hơn nữa",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/markets/global-markets-technicals-graphic-2026-12-15/",
-      "source": "Reuters",
-      "category": "energy",
-      "published": "2026-12-15 18:04"
     }
   ]
 }

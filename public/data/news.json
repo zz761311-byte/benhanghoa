@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-17 06:01",
+  "updated_at": "2026-12-17 07:01",
   "items": [
+    {
+      "id": "1miwrds",
+      "title": "Six Weeks That Will Decide Namibia&#039;s Oil Future",
+      "title_vi": "Sáu tuần sẽ quyết định tương lai dầu mỏ của Namibia",
+      "summary_vi": "Hai câu trả lời sẽ có vào cuối tháng 1 sẽ quyết định hướng đi của ngành dầu mỏ Namibia. TotalEnergies cho biết quyết định đầu tư cuối cùng (FID) vào Sao Kim, một dự án mà Bloomberg cho biết sẽ sản xuất khoảng 160.000 thùng mỗi ngày, phải đến trước năm 2027.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_01dlp64yn5.jpg",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Six-Weeks-That-Will-Decide-Namibias-Oil-Future.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-17 07:00"
+    },
+    {
+      "id": "imfjjf",
+      "title": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
+      "title_vi": "Tại sao khoản đầu tư 4 tỷ USD của Trung Quốc vào mỏ khí đốt lớn nhất thế giới không mang lại kết quả",
+      "summary_vi": "Với vị thế của Qatar là 'Đồng minh lớn ngoài NATO', tin tức tuần trước cho biết Công ty Kỹ thuật Dầu khí Ngoài khơi Trung Quốc (COOEC) đã bắt đầu xây dựng hai giàn nén ngoài khơi cho ngành sản xuất khí tự nhiên hóa lỏng (LNG) bền vững ở mỏ phía Bắc (NFPS) của tiểu vương quốc này.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-16_gv7ok6aulo.jpg",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Why-Chinas-4bn-Push-Into-the-Worlds-Largest-Gas-Field-Isnt-Paying-Off.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-17 07:00"
+    },
     {
       "id": "q2hfz0",
       "title": "Oil Glut Forecasts Face a Major Wild Card in 2027",
@@ -11,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-17 06:00"
+    },
+    {
+      "id": "1bencp2",
+      "title": "Oil and gas activity growth eases as costs rise, delivery times lengthen",
+      "title_vi": "Tăng trưởng hoạt động dầu khí giảm bớt khi chi phí tăng, thời gian giao hàng kéo dài",
+      "summary_vi": "Hoạt động trong lĩnh vực dầu khí còn mở rộng hơn nữa trong quý 4 năm 2026, theo các nhà điều hành dầu khí trả lời Khảo sát Năng lượng của Fed ở Dallas.",
+      "image": "https://www.dallasfed.org/-/media/Images/components/carousel/energy/derrick2-pri.jpg",
+      "link": "https://www.dallasfed.org/research/surveys/des/2026/2604",
+      "source": "Federal Reserve Bank of Dallas",
+      "category": "energy",
+      "published": "2026-12-17 03:18"
     },
     {
       "id": "1lc5ugw",
@@ -68,17 +101,6 @@
       "published": "2026-12-17 00:30"
     },
     {
-      "id": "148ffp8",
-      "title": "Argentina&#039;s Shale Boom Leaves Its Refineries Short of Heavy Crude",
-      "title_vi": "Sự bùng nổ đá phiến ở Argentina khiến các nhà máy lọc dầu thiếu dầu thô nặng",
-      "summary_vi": "Lần đầu tiên kể từ năm 2018, YPF do nhà nước Argentina điều hành đang xem xét nhập khẩu dầu thô, vì sản lượng đá phiến kỷ lục của Vaca Muerta là dầu nhẹ và dầu thô nặng mà các nhà máy lọc dầu mà họ xây dựng để vận hành đang cạn kiệt. YPF đang xem xét loại dầu thô nặng, có hàm lượng lưu huỳnh thấp để thay thế",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-16_nfu09byodf.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Argentinas-Shale-Boom-Leaves-Its-Refineries-Short-of-Heavy-Crude.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-17 00:30"
-    },
-    {
       "id": "jtyfgv",
       "title": "Law firm Paul Weiss defeats bid to disqualify it from sugar price-fixing defense",
       "title_vi": "Công ty luật Paul Weiss đánh bại nỗ lực loại bỏ nó khỏi vụ kiện ấn định giá đường",
@@ -88,17 +110,6 @@
       "source": "Reuters",
       "category": "soft",
       "published": "2026-12-17 00:23"
-    },
-    {
-      "id": "8phcmb",
-      "title": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia",
-      "title_vi": "Hội nghị thượng đỉnh G20 phơi bày sự chia rẽ sâu sắc giữa Trump và châu Âu về Nga",
-      "summary_vi": "Các nhà lãnh đạo thế giới đã trực tiếp thách thức Tổng thống Nga Vladimir Putin về cuộc chiến ở Ukraine, bác bỏ lời biện minh của Moscow về cuộc xâm lược và thúc ép ông phải chấm dứt cuộc chiến. Putin phát biểu tại hội nghị thượng đỉnh G20 vào ngày 14 tháng 12 qua liên kết video từ Moscow, phản bác",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-15_qb5ezdhk7b.jpg",
-      "link": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-17 00:00"
     },
     {
       "id": "1f52wh0",
@@ -539,17 +550,6 @@
       "source": "CME Group",
       "category": "metal",
       "published": "2026-12-15 15:00"
-    },
-    {
-      "id": "14yg0fo",
-      "title": "Corn Prices Steady on Global Exchanges, 15 Dec 2026",
-      "title_vi": "Giá ngô ổn định trên các sàn giao dịch toàn cầu, ngày 15 tháng 12 năm 2026",
-      "summary_vi": "Giá ngô ổn định quanh mức 0,25 EUR/kg FOB Pháp, với lượng tồn kho cao và xuất khẩu yếu được bù đắp bởi nhu cầu tiền mặt vững chắc và rủi ro thời tiết; triển vọng giảm nhẹ.",
-      "image": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/6cc976a2-ba70-412a-1d3d-227db9f02b00/og",
-      "link": "https://commodity-board.com/corn-prices-stabilise-on-futures-exchanges-as-usda-stocks-weigh",
-      "source": "CMB News",
-      "category": "agri",
-      "published": "2026-12-15 14:46"
     }
   ]
 }

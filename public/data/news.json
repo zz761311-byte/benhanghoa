@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 02:00",
+  "updated_at": "2026-12-18 02:24",
   "items": [
     {
       "id": "1utcq2e",
@@ -11,6 +11,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-18 02:00"
+    },
+    {
+      "id": "5hbpxe",
+      "title": "Copper price surges back above $12,000 as short sellers retreat",
+      "title_vi": "Giá đồng tăng trở lại trên 12.000 USD khi người bán khống rút lui",
+      "summary_vi": "Freeport-McMoRan và Southern Copper đã dẫn đầu sự phục hồi của các công ty khai thác sau đợt phục hồi của cổ phiếu công nghệ và đồng đô la yếu hơn đã ép các nhà đầu cơ đặt cược vào kim loại này.",
+      "image": "https://www.mining.com/wp-content/uploads/2025/03/copper-small-AdobeStock_by-Parilov-scaled-1.jpg",
+      "link": "https://www.mining.com/copper-price-surges-back-above-12000-as-short-sellers-retreat/",
+      "source": "Mining.com",
+      "category": "metal",
+      "published": "2026-12-18 01:48"
     },
     {
       "id": "1y2zdip",
@@ -222,6 +233,17 @@
       "published": "2026-12-17 04:51"
     },
     {
+      "id": "1whu42g",
+      "title": "Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation",
+      "title_vi": "Vàng ổn định khi các nhà giao dịch cân nhắc giá dầu thấp hơn và lạm phát ổn định ở Mỹ",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-15/gold-steadies-as-traders-weigh-lower-oil-and-sticky-us-inflation",
+      "source": "Bloomberg.com",
+      "category": "macro",
+      "published": "2026-12-17 04:39"
+    },
+    {
       "id": "1xp6qpy",
       "title": "Corn and wheat prices retreat as soybean crush expands",
       "title_vi": "Giá ngô và lúa mì giảm do nhu cầu đậu nành tăng",
@@ -244,23 +266,12 @@
       "published": "2026-12-17 03:18"
     },
     {
-      "id": "kkmpf4",
-      "title": "Gold to recover to $4,100 in 2027, silver to outperform and hit $50 – Commerzbank",
-      "title_vi": "Vàng sẽ phục hồi lên 4.100 USD vào năm 2027, bạc sẽ vượt trội hơn và đạt 50 USD - Commerzbank",
-      "summary_vi": "Lưu ý của biên tập viên: Triển vọng hàng năm của Kitco News là loạt bài xã luận hàng đầu của chúng tôi. Phiên bản 2027 quy tụ các nhà phân tích, nhà kinh tế, giám đốc điều hành khai thác mỏ và nhà quản lý danh mục đầu tư để xem xét những gì ở phía trước…",
-      "image": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/ebe93c34-8698-4e3e-9767-3cbcec306615.jpeg",
-      "link": "https://www.kitco.com/news/article/2026-12-16/gold-recover-4100-2027-silver-outperform-and-hit-50-commerzbank",
-      "source": "Kitco",
-      "category": "metal",
-      "published": "2026-12-17 03:00"
-    },
-    {
-      "id": "o27fuh",
-      "title": "Copper Price December 17 2026",
-      "title_vi": "Giá đồng ngày 17 tháng 12 năm 2026",
-      "summary_vi": "Hợp đồng tương lai đồng ngày 27 tháng 3 sẽ kết thúc vào ngày 17 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
-      "image": "https://robinhood.com/api/public/og/event?id=c6449f69-3237-48cd-be84-a41adc03147c",
-      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/copper-price-december-17-2026-dec-17-2026/",
+      "id": "1ybwqh3",
+      "title": "Palladium Price December 17 2026",
+      "title_vi": "Giá Palladium ngày 17 tháng 12 năm 2026",
+      "summary_vi": "Hợp đồng tương lai palladium ngày 27 tháng 3 sẽ kết thúc vào ngày 17 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
+      "image": "https://robinhood.com/api/public/og/event?id=b303e5a0-194b-4061-90d4-5f49fa3b98d6",
+      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/palladium-price-december-17-2026-dec-17-2026/",
       "source": "Robinhood",
       "category": "metal",
       "published": "2026-12-17 02:32"
@@ -539,17 +550,6 @@
       "source": "Anadolu Ajansı",
       "category": "energy",
       "published": "2026-12-16 00:36"
-    },
-    {
-      "id": "3uad0a",
-      "title": "CONNECT WITH MARKET-MAKING FIRMS FOR GRAINS AND OILSEED PRODUCTS",
-      "title_vi": "KẾT NỐI VỚI CÁC DOANH NGHIỆP THỊ TRƯỜNG VẬT LIỆU VÀ SẢN PHẨM HẠT DẦU",
-      "summary_vi": "Giao dịch hoặc phòng ngừa rủi ro với nhiều hợp đồng tương lai và quyền chọn hàng hóa nông nghiệp của CME Group, bao gồm ngũ cốc và hạt có dầu, vật nuôi, sữa và lâm sản.",
-      "image": "https://www.cmegroup.com/content/dam/cmegroup/markets/agriculture/images/grain-oilseed-pgp-leadspace.jpg",
-      "link": "https://www.cmegroup.com/markets/agriculture/grain-and-oilseed",
-      "source": "CME Group",
-      "category": "agri",
-      "published": "2026-12-16 00:22"
     }
   ]
 }

@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-17 23:01",
+  "updated_at": "2026-12-18 00:00",
   "items": [
+    {
+      "id": "1dpttzc",
+      "title": "The Nuclear Startup Betting Lasers Can Make Uranium Enrichment Cheaper",
+      "title_vi": "Laser cá cược khởi nghiệp hạt nhân có thể làm cho việc làm giàu uranium rẻ hơn",
+      "summary_vi": "Công ty làm giàu bằng laser cây nhà lá vườn duy nhất của Mỹ đã kết thúc ngày đầu tiên giao dịch với mức tăng 17% (giảm một nửa mức tăng trước đó) và Giám đốc điều hành của công ty nói với các nhà đầu tư rằng công ty hiện đang làm giàu uranium tại cơ sở thử nghiệm Oak Ridge và sẽ có kết quả \"trong những tháng tới.\" Công nghệ LIS",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_a2z6jmg1rk.jpg",
+      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Nuclear-Startup-Betting-Lasers-Can-Make-Uranium-Enrichment-Cheaper.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-18 00:00"
+    },
+    {
+      "id": "1o0ue35",
+      "title": "Global Coffee Market Outlook: Record Production, Persistent Risks",
+      "title_vi": "Triển vọng thị trường cà phê toàn cầu: Sản lượng kỷ lục, rủi ro dai dẳng",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://dailycoffeenews.com/2026/12/17/global-coffee-market-outlook-record-production-persistent-risks/",
+      "source": "Daily Coffee News by Roast Magazine",
+      "category": "soft",
+      "published": "2026-12-17 23:58"
+    },
+    {
+      "id": "f884y4",
+      "title": "IEA: India&#039;s Coal Demand to Top 1.6 Billion Tons by 2031",
+      "title_vi": "IEA: Nhu cầu than của Ấn Độ đạt 1,6 tỷ tấn vào năm 2031",
+      "summary_vi": "Tăng trưởng nhu cầu than toàn cầu dự kiến ​​sẽ không thay đổi sau khi tăng lên mức cao kỷ lục trong năm nay, nhưng Ấn Độ vẫn sẽ là nguồn tăng trưởng nhu cầu ngày càng quan trọng vào năm 2031, với nhu cầu than có thể đạt 1,6 tỷ tấn vào năm 2031, tăng gần 20% so với mức hiện tại, Interna cho biết.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_sqd0auhbl1.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Indias-Coal-Demand-to-Top-16-Billion-Tons-by-2031.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-17 23:30"
+    },
+    {
+      "id": "1oflvds",
+      "title": "What's in a Gallon of Gas",
+      "title_vi": "Có gì trong một gallon xăng",
+      "summary_vi": "",
+      "image": "https://civicmedia.us/assets/i/civic-minute-500x500-1.original.jpg",
+      "link": "https://civicmedia.us/shows/civic-minute/2026/12/17/civic-minute-022",
+      "source": "Civic Media",
+      "category": "energy",
+      "published": "2026-12-17 23:06"
+    },
     {
       "id": "k629lz",
       "title": "Bank of England Holds at 4% but Says a February Hike Is Possible",
@@ -90,17 +134,6 @@
       "published": "2026-12-17 19:30"
     },
     {
-      "id": "u8v589",
-      "title": "China’s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
-      "title_vi": "Lượng khí thải carbon của Trung Quốc có thể giảm lần đầu tiên sau một thập kỷ do nhu cầu dầu sụt giảm",
-      "summary_vi": "Các nhà phân tích và nhà nghiên cứu cho biết, lượng khí thải của Trung Quốc dự kiến ​​​​sẽ giảm trong năm nay lần đầu tiên sau một thập kỷ, do mức tiêu thụ dầu sụt giảm và sự gia tăng năng lượng tái tạo bù đắp cho sự gia tăng nhẹ lượng khí thải liên quan đến than. Ngay cả với sự sụt giảm phát thải dự kiến ​​từ Trung Quốc, thế giới",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_xlqot80pwd.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Carbon-Emissions-Set-for-First-Drop-in-a-Decade-as-Oil-Demand-Slumps.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-17 18:00"
-    },
-    {
       "id": "1o8d03r",
       "title": "Gold Prices Recover as Stronger US Dollar and Expectations of Further Fed Rate Hikes Limit Gains",
       "title_vi": "Giá vàng phục hồi khi đồng đô la Mỹ mạnh hơn và kỳ vọng về việc tăng lãi suất tiếp theo của Fed sẽ hạn chế mức tăng",
@@ -110,17 +143,6 @@
       "source": "Yahoo Finance",
       "category": "metal",
       "published": "2026-12-17 17:22"
-    },
-    {
-      "id": "113t2xu",
-      "title": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
-      "title_vi": "Giá LNG tăng vọt đẩy nhu cầu than toàn cầu lên mức cao kỷ lục khác",
-      "summary_vi": "Giá LNG tăng vọt trong bối cảnh xung đột ở Trung Đông đang thúc đẩy nhu cầu than toàn cầu lên mức cao kỷ lục khác trong năm nay, Cơ quan Năng lượng Quốc tế (IEA) cho biết trong báo cáo thường niên về Than 2026 hôm thứ Năm. Nhu cầu than toàn cầu dự kiến ​​tăng nhẹ từ năm 2025 và đạt kỷ lục",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_s1aweap6rb.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-17 16:45"
     },
     {
       "id": "1u6uhcd",
@@ -222,12 +244,12 @@
       "published": "2026-12-17 03:00"
     },
     {
-      "id": "1ybwqh3",
-      "title": "Palladium Price December 17 2026",
-      "title_vi": "Giá Palladium ngày 17 tháng 12 năm 2026",
-      "summary_vi": "Hợp đồng tương lai palladium ngày 27 tháng 3 sẽ kết thúc vào ngày 17 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
-      "image": "https://robinhood.com/api/public/og/event?id=b303e5a0-194b-4061-90d4-5f49fa3b98d6",
-      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/palladium-price-december-17-2026-dec-17-2026/",
+      "id": "o27fuh",
+      "title": "Copper Price December 17 2026",
+      "title_vi": "Giá đồng ngày 17 tháng 12 năm 2026",
+      "summary_vi": "Hợp đồng tương lai đồng ngày 27 tháng 3 sẽ kết thúc vào ngày 17 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
+      "image": "https://robinhood.com/api/public/og/event?id=c6449f69-3237-48cd-be84-a41adc03147c",
+      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/copper-price-december-17-2026-dec-17-2026/",
       "source": "Robinhood",
       "category": "metal",
       "published": "2026-12-17 02:32"
@@ -528,28 +550,6 @@
       "source": "CNBC",
       "category": "energy",
       "published": "2026-12-15 23:35"
-    },
-    {
-      "id": "xo8skx",
-      "title": "COMMODITIES 2027: Geopolitical tailwinds to buoy Atlantic thermal coal market; keeping buyers cautious",
-      "title_vi": "HÀNG HÓA 2027: Những cơn gió thuận lợi về địa chính trị sẽ thúc đẩy thị trường than nhiệt Đại Tây Dương; giữ người mua thận trọng",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.spglobal.com/energy/en/news-research/latest-news/coal/121526-commodities-2027-geopolitical-tailwinds-to-buoy-atlantic-thermal-coal-market-keeping-buyers-cautious",
-      "source": "S&P Global",
-      "category": "macro",
-      "published": "2026-12-15 23:11"
-    },
-    {
-      "id": "1qgpawr",
-      "title": "Design Details: Coffee Grounds in the FLTR Sculptural Stool",
-      "title_vi": "Chi tiết thiết kế: Bã cà phê trên ghế đẩu điêu khắc FLTR",
-      "summary_vi": "Chào mừng bạn đến với Chi tiết thiết kế, một tính năng biên tập đang diễn ra trên Daily Coffee News tập trung vào các ví dụ riêng lẻ về kiến ​​trúc quán cà phê, thiết kế nội thất, thiết kế bao bì hoặc thương hiệu. Nếu bạn là một...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/15/design-details-coffee-grounds-in-the-fltr-sculptural-stool/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-15 21:38"
     }
   ]
 }

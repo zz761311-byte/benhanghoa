@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-18 15:00",
+  "updated_at": "2026-12-18 16:00",
   "items": [
+    {
+      "id": "10803kp",
+      "title": "Goldman Sachs Warns of Prolonged Pain for Oil Shippers",
+      "title_vi": "Goldman Sachs cảnh báo nỗi đau kéo dài cho các chủ hàng dầu",
+      "summary_vi": "Goldman Sachs dự báo chi phí vận chuyển hàng hóa cho vận tải hàng hải sẽ vẫn tăng cao cho đến khi chiến tranh ở Trung Đông kết thúc, trích dẫn giá cước tàu chở dầu tăng vọt trong bối cảnh vận chuyển hàng hóa từ tàu này sang tàu khác và các cuộc tấn công vào tàu thuyền ở Vịnh Ba Tư. “Giá cước vận tải vẫn cao vì xung đột ở Trung Đông",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-18_t8clia4uq7.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Warns-of-Prolonged-Pain-for-Oil-Shippers.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-18 15:30"
+    },
     {
       "id": "1vvqrhv",
       "title": "Why Oil Prices Could Remain Stubbornly High in 2027",
@@ -90,6 +101,17 @@
       "published": "2026-12-18 05:00"
     },
     {
+      "id": "1ffo6x1",
+      "title": "Five Turning Points in Silver Prices Over the Last Decade",
+      "title_vi": "Năm bước ngoặt của giá bạc trong thập kỷ qua",
+      "summary_vi": "Từ đợt bán tháo do đại dịch đến đợt đảo chiều năm 2026, năm bước ngoặt giải thích giá bạc đã thay đổi như thế nào trong một thập kỷ.",
+      "image": "https://goldsilver.com/wp-content/uploads/2026/12/silver-turning-points-bullion-feature.jpg",
+      "link": "https://goldsilver.com/industry-news/article/silver-price-turning-points/",
+      "source": "GoldSilver",
+      "category": "metal",
+      "published": "2026-12-18 04:45"
+    },
+    {
       "id": "1e6wbm8",
       "title": "Asia Set to Drive Coal Consumption to Record High in 2027",
       "title_vi": "Châu Á dự kiến ​​sẽ thúc đẩy mức tiêu thụ than lên mức cao kỷ lục vào năm 2027",
@@ -99,17 +121,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-18 04:00"
-    },
-    {
-      "id": "gxr2zr",
-      "title": "Russia’s Refineries Run at Half Capacity as Fuel Shortages Deepen",
-      "title_vi": "Các nhà máy lọc dầu của Nga hoạt động với một nửa công suất do tình trạng thiếu nhiên liệu ngày càng trầm trọng",
-      "summary_vi": "Các nhà máy lọc dầu của Nga vẫn đang xử lý dầu thô với gần một nửa công suất danh nghĩa trong tháng 12, với tới 10 cơ sở lớn đóng cửa sau các cuộc tấn công bằng máy bay không người lái của Ukraine, khiến một trong những nhà sản xuất dầu lớn nhất thế giới ngày càng phụ thuộc vào nhiên liệu nhập khẩu. Nhà máy lọc dầu",
-      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Refineries-Run-at-Half-Capacity-as-Fuel-Shortages-Deepen.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-18 03:00"
     },
     {
       "id": "1y83su",
@@ -365,12 +376,12 @@
       "published": "2026-12-17 03:18"
     },
     {
-      "id": "1ybwqh3",
-      "title": "Palladium Price December 17 2026",
-      "title_vi": "Giá Palladium ngày 17 tháng 12 năm 2026",
-      "summary_vi": "Hợp đồng tương lai palladium ngày 27 tháng 3 sẽ kết thúc vào ngày 17 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
-      "image": "https://robinhood.com/api/public/og/event?id=b303e5a0-194b-4061-90d4-5f49fa3b98d6",
-      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/palladium-price-december-17-2026-dec-17-2026/",
+      "id": "o27fuh",
+      "title": "Copper Price December 17 2026",
+      "title_vi": "Giá đồng ngày 17 tháng 12 năm 2026",
+      "summary_vi": "Hợp đồng tương lai đồng ngày 27 tháng 3 sẽ kết thúc vào ngày 17 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
+      "image": "https://robinhood.com/api/public/og/event?id=c6449f69-3237-48cd-be84-a41adc03147c",
+      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/copper-price-december-17-2026-dec-17-2026/",
       "source": "Robinhood",
       "category": "metal",
       "published": "2026-12-17 02:32"
@@ -539,17 +550,6 @@
       "source": "FXEmpire",
       "category": "energy",
       "published": "2026-12-16 13:26"
-    },
-    {
-      "id": "7ai7i0",
-      "title": "Indonesia Says US Tariffs Cut to 18% in Revised Trade Deal",
-      "title_vi": "Indonesia cho biết thuế quan của Mỹ cắt giảm xuống 18% trong thỏa thuận thương mại sửa đổi",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-amends-us-trade-deal-to-ensure-tariffs-don-t-go-higher",
-      "source": "Bloomberg.com",
-      "category": "macro",
-      "published": "2026-12-16 13:08"
     }
   ]
 }

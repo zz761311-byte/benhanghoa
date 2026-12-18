@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 13:00",
+  "updated_at": "2026-12-18 14:01",
   "items": [
     {
       "id": "d5udre",
@@ -99,6 +99,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-18 03:00"
+    },
+    {
+      "id": "1y83su",
+      "title": "Is Palladium Going to Go Up in Price? What the Supply Data Says and What Nobody Can Promise",
+      "title_vi": "Palladium có tăng giá không? Dữ liệu nguồn cung nói lên điều gì và không ai có thể hứa hẹn điều gì",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://moneymetalsexchange.medium.com/is-palladium-going-to-go-up-in-price-what-the-supply-data-says-and-what-nobody-can-promise-31e2fbde3fa4",
+      "source": "Medium",
+      "category": "metal",
+      "published": "2026-12-18 02:56"
     },
     {
       "id": "1s2kgu9",
@@ -343,12 +354,12 @@
       "published": "2026-12-17 03:18"
     },
     {
-      "id": "1ybwqh3",
-      "title": "Palladium Price December 17 2026",
-      "title_vi": "Giá Palladium ngày 17 tháng 12 năm 2026",
-      "summary_vi": "Hợp đồng tương lai palladium ngày 27 tháng 3 sẽ kết thúc vào ngày 17 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
-      "image": "https://robinhood.com/api/public/og/event?id=b303e5a0-194b-4061-90d4-5f49fa3b98d6",
-      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/palladium-price-december-17-2026-dec-17-2026/",
+      "id": "o27fuh",
+      "title": "Copper Price December 17 2026",
+      "title_vi": "Giá đồng ngày 17 tháng 12 năm 2026",
+      "summary_vi": "Hợp đồng tương lai đồng ngày 27 tháng 3 sẽ kết thúc vào ngày 17 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
+      "image": "https://robinhood.com/api/public/og/event?id=c6449f69-3237-48cd-be84-a41adc03147c",
+      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/copper-price-december-17-2026-dec-17-2026/",
       "source": "Robinhood",
       "category": "metal",
       "published": "2026-12-17 02:32"
@@ -539,17 +550,6 @@
       "source": "S&P Global",
       "category": "energy",
       "published": "2026-12-16 12:23"
-    },
-    {
-      "id": "1thg1qs",
-      "title": "Wheat Market Rallies Face Resistance as Weather and Geopolitical Factors Collide",
-      "title_vi": "Các đợt tăng giá của thị trường lúa mì phải đối mặt với sự kháng cự khi các yếu tố thời tiết và địa chính trị xung đột",
-      "summary_vi": "Thị trường ngũ cốc gần đây đã ghi nhận mức tăng vững chắc đối với lúa mì, ngô và đậu nành, tuy nhiên giá lúa mì kỳ hạn mùa đông đỏ (HRW) tiếp tục gặp phải lực cản kỹ thuật. Giám đốc trang trại KC Sheperd gần đây...",
-      "image": "https://oklahomafarmreport.linkedupradio.com/assets/images/wordpress/2cd601832aad/toddhubbs12-1024x687-595a27c81104dea8204e.jpg",
-      "link": "https://oklahomafarmreport.com/ag-news-blog/939570/wheat-market-rallies-face-resistance-as-weather-and-geopolitical-factors-collide",
-      "source": "Oklahoma Farm Report",
-      "category": "agri",
-      "published": "2026-12-16 10:24"
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-18 12:00",
+  "updated_at": "2026-12-18 13:00",
   "items": [
+    {
+      "id": "d5udre",
+      "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+      "title_vi": "Giá dầu tăng 5% mỗi tuần khi Iran gia tăng các cuộc tấn công tàu chở dầu",
+      "summary_vi": "Các cuộc tấn công tăng cường nhằm vào các tàu chở dầu ở eo biển Hormuz trong tuần này đã thúc đẩy sự đảo ngược xu hướng giảm giá dầu thô so với đầu tháng này, do những dự đoán về tình trạng dư thừa đã ảnh hưởng đến an ninh nguồn cung. Vào thời điểm viết bài, dầu thô Brent đang giao dịch ở mức 89,31 USD/thùng và chúng tôi",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_cvqo8rony3.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-18 12:50"
+    },
     {
       "id": "n8dexy",
       "title": "Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply",
@@ -99,17 +110,6 @@
       "source": "Kitco",
       "category": "metal",
       "published": "2026-12-18 02:32"
-    },
-    {
-      "id": "1utcq2e",
-      "title": "U.S. Nuclear Technology Gains Ground in Central Asia",
-      "title_vi": "Công nghệ hạt nhân của Hoa Kỳ có chỗ đứng ở Trung Á",
-      "summary_vi": "Tin tức về việc mở rộng TRIPP có lẽ đã làm lu mờ một diễn biến quan trọng hơn tại hội nghị thượng đỉnh G20 về quan hệ Mỹ-Trung Á - sự quan tâm ngày càng tăng của Kazakhstan và Uzbekistan đối với công nghệ hạt nhân mô-đun nhỏ (SMR) của Mỹ. Tâm điểm truyền thông ngày 15/12 là",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-17_mbcbctylje.jpg",
-      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/US-Nuclear-Technology-Gains-Ground-in-Central-Asia.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-18 02:00"
     },
     {
       "id": "5hbpxe",
@@ -343,12 +343,12 @@
       "published": "2026-12-17 03:18"
     },
     {
-      "id": "o27fuh",
-      "title": "Copper Price December 17 2026",
-      "title_vi": "Giá đồng ngày 17 tháng 12 năm 2026",
-      "summary_vi": "Hợp đồng tương lai đồng ngày 27 tháng 3 sẽ kết thúc vào ngày 17 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
-      "image": "https://robinhood.com/api/public/og/event?id=c6449f69-3237-48cd-be84-a41adc03147c",
-      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/copper-price-december-17-2026-dec-17-2026/",
+      "id": "1ybwqh3",
+      "title": "Palladium Price December 17 2026",
+      "title_vi": "Giá Palladium ngày 17 tháng 12 năm 2026",
+      "summary_vi": "Hợp đồng tương lai palladium ngày 27 tháng 3 sẽ kết thúc vào ngày 17 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
+      "image": "https://robinhood.com/api/public/og/event?id=b303e5a0-194b-4061-90d4-5f49fa3b98d6",
+      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/palladium-price-december-17-2026-dec-17-2026/",
       "source": "Robinhood",
       "category": "metal",
       "published": "2026-12-17 02:32"

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 20:01",
+  "updated_at": "2026-12-19 20:22",
   "items": [
     {
       "id": "1mjfm2p",
@@ -22,6 +22,17 @@
       "source": "Oil & Gas Journal",
       "category": "energy",
       "published": "2026-12-19 07:37"
+    },
+    {
+      "id": "1ybjsbd",
+      "title": "Major Russian Oil Refinery Ablaze After Reported Drone Strike",
+      "title_vi": "Nhà máy lọc dầu lớn của Nga bốc cháy sau khi có báo cáo về cuộc tấn công của máy bay không người lái",
+      "summary_vi": "Nhà máy lọc dầu Ilsky của Nga bốc cháy sau một cuộc tấn công bằng máy bay không người lái được báo cáo - đòn mới nhất vào cơ sở hạ tầng lọc dầu của Moscow.",
+      "image": "https://static.kyivpost.com/storage/2026/06/28/a20173b7cd40b175d28b2fc47b4b2ffa.jpeg?w=1200&q=90&f=jpg",
+      "link": "https://www.kyivpost.com/post/93419",
+      "source": "Kyiv Post",
+      "category": "energy",
+      "published": "2026-12-19 07:08"
     },
     {
       "id": "dmln63",
@@ -539,17 +550,6 @@
       "source": "CMB News",
       "category": "soft",
       "published": "2026-12-17 09:00"
-    },
-    {
-      "id": "1jismnw",
-      "title": "USDA forecasts 2026/27 world coffee output at 191.6 million bags",
-      "title_vi": "USDA dự báo sản lượng cà phê thế giới niên vụ 2026/27 đạt 191,6 triệu bao",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
-      "source": "Comunicaffe International",
-      "category": "soft",
-      "published": "2026-12-17 06:59"
     }
   ]
 }

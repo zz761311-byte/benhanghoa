@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 01:01",
+  "updated_at": "2026-12-20 02:00",
   "items": [
     {
       "id": "vtrapr",
@@ -519,6 +519,17 @@
       "published": "2026-12-17 21:07"
     },
     {
+      "id": "16ov6ix",
+      "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
+      "title_vi": "Giá khí đốt châu Âu phục hồi khi mức lưu trữ giảm xuống 56%",
+      "summary_vi": "Giá khí đốt ở châu Âu tăng 1,7% do kho dự trữ của EU giảm xuống mức đầy 56%, trong đó Đức ở mức 44,8% và những đợt rét đậm ở châu Á đe dọa thắt chặt thị trường LNG.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-17_weug475m9o.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Rebound-as-Storage-Levels-Dip-to-56.html",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "category": "energy",
+      "published": "2026-12-17 20:30"
+    },
+    {
       "id": "1xuecu5",
       "title": "Silver Outlook: Improving risk appetite puts squeeze in play",
       "title_vi": "Triển vọng Bạc: Cải thiện khẩu vị rủi ro sẽ tạo ra sức ép",
@@ -539,17 +550,6 @@
       "source": "WeatherBug",
       "category": "soft",
       "published": "2026-12-17 15:45"
-    },
-    {
-      "id": "p201ex",
-      "title": "Volatility Remains Key Theme for Agriculture Markets Amid Geopolitical and Weather Concerns",
-      "title_vi": "Biến động vẫn là chủ đề chính cho thị trường nông nghiệp trong bối cảnh lo ngại về địa chính trị và thời tiết",
-      "summary_vi": "Thị trường hàng hóa tiếp tục phản ứng với các cuộc họp báo và bài đăng trên mạng xã hội về cuộc chiến Iran. Tình trạng của eo biển Hormuz vẫn chưa rõ ràng và các mốc thời gian kết thúc xung đột...",
-      "image": "https://oklahomafarmreport.linkedupradio.com/assets/images/wordpress/2cd601832aad/image-51-7a7e6cf42158dba43050.png",
-      "link": "https://oklahomafarmreport.com/ag-news-blog/940949",
-      "source": "Oklahoma Farm Report",
-      "category": "macro",
-      "published": "2026-12-17 14:37"
     }
   ]
 }

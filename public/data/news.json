@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 03:01",
+  "updated_at": "2026-12-20 03:35",
   "items": [
     {
       "id": "m0qozl",
@@ -22,6 +22,17 @@
       "source": "OilPrice",
       "category": "metal",
       "published": "2026-12-20 01:00"
+    },
+    {
+      "id": "k51fj8",
+      "title": "Grain Market Outlook: Technical Selling Hits Wheat and Soybeans Ahead of Key USDA Reports",
+      "title_vi": "Triển vọng thị trường ngũ cốc: Bán hàng kỹ thuật đạt thành công lúa mì và đậu nành trước các báo cáo quan trọng của USDA",
+      "summary_vi": "Giá ngũ cốc và hạt có dầu kỳ hạn thể hiện sự suy yếu trước kỳ nghỉ cuối tuần khi thị trường giảm điểm để kết thúc tuần giao dịch. Trong khi các động lực cơ bản cơ bản thay đổi rất ít, kỹ thuật...",
+      "image": "https://oklahomafarmreport.linkedupradio.com/assets/images/wordpress/2cd601832aad/image-87-1e00a2bdd41ceaaee390.png",
+      "link": "https://oklahomafarmreport.com/ag-news-blog/939092/grain-market-outlook-technical-selling-hits-wheat-and-soybeans-ahead-of-key-usda-reports",
+      "source": "Oklahoma Farm Report",
+      "category": "agri",
+      "published": "2026-12-20 00:15"
     },
     {
       "id": "9q2njh",
@@ -539,17 +550,6 @@
       "source": "Crude Oil Prices Today | OilPrice.com",
       "category": "energy",
       "published": "2026-12-17 20:30"
-    },
-    {
-      "id": "1xuecu5",
-      "title": "Silver Outlook: Improving risk appetite puts squeeze in play",
-      "title_vi": "Triển vọng Bạc: Cải thiện khẩu vị rủi ro sẽ tạo ra sức ép",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.forex.com/ie/news-and-analysis/silver-outlook-improving-risk-appetite-puts-squeeze-in-play/",
-      "source": "FOREX.com",
-      "category": "metal",
-      "published": "2026-12-17 17:09"
     }
   ]
 }

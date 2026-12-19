@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 05:01",
+  "updated_at": "2026-12-20 06:01",
   "items": [
     {
       "id": "kow93v",
@@ -22,6 +22,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-20 03:00"
+    },
+    {
+      "id": "1wa5iux",
+      "title": "Silver Technical Forecast - TalkMarkets",
+      "title_vi": "Dự báo kỹ thuật bạc - TalkMarkets",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://t.co/TGv81JJ4Yu",
+      "source": "Howl.link",
+      "category": "metal",
+      "published": "2026-12-20 02:14"
     },
     {
       "id": "vtrapr",
@@ -539,17 +550,6 @@
       "source": "ICIS",
       "category": "macro",
       "published": "2026-12-17 22:03"
-    },
-    {
-      "id": "1w4nfmi",
-      "title": "CremaLoop Separates Chaff From Grounds with New Dechaffer",
-      "title_vi": "CremaLoop tách Chaff khỏi Ground bằng Dechaffer mới",
-      "summary_vi": "Nhà sản xuất phụ kiện cà phê nhỏ gọn CremaLoop đang tung ra một thiết bị mới có tên Dechaffer có chức năng tách các mảnh vụn và vụn vụn ra khỏi liều lượng cà phê xay trước khi...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/17/cremaloop-separates-chaff-from-grounds-with-new-dechaffer/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-17 21:07"
     }
   ]
 }

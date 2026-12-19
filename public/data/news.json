@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 21:00",
+  "updated_at": "2026-12-19 22:00",
   "items": [
     {
       "id": "1mjfm2p",
@@ -530,6 +530,17 @@
       "published": "2026-12-17 15:45"
     },
     {
+      "id": "3uad0a",
+      "title": "CONNECT WITH MARKET-MAKING FIRMS FOR GRAINS AND OILSEED PRODUCTS",
+      "title_vi": "KẾT NỐI VỚI CÁC DOANH NGHIỆP THỊ TRƯỜNG VẬT LIỆU VÀ SẢN PHẨM HẠT DẦU",
+      "summary_vi": "Giao dịch hoặc phòng ngừa rủi ro với nhiều hợp đồng tương lai và quyền chọn hàng hóa nông nghiệp của CME Group, bao gồm ngũ cốc và hạt có dầu, vật nuôi, sữa và lâm sản.",
+      "image": "https://www.cmegroup.com/content/dam/cmegroup/markets/agriculture/images/grain-oilseed-pgp-leadspace.jpg",
+      "link": "https://www.cmegroup.com/markets/agriculture/grain-and-oilseed",
+      "source": "CME Group",
+      "category": "agri",
+      "published": "2026-12-17 13:00"
+    },
+    {
       "id": "gl39r1",
       "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
       "title_vi": "Đồng tiếp tục phục hồi khi cổ phiếu công nghệ phục hồi thúc đẩy nhu cầu",
@@ -539,17 +550,6 @@
       "source": "Bloomberg.com",
       "category": "metal",
       "published": "2026-12-17 10:11"
-    },
-    {
-      "id": "bdahfn",
-      "title": "Sugar Beet Prices Fall in Central Europe, 17 Dec 2026: EUR 0.53/kg FCA",
-      "title_vi": "Giá củ cải đường tại Trung Âu giảm ngày 17/12/2026: 0,53 EUR/kg FCA",
-      "summary_vi": "Đường trắng từ củ cải tại Trung Âu giảm xuống còn 0,53 EUR/kg FCA, chịu áp lực từ lượng tồn kho cao tại EU và nhu cầu yếu; giá dự kiến sẽ duy trì ổn định trong ngắn hạn.",
-      "image": "https://imagedelivery.net/36XlR1UZca9aYAsKLMcK3A/fc8afdca-e5ed-4910-ca86-b9ecb443da00/og",
-      "link": "https://commodity-board.com/sugar-beet-prices-ease-in-central-europe-on-ample-eu-stocks",
-      "source": "CMB News",
-      "category": "soft",
-      "published": "2026-12-17 09:00"
     }
   ]
 }

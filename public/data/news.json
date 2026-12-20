@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 18:01",
+  "updated_at": "2026-12-20 19:01",
   "items": [
     {
       "id": "17gbk6g",
@@ -376,6 +376,17 @@
       "published": "2026-12-18 19:01"
     },
     {
+      "id": "1rmhd5v",
+      "title": "Live Platinum Price in Swedish Krona (SEK)",
+      "title_vi": "Giá bạch kim trực tiếp bằng Krona Thụy Điển (SEK)",
+      "summary_vi": "Giá bạch kim trực tiếp bằng đồng kronor Thụy Điển (SEK), 24/5. Theo dõi giá bạch kim trên troy ounce, gam và kg trên các thị trường kim loại quý lớn trên thế giới.",
+      "image": "https://goldbroker.com/assets/og/og-image-en.png",
+      "link": "https://goldbroker.com/charts/platinum-price/sek",
+      "source": "GoldBroker",
+      "category": "metal",
+      "published": "2026-12-18 15:00"
+    },
+    {
       "id": "my7osy",
       "title": "The soybean market is trying to tell us something",
       "title_vi": "Thị trường đậu nành đang cố nói với chúng ta điều gì đó",
@@ -539,17 +550,6 @@
       "source": "Oil & Gas Journal",
       "category": "macro",
       "published": "2026-12-18 01:31"
-    },
-    {
-      "id": "16zxvy7",
-      "title": "Early 2027 Price Forecasts Favor Corn Over Soybeans - RFD-TV",
-      "title_vi": "Dự báo giá đầu năm 2027 ưa chuộng ngô hơn đậu nành - RFD-TV",
-      "summary_vi": "Những dự báo giá ban đầu cho thấy ngô có thể đạt được lợi thế cạnh tranh so với đậu nành và bông khi nông dân Mỹ đánh giá các quyết định trồng trọt cho mùa trồng trọt năm 2027.",
-      "image": "https://rfdtv.brightspotgocdn.com/dims4/default/c637b84/2147483647/strip/true/crop/1280x719+0+1/resize/730x410!/quality/90/?url=https%3A%2F%2Fbrightspot-go-k1-rfdtv.s3.us-east-1.amazonaws.com%2Fbrightspot%2F16%2Fb4%2F347977364c9f88240c02e45741f0%2Fcorn-crop-aerial-adobe-stock.png",
-      "link": "https://www.rfdtv.com/early-2027-price-forecasts-favor-corn-over-soybeans",
-      "source": "RFD-TV",
-      "category": "agri",
-      "published": "2026-12-18 01:04"
     }
   ]
 }

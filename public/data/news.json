@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 13:01",
+  "updated_at": "2026-12-20 14:01",
   "items": [
     {
       "id": "76cpyd",
@@ -11,6 +11,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-20 07:00"
+    },
+    {
+      "id": "zz3dm",
+      "title": "Export ban veto threat more of the same from administration",
+      "title_vi": "Lệnh cấm xuất khẩu có nhiều mối đe dọa tương tự từ chính quyền",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5odC0ycVhmc3BNb21KT1d4enVPUFVQa0UzLWRxLUphNXlPVmFCdUY4dG90ajNMeTZueXVKTzcxc0d1RzB5X2IteklvMUxOam5ZUjdPd2V1NlVhUC1OUEdyLWxHZFp1UlVwUFFKSGpnNVY2U1dWU3pnaE9UbjI2RkU?oc=5",
+      "source": "House.gov",
+      "category": "energy",
+      "published": "2026-12-20 06:30"
     },
     {
       "id": "kow93v",
@@ -539,17 +550,6 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-17 23:53"
-    },
-    {
-      "id": "1oflvds",
-      "title": "What's in a Gallon of Gas",
-      "title_vi": "Có gì trong một gallon xăng",
-      "summary_vi": "",
-      "image": "https://civicmedia.us/assets/i/civic-minute-500x500-1.original.jpg",
-      "link": "https://civicmedia.us/shows/civic-minute/2026/12/17/civic-minute-022",
-      "source": "Civic Media",
-      "category": "energy",
-      "published": "2026-12-17 23:06"
     }
   ]
 }

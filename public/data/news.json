@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-20 20:01",
+  "updated_at": "2026-12-20 21:01",
   "items": [
+    {
+      "id": "1sdhbas",
+      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+      "title_vi": "Việc mở rộng đường ống dẫn dầu ở Trung Đông sẽ giảm sự phụ thuộc vào eo biển Hormuz vào năm 2027",
+      "summary_vi": "Chiến tranh Iran đã làm tan vỡ niềm tin vào eo biển Hormuz. Các quốc gia vùng Vịnh đang thực hiện các khoản đầu tư lớn để giảm sự phụ thuộc vào hành lang đông-tây.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108364076-17895921142026-09-16t203745z_1693423130_rc2eknai5h8j_rtrmadp_0_iran-crisis-saudi-pipeline.jpeg?v=1789592166&w=1920&h=1080",
+      "link": "https://www.cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+      "source": "CNBC",
+      "category": "energy",
+      "published": "2026-12-20 19:33"
+    },
     {
       "id": "17gbk6g",
       "title": "Platinum Price Canada Today | Live Platinum Price in CAD",
@@ -387,6 +398,17 @@
       "published": "2026-12-18 19:01"
     },
     {
+      "id": "1t2ij80",
+      "title": "Live Palladium Price in Kenyan Shilling (KES)",
+      "title_vi": "Giá Palladium trực tiếp tính theo Shilling Kenya (KES)",
+      "summary_vi": "Giá palladium trực tiếp bằng shilling Kenya (KES), 24/5. Theo dõi giá palladium trên troy ounce, gram và kilogam trên các thị trường kim loại quý lớn trên thế giới.",
+      "image": "https://goldbroker.com/assets/og/og-image-en.png",
+      "link": "https://goldbroker.com/charts/palladium-price/kes",
+      "source": "GoldBroker",
+      "category": "metal",
+      "published": "2026-12-18 15:00"
+    },
+    {
       "id": "f72xhq",
       "title": "Live Platinum Price in Swiss Franc (CHF)",
       "title_vi": "Giá bạch kim trực tiếp bằng Franc Thụy Sĩ (CHF)",
@@ -406,17 +428,6 @@
       "link": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
       "source": "Farm Progress",
       "category": "agri",
-      "published": "2026-12-18 15:00"
-    },
-    {
-      "id": "1t2j41w",
-      "title": "Live Palladium Price in Pakistani Rupee (PKR)",
-      "title_vi": "Giá Palladium trực tiếp tính theo Rupee Pakistan (PKR)",
-      "summary_vi": "Giá palladium trực tiếp bằng đồng rupee Pakistan (PKR), 24/5. Theo dõi giá palladium trên troy ounce, gram và kilogam trên các thị trường kim loại quý lớn trên thế giới.",
-      "image": "https://goldbroker.com/assets/og/og-image-en.png",
-      "link": "https://goldbroker.com/charts/palladium-price/pkr",
-      "source": "GoldBroker",
-      "category": "metal",
       "published": "2026-12-18 15:00"
     },
     {
@@ -539,17 +550,6 @@
       "source": "Robinhood",
       "category": "metal",
       "published": "2026-12-18 01:51"
-    },
-    {
-      "id": "5hbpxe",
-      "title": "Copper price surges back above $12,000 as short sellers retreat",
-      "title_vi": "Giá đồng tăng trở lại trên 12.000 USD khi người bán khống rút lui",
-      "summary_vi": "Freeport-McMoRan và Southern Copper đã dẫn đầu sự phục hồi của các công ty khai thác sau đợt phục hồi của cổ phiếu công nghệ và đồng đô la yếu hơn đã ép các nhà đầu cơ đặt cược vào kim loại này.",
-      "image": "https://www.mining.com/wp-content/uploads/2025/03/copper-small-AdobeStock_by-Parilov-scaled-1.jpg",
-      "link": "https://www.mining.com/copper-price-surges-back-above-12000-as-short-sellers-retreat/",
-      "source": "Mining.com",
-      "category": "metal",
-      "published": "2026-12-18 01:48"
     }
   ]
 }

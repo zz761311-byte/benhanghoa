@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 07:01",
+  "updated_at": "2026-12-20 08:01",
   "items": [
     {
       "id": "76cpyd",
@@ -22,6 +22,17 @@
       "source": "OilPrice",
       "category": "metal",
       "published": "2026-12-20 05:00"
+    },
+    {
+      "id": "1nujqwu",
+      "title": "Continued Growth Forecast For Both Supply, Demand This Winter Heating Season | Cover Story | Magazine",
+      "title_vi": "Dự báo tiếp tục tăng trưởng cho cả cung, cầu trong mùa sưởi ấm mùa đông này | Truyện Bìa | Tạp chí",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSXA5QWQwbnRwTWJoNXd5MjRQWEZHaFktRk44WGVnanVxcXFmSUdMc1d6NENrbXlrZ2FLSGoxMGJzc2p2eVdDQjlDV1JSUjQ3bnRnMmJ3WEJGcmEwSUstRmxIMTJnRlYzaktnVVBxWldldzYzTjRvRldnRThkUHVlWElRQUVJSGp6Z0RRV3pOYUJzMlppbF92eXV1UTlNdWE4X0t6ODlTeXhBR012VjllU21lUUgxQVJq?oc=5",
+      "source": "American Oil & Gas Reporter",
+      "category": "energy",
+      "published": "2026-12-20 03:56"
     },
     {
       "id": "m0qozl",
@@ -176,6 +187,17 @@
       "source": "Amherst Indy",
       "category": "soft",
       "published": "2026-12-19 02:49"
+    },
+    {
+      "id": "1cnfqj6",
+      "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
+      "title_vi": "Canada áp thuế đối với một số mặt hàng nhập khẩu có chứa thép, nhôm của Nga",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/markets/commodities/canada-slaps-tariff-some-imports-containing-russian-steel-aluminum-2026-12-18/",
+      "source": "Reuters",
+      "category": "metal",
+      "published": "2026-12-19 01:37"
     },
     {
       "id": "7sh6nr",
@@ -528,28 +550,6 @@
       "source": "Crux Investor",
       "category": "metal",
       "published": "2026-12-17 22:48"
-    },
-    {
-      "id": "1l7uudh",
-      "title": "2026 in Metals: Shocks, Conflicts, and AI",
-      "title_vi": "Năm 2026 trong Kim loại: Những cú sốc, Xung đột và AI",
-      "summary_vi": "Khám phá cách kim loại cơ bản sẽ định hình bối cảnh thị trường vào năm 2026. Thông tin chuyên sâu từ các chuyên gia trong ngành tiết lộ những xu hướng và thách thức chính.",
-      "image": "https://www.fastmarkets.com/tachyon/2026/12/FF_S3_MB_8_Thumbnail.png",
-      "link": "https://www.fastmarkets.com/insights/2026-in-metals-shocks-conflicts-and-ai/",
-      "source": "Fastmarkets",
-      "category": "metal",
-      "published": "2026-12-17 22:15"
-    },
-    {
-      "id": "uss99p",
-      "title": "OUTLOOK '27: INSIGHT: US tariff policy, trade deals to take shape",
-      "title_vi": "TRIỂN VỌNG '27: TẦM NHÌN: Chính sách thuế quan của Hoa Kỳ, các thỏa thuận thương mại sắp thành hình",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.icis.com/explore/resources/news/2026/12/17/11246061/outlook-27-insight-us-tariff-policy-trade-deals-to-take-shape",
-      "source": "ICIS",
-      "category": "macro",
-      "published": "2026-12-17 22:03"
     }
   ]
 }

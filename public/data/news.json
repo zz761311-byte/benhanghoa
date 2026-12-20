@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 21:01",
+  "updated_at": "2026-12-20 21:54",
   "items": [
     {
       "id": "1sdhbas",
@@ -165,6 +165,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-19 06:00"
+    },
+    {
+      "id": "185l3do",
+      "title": "Wheat Futures Chart & Price — CBOT:ZW1!",
+      "title_vi": "Biểu đồ và giá lúa mì kỳ hạn — CBOT:ZW1!",
+      "summary_vi": "Xem biểu đồ trực tiếp Hợp đồng Tương lai Lúa mì để xem giá hôm nay. Đọc tin tức thị trường tương lai và khám phá ZW1! đường cong kỳ hạn, ý tưởng giao dịch và dự báo.",
+      "image": "https://s3-symbol-logo.tradingview.com/commodity/wheat--600.png",
+      "link": "https://www.tradingview.com/symbols/CBOT-ZW1!/",
+      "source": "TradingView",
+      "category": "agri",
+      "published": "2026-12-19 04:54"
     },
     {
       "id": "fxwa99",
@@ -398,23 +409,34 @@
       "published": "2026-12-18 19:01"
     },
     {
+      "id": "1t2ipuo",
+      "title": "Live Palladium Price in Swiss Franc (CHF)",
+      "title_vi": "Giá Palladium trực tiếp theo Franc Thụy Sĩ (CHF)",
+      "summary_vi": "Giá paladi trực tiếp bằng đồng franc Thụy Sĩ (CHF), 24/5. Theo dõi giá palladium trên troy ounce, gram và kilogam trên các thị trường kim loại quý lớn trên thế giới.",
+      "image": "https://goldbroker.com/assets/og/og-image-en.png",
+      "link": "https://goldbroker.com/charts/palladium-price/chf",
+      "source": "GoldBroker",
+      "category": "metal",
+      "published": "2026-12-18 15:00"
+    },
+    {
+      "id": "1rmhlpo",
+      "title": "Live Platinum Price in Macanese Pataca (MOP)",
+      "title_vi": "Giá bạch kim trực tiếp ở Macaca Pataca (MOP)",
+      "summary_vi": "Giá bạch kim trực tiếp ở Macan patacas (MOP), 24/5. Theo dõi giá bạch kim trên troy ounce, gam và kg trên các thị trường kim loại quý lớn trên thế giới.",
+      "image": "https://goldbroker.com/assets/og/og-image-en.png",
+      "link": "https://goldbroker.com/charts/platinum-price/mop",
+      "source": "GoldBroker",
+      "category": "metal",
+      "published": "2026-12-18 15:00"
+    },
+    {
       "id": "1t2ij80",
       "title": "Live Palladium Price in Kenyan Shilling (KES)",
       "title_vi": "Giá Palladium trực tiếp tính theo Shilling Kenya (KES)",
       "summary_vi": "Giá palladium trực tiếp bằng shilling Kenya (KES), 24/5. Theo dõi giá palladium trên troy ounce, gram và kilogam trên các thị trường kim loại quý lớn trên thế giới.",
       "image": "https://goldbroker.com/assets/og/og-image-en.png",
       "link": "https://goldbroker.com/charts/palladium-price/kes",
-      "source": "GoldBroker",
-      "category": "metal",
-      "published": "2026-12-18 15:00"
-    },
-    {
-      "id": "f72xhq",
-      "title": "Live Platinum Price in Swiss Franc (CHF)",
-      "title_vi": "Giá bạch kim trực tiếp bằng Franc Thụy Sĩ (CHF)",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KQUF2QUlHaXgtRmlmVzB2YnZaTHBtX3B5V0ZVN19oTTE2LVc1Mnc3V2tXVGpHc21ad3dod0ZhYmFRdEltOE5FUUxEVE92a2xSOUQ1WEd5NnhlZEh0?oc=5",
       "source": "GoldBroker",
       "category": "metal",
       "published": "2026-12-18 15:00"
@@ -508,6 +530,17 @@
       "published": "2026-12-18 06:43"
     },
     {
+      "id": "5hbpxe",
+      "title": "Copper price surges back above $12,000 as short sellers retreat",
+      "title_vi": "Giá đồng tăng trở lại trên 12.000 USD khi người bán khống rút lui",
+      "summary_vi": "Freeport-McMoRan và Southern Copper đã dẫn đầu sự phục hồi của các công ty khai thác sau đợt phục hồi của cổ phiếu công nghệ và đồng đô la yếu hơn đã ép các nhà đầu cơ đặt cược vào kim loại này.",
+      "image": "https://www.mining.com/wp-content/uploads/2025/03/copper-small-AdobeStock_by-Parilov-scaled-1.jpg",
+      "link": "https://www.mining.com/copper-price-surges-back-above-12000-as-short-sellers-retreat/",
+      "source": "Mining.com",
+      "category": "metal",
+      "published": "2026-12-18 06:19"
+    },
+    {
       "id": "1ffo6x1",
       "title": "Five Turning Points in Silver Prices Over the Last Decade",
       "title_vi": "Năm bước ngoặt của giá bạc trong thập kỷ qua",
@@ -517,39 +550,6 @@
       "source": "GoldSilver",
       "category": "metal",
       "published": "2026-12-18 04:45"
-    },
-    {
-      "id": "w5gz44",
-      "title": "Plump Midwest Storage Tames Regional Natural Spot Gas Prices",
-      "title_vi": "Kho lưu trữ Trung Tây đầy đặn Giá khí đốt tự nhiên trong khu vực Tames",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://naturalgasintel.com/news/plump-midwest-storage-tames-regional-natural-spot-gas-prices/",
-      "source": "Natural Gas Intelligence",
-      "category": "energy",
-      "published": "2026-12-18 03:01"
-    },
-    {
-      "id": "1y83su",
-      "title": "Is Palladium Going to Go Up in Price? What the Supply Data Says and What Nobody Can Promise",
-      "title_vi": "Palladium có tăng giá không? Dữ liệu nguồn cung nói lên điều gì và không ai có thể hứa hẹn điều gì",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://moneymetalsexchange.medium.com/is-palladium-going-to-go-up-in-price-what-the-supply-data-says-and-what-nobody-can-promise-31e2fbde3fa4",
-      "source": "Medium",
-      "category": "metal",
-      "published": "2026-12-18 02:56"
-    },
-    {
-      "id": "1jnsr0n",
-      "title": "Palladium Price December 18 2026",
-      "title_vi": "Giá Palladium ngày 18 tháng 12 năm 2026",
-      "summary_vi": "Hợp đồng tương lai palladium ngày 27 tháng 3 sẽ kết thúc vào ngày 18 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
-      "image": "https://robinhood.com/api/public/og/event?id=9ca020b0-5eda-4181-8d4f-3c43a4b308d4",
-      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/palladium-price-december-18-2026-dec-18-2026/",
-      "source": "Robinhood",
-      "category": "metal",
-      "published": "2026-12-18 01:51"
     }
   ]
 }

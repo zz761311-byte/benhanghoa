@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-21 19:01",
+  "updated_at": "2026-12-21 20:01",
   "items": [
+    {
+      "id": "1kl6mgt",
+      "title": "European Gas Prices Crash 5% On Record LNG Influx",
+      "title_vi": "Giá khí đốt châu Âu giảm 5% do dòng LNG kỷ lục",
+      "summary_vi": "Giá khí đốt tự nhiên chuẩn của châu Âu đã giảm mạnh 5% vào đầu ngày thứ Hai do lượng hàng LNG đến kỷ lục đang làm giảm bớt lo ngại trước mắt về lượng hàng tồn kho thấp tại các địa điểm lưu trữ. Giá tháng trước tại Cơ sở chuyển nhượng quyền sở hữu Hà Lan (TTF), chuẩn mực cho giao dịch khí đốt của châu Âu, đã sụp đổ bởi",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-21_bzktdcd27l.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Crash-5-On-Record-LNG-Influx.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-21 20:00"
+    },
+    {
+      "id": "1yehkzv",
+      "title": "Korean Coffee Giant Mega MGC Makes US Debut in New York",
+      "title_vi": "Hãng cà phê khổng lồ Hàn Quốc Mega MGC ra mắt tại Mỹ tại New York",
+      "summary_vi": "Công ty bán lẻ cà phê khổng lồ Mega MGC Coffee của Hàn Quốc đã vào Hoa Kỳ, mang công thức đồ uống cỡ lớn, giá tương đối thấp và các món ăn trong thực đơn đặc trưng của Hàn Quốc đến Manhattan. Cái...",
+      "image": "",
+      "link": "https://dailycoffeenews.com/2026/12/21/korean-coffee-giant-mega-mgc-makes-us-debut-in-new-york/",
+      "source": "Daily Coffee News",
+      "category": "soft",
+      "published": "2026-12-21 19:10"
+    },
+    {
+      "id": "3xajv8",
+      "title": "Houthis Hit Saudi Red Sea Port as Attacks Intensify",
+      "title_vi": "Houthis tấn công cảng Biển Đỏ của Saudi khi các cuộc tấn công ngày càng gia tăng",
+      "summary_vi": "Cảng Jazan trên Biển Đỏ ở phía tây nam Ả Rập Saudi đã bị trúng một quả đạn thù địch trong một cuộc tấn công khiến một người thiệt mạng và hai người khác bị thương, Ả Rập Saudi cho biết hôm thứ Hai, khi lực lượng Houthi liên kết với Iran tăng cường tấn công vào Vương quốc này trong những ngày gần đây. Part of the marin",
+      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Hit-Saudi-Red-Sea-Port-as-Attacks-Intensify.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-21 19:06"
+    },
     {
       "id": "134aqfn",
       "title": "Goldman Sachs Sees Upside Risk for Oil After $30 Price Crash",
@@ -123,17 +156,6 @@
       "published": "2026-12-21 06:18"
     },
     {
-      "id": "1demthb",
-      "title": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
-      "title_vi": "Cuộc khủng hoảng Hormuz đang vẽ lại bản đồ năng lượng của Ấn Độ như thế nào",
-      "summary_vi": "Ấn Độ, nổi tiếng với ngành công nghiệp lọc dầu phát triển mạnh, từ lâu đã phụ thuộc vào nhập khẩu từ Trung Đông đối với phần lớn khí đốt tự nhiên hóa lỏng (LNG). Tuy nhiên, cuộc chiến ở Iran và cuộc xung đột rộng hơn ở Trung Đông đã khiến Ấn Độ nhanh chóng đa dạng hóa nhập khẩu năng lượng trong năm qua. MỘT",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_4ggjhdnrmv.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-21 05:00"
-    },
-    {
       "id": "1k93gmr",
       "title": "Double-up grain contracts: Understanding the opportunity and the obligation",
       "title_vi": "Hợp đồng ngũ cốc nhân đôi: Hiểu cơ hội và nghĩa vụ",
@@ -143,17 +165,6 @@
       "source": "Ohio's Country Journal",
       "category": "agri",
       "published": "2026-12-21 03:15"
-    },
-    {
-      "id": "rxrtjk",
-      "title": "Geothermal Can&#039;t Match Wind or Solar on Cost, So Why Is Everyone Piling In?",
-      "title_vi": "Địa nhiệt không thể sánh bằng gió hoặc mặt trời về chi phí, vậy tại sao mọi người lại đổ xô vào?",
-      "summary_vi": "Iceland là hình mẫu toàn cầu về năng lượng địa nhiệt, nguồn cung cấp gần 1/3 lượng điện của đất nước và giúp sưởi ấm hơn 90% ngôi nhà. Quốc đảo này có điều kiện tự nhiên phù hợp để sản xuất nguồn năng lượng sạch nhờ có nhiều điều kiện địa chất",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-18_iwgrbz0cti.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/Geothermal-Cant-Match-Wind-or-Solar-on-Cost-So-Why-Is-Everyone-Piling-In.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-21 01:00"
     },
     {
       "id": "oe71au",
@@ -464,6 +475,17 @@
       "published": "2026-12-18 23:12"
     },
     {
+      "id": "1mru870",
+      "title": "Europe's industrial decline extends to sugar as factories shut and growers quit",
+      "title_vi": "Sự suy giảm công nghiệp của châu Âu kéo dài sang đường khi các nhà máy đóng cửa và người trồng trọt bỏ việc",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/business/retail-consumer/europes-industrial-decline-extends-sugar-factories-shut-growers-quit-2026-12-18/",
+      "source": "Reuters",
+      "category": "soft",
+      "published": "2026-12-18 22:33"
+    },
+    {
       "id": "1pbu6jy",
       "title": "Rio Tinto Makes $2.9 Billion Bet to Bolster U.S. Copper Supply",
       "title_vi": "Rio Tinto đặt cược 2,9 tỷ USD để tăng cường nguồn cung đồng của Mỹ",
@@ -508,13 +530,13 @@
       "published": "2026-12-18 21:01"
     },
     {
-      "id": "1k1q2m8",
-      "title": "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report",
-      "title_vi": "Vàng giảm xuống dưới 3.650 USD, bạc giảm 2,5% khi Ngân hàng Trung ương Nhật Bản tăng lãi suất, các công ty sử dụng đồng đô la Mỹ - Báo cáo Kitco AM",
-      "summary_vi": "(Kitco NewsWire) - Giá vàng và bạc giao ngay giảm mạnh vào đầu phiên giao dịch tại Hoa Kỳ vào thứ Sáu, lấy lại phần lớn mức tăng của ngày thứ Năm khi đồng đô la Mỹ tăng, giá dầu thô giảm và…",
-      "image": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/8329ee1b-e903-4905-90ce-ccd6fe5d1c38.jpeg",
-      "link": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar",
-      "source": "Kitco",
+      "id": "tl6uth",
+      "title": "Build resilience through gold and commodities",
+      "title_vi": "Xây dựng khả năng phục hồi thông qua vàng và hàng hóa",
+      "summary_vi": "Vàng và hàng hóa có thể tăng cường khả năng phục hồi của danh mục đầu tư bằng cách đa dạng hóa các động lực mang lại lợi nhuận và phòng ngừa rủi ro tài chính, địa chính trị, lạm phát và nguồn cung. Nợ chính phủ, sự bất ổn về địa chính trị và nhu cầu của ngân hàng trung ương sẽ hỗ trợ vàng, trong khi tham gia với hàng hóa rộng hơn và đồng sẽ được hưởng lợi từ nhu cầu cơ cấu",
+      "image": "https://www.ubs.com/cioresearch/41/46/61/9/4146619/en/opengraphimage.1988177239png",
+      "link": "https://www.ubs.com/us/en/wealth-management/insights/market-news/article.4146619.html",
+      "source": "UBS",
       "category": "metal",
       "published": "2026-12-18 20:57"
     },
@@ -528,28 +550,6 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-18 20:30"
-    },
-    {
-      "id": "g6cgch",
-      "title": "Oil prices pull back after gains on Middle East tanker attacks",
-      "title_vi": "Giá dầu giảm sau khi tăng do các vụ tấn công tàu chở dầu ở Trung Đông",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
-      "source": "Reuters",
-      "category": "energy",
-      "published": "2026-12-18 19:44"
-    },
-    {
-      "id": "z81hxr",
-      "title": "Analysts Look at Oil, Gas Price Divergence",
-      "title_vi": "Các nhà phân tích nhìn vào sự phân kỳ giá dầu, khí đốt",
-      "summary_vi": "",
-      "image": "https://images.rigzone.com/images/news/articles/Analysts-Look-at-Oil-Gas-Price-Divergence-185349-1200x628.png",
-      "link": "https://www.rigzone.com/news/analysts_look_at_oil_gas_price_divergence-18-dec-2026-185349-article/",
-      "source": "Rigzone",
-      "category": "energy",
-      "published": "2026-12-18 19:24"
     }
   ]
 }

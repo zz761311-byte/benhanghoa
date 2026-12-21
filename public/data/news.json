@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 08:01",
+  "updated_at": "2026-12-21 08:36",
   "items": [
     {
       "id": "10jpbo0",
@@ -11,6 +11,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-21 07:00"
+    },
+    {
+      "id": "we5cw3",
+      "title": "China, the United States, and the Battle for Critical Minerals: Strategic Control, Supply Chains, and Geopolitical Power",
+      "title_vi": "Trung Quốc, Hoa Kỳ và cuộc chiến giành các khoáng sản quan trọng: Kiểm soát chiến lược, chuỗi cung ứng và sức mạnh địa chính trị",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.inss.org.il/publication/critical-minerals/",
+      "source": "www.inss.org.il",
+      "category": "macro",
+      "published": "2026-12-21 06:18"
     },
     {
       "id": "1demthb",
@@ -539,17 +550,6 @@
       "source": "FXEmpire",
       "category": "energy",
       "published": "2026-12-18 10:22"
-    },
-    {
-      "id": "zuwjm6",
-      "title": "Oil slips but Middle East tanker attacks reboot risk premium",
-      "title_vi": "Dầu trượt dốc nhưng các cuộc tấn công của tàu chở dầu ở Trung Đông khởi động lại phần bù rủi ro",
-      "summary_vi": "Dầu giảm vào đầu phiên giao dịch hôm thứ Sáu, nhưng đang trên đà tăng 5% trong tuần do các cuộc tấn công tàu chở dầu leo ​​thang của Iran làm dấy lên lo ngại về gián đoạn nguồn cung.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108278974-1773761711238-108278974-1773761649691-gettyimages-2266990062-l1070100_zkam1hu8.jpg?v=1797559366&w=1920&h=1080",
-      "link": "https://www.cnbc.com/2026/12/18/oil-price-today-wti-brent-hormuz.html",
-      "source": "CNBC",
-      "category": "energy",
-      "published": "2026-12-18 09:11"
     }
   ]
 }

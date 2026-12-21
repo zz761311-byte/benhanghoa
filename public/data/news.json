@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-21 09:01",
+  "updated_at": "2026-12-21 10:01",
   "items": [
+    {
+      "id": "nrsqyw",
+      "title": "Oil Rises Amid Concerns Over Supply Disruptions in Middle East",
+      "title_vi": "Dầu tăng trong bối cảnh lo ngại về sự gián đoạn nguồn cung ở Trung Đông",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-concerns-over-supply-disruptions-in-middle-east-1890561c",
+      "source": "WSJ",
+      "category": "energy",
+      "published": "2026-12-21 08:19"
+    },
     {
       "id": "10jpbo0",
       "title": "Oil Exports through Hormuz Have Rebounded, At A Cost",
@@ -539,17 +550,6 @@
       "source": "Fortune",
       "category": "soft",
       "published": "2026-12-18 15:00"
-    },
-    {
-      "id": "16gz2jk",
-      "title": "Natural Gas and Oil Forecast: Eight Tankers Hit in a Day, Can Brent Clear $89.56?",
-      "title_vi": "Dự báo về khí đốt và dầu tự nhiên: Tám tàu ​​chở dầu tấn công trong một ngày, Brent có thể đạt 89,56 USD không?",
-      "summary_vi": "Dự báo về khí đốt và dầu tự nhiên: tám cuộc tấn công của tàu chở dầu nâng Brent lên mức xoay 89,56 USD, WTI kiểm tra đường xu hướng giảm gần 81 USD và giá khí trượt xuống 3,59 USD.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/1-20.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-eight-tankers-hit-in-a-day-can-brent-clear-89-56-1653406",
-      "source": "FXEmpire",
-      "category": "energy",
-      "published": "2026-12-18 10:22"
     }
   ]
 }

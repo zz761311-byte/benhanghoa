@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-22 15:00",
+  "updated_at": "2026-12-22 16:00",
   "items": [
+    {
+      "id": "ljco6",
+      "title": "EVs Close In on 25% of Europe’s New Car Market",
+      "title_vi": "Xe điện chiếm 25% thị trường ô tô mới ở châu Âu",
+      "summary_vi": "Thị phần xe điện trên thị trường ô tô EU đã tăng gần 25%, đạt 24,2% tính đến tháng 11, số liệu bán ô tô từ Hiệp hội các nhà sản xuất ô tô châu Âu công bố hôm nay cho thấy. Thị phần trên dành cho ô tô chạy bằng pin và thể hiện bước nhảy vọt vững chắc từ vị trí số 1",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-22_nxpmr18bhv.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/EVs-Close-In-on-25-of-Europes-New-Car-Market.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-22 15:45"
+    },
     {
       "id": "18o1a5f",
       "title": "Platinum and Palladium Price Forecast: Prices Slip Ahead of US PCE",
@@ -11,6 +22,17 @@
       "source": "FXEmpire",
       "category": "metal",
       "published": "2026-12-22 14:52"
+    },
+    {
+      "id": "fceycc",
+      "title": "Oil prices little changed as rising supply in Middle East offsets shipping risks",
+      "title_vi": "Giá dầu ít thay đổi do nguồn cung tăng ở Trung Đông bù đắp rủi ro vận chuyển",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/business/energy/oil-holds-steady-middle-east-risks-offset-rising-supply-2026-12-22/",
+      "source": "Reuters",
+      "category": "energy",
+      "published": "2026-12-22 14:34"
     },
     {
       "id": "136vuyf",
@@ -132,17 +154,6 @@
       "source": "www.stonex.com",
       "category": "energy",
       "published": "2026-12-22 02:56"
-    },
-    {
-      "id": "5zf0xm",
-      "title": "Saudi Arabia Pumps More Crude Than in January but Exports Less",
-      "title_vi": "Ả Rập Saudi bơm nhiều dầu thô hơn trong tháng 1 nhưng xuất khẩu ít hơn",
-      "summary_vi": "Ả Rập Saudi đã bơm nhiều dầu thô hơn trong tháng 10 so với tháng 1, trước chiến tranh Iran, nhưng xuất khẩu ít hơn. Sản lượng tăng khoảng 26% từ tháng 9 lên 10,56 triệu thùng/ngày, cao hơn mức 10,10 triệu thùng/ngày của tháng 1, theo số liệu Sáng kiến ​​Dữ liệu của các Tổ chức Chung công bố hôm thứ Hai.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-21_uglfoiohf7.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Pumps-More-Crude-Than-in-January-but-Exports-Less.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-22 02:30"
     },
     {
       "id": "12mnsos",
@@ -464,6 +475,17 @@
       "published": "2026-12-19 21:12"
     },
     {
+      "id": "rpljr9",
+      "title": "Cocoa Bean Price: 1.40–5.79 USD/kg (Dec 2026)",
+      "title_vi": "Giá hạt ca cao: 1,40–5,79 USD/kg (Tháng 12 năm 2026)",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.tridge.com/market-overview/cocoa-bean",
+      "source": "Tridge",
+      "category": "soft",
+      "published": "2026-12-19 15:00"
+    },
+    {
       "id": "19nx5j2",
       "title": "Raw Cane Sugar Price: 0.58–1.75 USD/kg (Dec 2026)",
       "title_vi": "Giá đường mía thô: 0,58–1,75 USD/kg (Tháng 12 năm 2026)",
@@ -528,28 +550,6 @@
       "source": "StockInvest.us",
       "category": "soft",
       "published": "2026-12-19 06:36"
-    },
-    {
-      "id": "93xgp0",
-      "title": "Highland Copper Company Stock Price Forecast. Should You Buy HDRSF?",
-      "title_vi": "Dự báo giá cổ phiếu của Công ty Highland Copper. Bạn có nên mua HDRSF không?",
-      "summary_vi": "Khám phá đánh giá mua/giữ/bán HDRSF, điểm kỹ thuật, dự báo xu hướng trong 3 tháng, biểu đồ giá, hỗ trợ và kháng cự cũng như hiệu suất.",
-      "image": "https://stockinvest.us/storage/chart/HDRSF/main/3.png",
-      "link": "https://stockinvest.us/stock/HDRSF",
-      "source": "StockInvest.us",
-      "category": "metal",
-      "published": "2026-12-19 06:24"
-    },
-    {
-      "id": "185l3do",
-      "title": "Wheat Futures Chart & Price — CBOT:ZW1!",
-      "title_vi": "Biểu đồ và giá lúa mì kỳ hạn — CBOT:ZW1!",
-      "summary_vi": "Xem biểu đồ trực tiếp Hợp đồng Tương lai Lúa mì để xem giá hôm nay. Đọc tin tức thị trường tương lai và khám phá ZW1! đường cong kỳ hạn, ý tưởng giao dịch và dự báo.",
-      "image": "https://s3-symbol-logo.tradingview.com/commodity/wheat--600.png",
-      "link": "https://www.tradingview.com/symbols/CBOT-ZW1!/",
-      "source": "TradingView",
-      "category": "agri",
-      "published": "2026-12-19 04:54"
     }
   ]
 }

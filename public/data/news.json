@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-22 09:00",
+  "updated_at": "2026-12-22 10:00",
   "items": [
+    {
+      "id": "1auv9s",
+      "title": "Oil Futures Mixed as Markets Face Escalating Geopolitical Risks",
+      "title_vi": "Giá dầu kỳ hạn hỗn hợp khi thị trường đối mặt với rủi ro địa chính trị leo thang",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f",
+      "source": "WSJ",
+      "category": "energy",
+      "published": "2026-12-22 08:58"
+    },
     {
       "id": "1eidqu7",
       "title": "China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons",
@@ -539,17 +550,6 @@
       "source": "Amherst Indy",
       "category": "soft",
       "published": "2026-12-19 02:49"
-    },
-    {
-      "id": "1cnfqj6",
-      "title": "Canada slaps tariff on some imports containing Russian steel, aluminum",
-      "title_vi": "Canada áp thuế đối với một số mặt hàng nhập khẩu có chứa thép, nhôm của Nga",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/markets/commodities/canada-slaps-tariff-some-imports-containing-russian-steel-aluminum-2026-12-18/",
-      "source": "Reuters",
-      "category": "metal",
-      "published": "2026-12-19 01:37"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 11:00",
+  "updated_at": "2026-12-22 12:00",
   "items": [
     {
       "id": "1auv9s",
@@ -209,6 +209,17 @@
       "source": "RetailDetail EU",
       "category": "soft",
       "published": "2026-12-21 17:52"
+    },
+    {
+      "id": "1a7slr6",
+      "title": "Gold Prices Remain Broadly Stable Ahead of US Inflation Data as Dollar Strength Limits Gains",
+      "title_vi": "Giá vàng vẫn ổn định rộng rãi trước dữ liệu lạm phát của Mỹ khi sức mạnh đồng đô la tăng giới hạn",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-remain-broadly-stable-102712542.html",
+      "source": "Yahoo Finance",
+      "category": "metal",
+      "published": "2026-12-21 17:27"
     },
     {
       "id": "1bx5aj9",
@@ -519,6 +530,17 @@
       "published": "2026-12-19 04:54"
     },
     {
+      "id": "1lr53an",
+      "title": "How Much Does a Small Cup of Coffee Cost in Amherst?",
+      "title_vi": "Một tách cà phê nhỏ có giá bao nhiêu ở Amherst?",
+      "summary_vi": "Những ngày này một ly cà phê nhỏ giá bao nhiêu ở Amherst? Dưới đây là khảo sát của tôi về các quán cà phê ở Amherst, bao gồm giá cả (và kích cỡ) của một tách cà phê nhỏ. Tôi đã bao gồm bất kỳ cơ sở nào của Amherst phục vụ đồ ăn sáng, bất kể đó chủ yếu là quán cà phê, tiệm bánh, cửa hàng bánh mì tròn, v.v. Tôi đã thêm một số",
+      "image": "https://www.amherstindy.org/wp-content/uploads/2026/12/Dunkin-Donuts.jpg",
+      "link": "https://www.amherstindy.org/2026/12/18/how-much-does-a-small-cup-of-coffee-cost-in-amherst/",
+      "source": "Amherst Indy",
+      "category": "soft",
+      "published": "2026-12-19 04:48"
+    },
+    {
       "id": "17dx8gq",
       "title": "Ukraine's General Staff confirms that it struck Russia's Ilsky oil refinery",
       "title_vi": "Bộ Tổng tham mưu Ukraine xác nhận tấn công nhà máy lọc dầu Ilsky của Nga",
@@ -528,28 +550,6 @@
       "source": "The Kyiv Independent",
       "category": "energy",
       "published": "2026-12-19 04:05"
-    },
-    {
-      "id": "n8dexy",
-      "title": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions",
-      "title_vi": "Giá dầu kỳ hạn tăng cao hơn vào cuối tuần do căng thẳng ở Trung Đông gia tăng",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4",
-      "source": "WSJ",
-      "category": "energy",
-      "published": "2026-12-19 03:52"
-    },
-    {
-      "id": "128cu3a",
-      "title": "2027 gold and silver outlook and this is the way you could play It",
-      "title_vi": "Triển vọng vàng và bạc năm 2027 và đây là cách bạn có thể chơi Nó",
-      "summary_vi": "(Bình luận của Kitco) - Giá vàng ở mức gần 3.670 USD và giá bạc ở mức gần 43 USD dường như không phải là mức giá quá cao, nhất là sau một năm mà giá vàng giảm 40% so với mức kỷ lục tháng 1 và giá bạc giảm 69%, nhưng theo…",
-      "image": "https://images.kitco.com/img/extract_76_0_398_224,width_1200,enlarge,format_jpeg/icms/c49883c4-0e96-41d7-aa37-c026a0bf3741.png",
-      "link": "https://www.kitco.com/opinion/2026-12-18/2027-gold-and-silver-outlook-and-way-you-could-play-it",
-      "source": "Kitco",
-      "category": "metal",
-      "published": "2026-12-19 03:22"
     }
   ]
 }

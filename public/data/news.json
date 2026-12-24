@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 08:00",
+  "updated_at": "2026-12-24 09:00",
   "items": [
     {
       "id": "1vze06m",
@@ -165,6 +165,17 @@
       "source": "Natural Gas Intelligence",
       "category": "energy",
       "published": "2026-12-23 23:54"
+    },
+    {
+      "id": "z3afe4",
+      "title": "Aluminum price slumps to nearly 15-month low as surplus looms",
+      "title_vi": "Giá nhôm giảm xuống mức thấp gần 15 tháng do dư thừa",
+      "summary_vi": "Nhôm đang hướng tới mức giảm hàng năm hơn 11% bất chấp một năm gián đoạn nguồn cung chưa từng có ở Trung Đông.",
+      "image": "https://www.mining.com/wp-content/uploads/2023/02/AdobeStock_366452471-scaled-e1675286423272.jpeg",
+      "link": "https://www.mining.com/web/aluminum-price-slumps-to-nearly-15-month-low-as-surplus-looms/",
+      "source": "Mining.com",
+      "category": "metal",
+      "published": "2026-12-23 23:01"
     },
     {
       "id": "1xtkm6p",
@@ -539,17 +550,6 @@
       "source": "Reuters",
       "category": "energy",
       "published": "2026-12-22 14:34"
-    },
-    {
-      "id": "1hjdk84",
-      "title": "Natural Gas and Oil Forecast: US Oil Reserve Hits Record Low, Can Brent Hold $89.28?",
-      "title_vi": "Dự báo dầu và khí đốt tự nhiên: Dự trữ dầu của Mỹ đạt mức thấp kỷ lục, Brent có thể giữ được 89,28 USD?",
-      "summary_vi": "Dự báo về khí đốt và dầu tự nhiên: trữ lượng dầu của Hoa Kỳ ở mức thấp kỷ lục đáp ứng nhu cầu xuất khẩu ngày càng tăng của Saudi khi Brent giữ 89,28 USD, WTI kiểm tra 81,84 USD và khí đốt vẫn ở mức dưới 3,57 USD.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/images-14.png?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-us-oil-reserve-hits-record-low-can-brent-hold-89-28-1654203",
-      "source": "FXEmpire",
-      "category": "energy",
-      "published": "2026-12-22 13:27"
     }
   ]
 }

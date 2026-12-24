@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 20:00",
+  "updated_at": "2026-12-24 21:00",
   "items": [
     {
       "id": "1shssxg",
@@ -11,6 +11,17 @@
       "source": "Farm Progress",
       "category": "agri",
       "published": "2026-12-24 19:51"
+    },
+    {
+      "id": "1ob05pi",
+      "title": "Copper Price Forecast: Rebound Builds as Chile Extends Mine Shutdown",
+      "title_vi": "Dự báo giá đồng: Sự phục hồi tăng lên khi Chile kéo dài thời gian đóng cửa mỏ",
+      "summary_vi": "Đồng hướng tới mức 5,70 USD do lo ngại về nguồn cung hỗ trợ sự phục hồi của nó, trong khi lãi suất cao của Mỹ có thể hạn chế mức tăng thêm.",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/09/copper-cables-metal-commodity.jpg?width=1201",
+      "link": "https://www.fxempire.com/forecasts/article/copper-price-forecast-rebound-builds-as-chile-extends-mine-shutdown-1654960",
+      "source": "FXEmpire",
+      "category": "metal",
+      "published": "2026-12-24 17:47"
     },
     {
       "id": "la0a4g",
@@ -55,6 +66,17 @@
       "source": "Bloomberg.com",
       "category": "metal",
       "published": "2026-12-24 08:57"
+    },
+    {
+      "id": "1qmmoa6",
+      "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+      "title_vi": "Nhu cầu khí đốt sau năm 2027 phụ thuộc vào việc AI có tự trả tiền hay không",
+      "summary_vi": "Phố Wall đang bị chia rẽ về việc liệu doanh thu AI có tăng đủ nhanh để chi trả cho việc xây dựng trung tâm dữ liệu hay không, đây là câu hỏi trị giá hàng nghìn tỷ đô la cho nhu cầu khí đốt trong tương lai. Các công ty siêu quy mô, một nhóm mà Morningstar tính là bao gồm cả SpaceX, sẽ chi khoảng 900 tỷ USD cho vốn đầu tư trong năm nay, một",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-24_onmc1ov4sw.jpg",
+      "link": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-24 08:00"
     },
     {
       "id": "1vze06m",
@@ -209,17 +231,6 @@
       "source": "FXStreet",
       "category": "metal",
       "published": "2026-12-24 00:09"
-    },
-    {
-      "id": "1gyrgmd",
-      "title": "EIA Shows US Petroleum Inventories Resume Their Climb",
-      "title_vi": "EIA cho thấy tồn kho xăng dầu của Mỹ tiếp tục tăng",
-      "summary_vi": "Theo dữ liệu mới từ Cơ quan Thông tin Năng lượng Hoa Kỳ (EIA) công bố hôm thứ Tư, tồn kho dầu thô ở Mỹ đã tăng 800.000 thùng trong tuần kết thúc vào ngày 18 tháng 12. Sự gia tăng này đưa dự trữ thương mại lên 423,3 triệu thùng,",
-      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
-      "link": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-24 00:05"
     },
     {
       "id": "1obapcz",
@@ -539,17 +550,6 @@
       "source": "Forex.com",
       "category": "metal",
       "published": "2026-12-22 20:17"
-    },
-    {
-      "id": "1q798l0",
-      "title": "Brazil's soybean crop forecast falls 8 million tons below USDA as weather worsens",
-      "title_vi": "Dự báo sản lượng đậu tương của Brazil giảm 8 triệu tấn so với USDA do thời tiết xấu đi",
-      "summary_vi": "Lượng mưa quá mức ở miền nam Brazil và điều kiện khô hạn ở phía đông bắc khiến ước tính sản lượng đậu nành tư nhân giảm hàng tuần thứ ba liên tiếp.",
-      "image": "https://www.agrolatam.com/files/image/86/86006/6b2a73e60f54e_600_315!.jpg?s=97a0c5b637aa1062db8286135c3b419a&d=1797944536",
-      "link": "https://www.agrolatam.com/usa/news/brazils-soybean-outlook-deteriorates-as-crop-estimates-fall-8-million-tons-below-usda/",
-      "source": "AgroLatam",
-      "category": "agri",
-      "published": "2026-12-22 20:00"
     }
   ]
 }

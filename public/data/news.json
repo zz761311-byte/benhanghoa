@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 03:01",
+  "updated_at": "2026-12-25 03:19",
   "items": [
     {
       "id": "wvbvg8",
@@ -22,6 +22,17 @@
       "source": "Robinhood",
       "category": "metal",
       "published": "2026-12-25 01:56"
+    },
+    {
+      "id": "1xhfxxs",
+      "title": "Sugar Prices Consolidate in Thin Holiday Trade",
+      "title_vi": "Giá đường ổn định trong dịp lễ giao dịch thưa thớt",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.nasdaq.com/articles/sugar-prices-consolidate-thin-holiday-trade",
+      "source": "Nasdaq",
+      "category": "soft",
+      "published": "2026-12-25 01:50"
     },
     {
       "id": "1awvyc1",
@@ -539,17 +550,6 @@
       "source": "MyNorthwest.com",
       "category": "soft",
       "published": "2026-12-23 06:00"
-    },
-    {
-      "id": "i73cf0",
-      "title": "\"One disruption away\": Oil is plentiful, but the refined market could tighten again",
-      "title_vi": "“Một lần gián đoạn”: Dầu dồi dào nhưng thị trường dầu mỏ có thể thắt chặt trở lại",
-      "summary_vi": "Dầu có thể dồi dào và giá xăng có thể giảm, nhưng thị trường nhiên liệu tinh chế như xăng, dầu diesel và nhiên liệu máy bay sẽ bước vào năm 2027 với rất ít sự sụt giảm.",
-      "image": "https://img.apmcdn.org/f8b315de9ba64beaa6cc23e3e18ea6d0fc3c84c2/widescreen/51a7cb-20261222-an-oil-refinery-at-sunset-2000.jpg",
-      "link": "https://www.marketplace.org/story/2026/12/22/the-refined-oil-market-is-one-disruption-away-from-tightening",
-      "source": "www.marketplace.org",
-      "category": "energy",
-      "published": "2026-12-23 05:05"
     }
   ]
 }

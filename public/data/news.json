@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 21:27",
+  "updated_at": "2026-12-24 22:00",
   "items": [
     {
       "id": "12s08cr",
@@ -132,6 +132,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-24 06:00"
+    },
+    {
+      "id": "xao719",
+      "title": "US, China agree to extend trade truce for another 6 months, Trump says",
+      "title_vi": "Trump: Mỹ, Trung đồng ý gia hạn đình chiến thương mại thêm 6 tháng",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-trump-says-224801779.html",
+      "source": "Yahoo Finance",
+      "category": "macro",
+      "published": "2026-12-24 05:48"
     },
     {
       "id": "1uis7jj",
@@ -539,17 +550,6 @@
       "source": "Inc.com",
       "category": "soft",
       "published": "2026-12-23 00:37"
-    },
-    {
-      "id": "9f3ncu",
-      "title": "Gas prices could reach $3 a gallon at Christmas",
-      "title_vi": "Giá xăng có thể lên tới 3 USD/gallon vào Giáng sinh",
-      "summary_vi": "Giá xăng có thể đạt 3 USD/gallon ở Bờ Đông vào Giáng sinh này sau khi giá dầu thô đạt mức cao nhất hai năm vào tuần trước, theo các quan chức của AAA Mid-Atlantic.",
-      "image": "https://bloximages.chicago2.vip.townnews.com/cecildaily.com/content/tncms/assets/v3/editorial/4/5e/45ea366c-0258-11e0-8176-001cc4c002e0/4cfec0bc06e85.preview-300.jpg?crop=300%2C300%2C0%2C66&resize=200%2C200&order=crop%2Cresize",
-      "link": "https://www.cecildaily.com/news/local_news/gas-prices-could-reach-3-a-gallon-at-christmas/article_c1d170be-0321-11e0-a5c4-001cc4c002e0.html",
-      "source": "Cecil Daily",
-      "category": "energy",
-      "published": "2026-12-23 00:01"
     }
   ]
 }

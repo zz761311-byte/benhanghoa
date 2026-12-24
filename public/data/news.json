@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 06:00",
+  "updated_at": "2026-12-24 07:00",
   "items": [
     {
       "id": "rumc7d",
@@ -99,6 +99,17 @@
       "source": "Valor International",
       "category": "soft",
       "published": "2026-12-24 01:00"
+    },
+    {
+      "id": "15uuqdi",
+      "title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News",
+      "title_vi": "Ukraine dùng hơn 1.000 máy bay không người lái tấn công Nga, tấn công kho dầu ở St. Petersburg - ABC News",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://abcnews.com/International/ukraine-targets-russia-1000-drones-striking-oil-terminal/story?id",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "category": "energy",
+      "published": "2026-12-24 00:39"
     },
     {
       "id": "we2rw2",
@@ -539,17 +550,6 @@
       "source": "MassLive",
       "category": "energy",
       "published": "2026-12-22 05:06"
-    },
-    {
-      "id": "cw7hah",
-      "title": "Gold will reach $4,500/oz, silver $54/oz by Q4 2027 as markets price in Fed easing – ING",
-      "title_vi": "Vàng sẽ đạt 4.500 USD/oz, bạc 54 USD/oz vào quý 4 năm 2027 khi giá thị trường Fed nới lỏng - ING",
-      "summary_vi": "Lưu ý của biên tập viên: Triển vọng hàng năm của Kitco News là loạt bài xã luận hàng đầu của chúng tôi. Phiên bản 2027 quy tụ các nhà phân tích, nhà kinh tế, giám đốc điều hành khai thác mỏ và nhà quản lý danh mục đầu tư để xem xét những gì ở phía trước…",
-      "image": "https://images.kitco.com/img/extract_253_0_1439_808,width_1200,enlarge,format_jpeg/icms/0e049674-f3e7-4894-b268-9c17e9d4e02d.webp",
-      "link": "https://www.kitco.com/news/article/2026-12-21/gold-will-reach-4500oz-silver-54oz-q4-2027-markets-price-fed-easing-ing",
-      "source": "Kitco",
-      "category": "metal",
-      "published": "2026-12-22 04:51"
     }
   ]
 }

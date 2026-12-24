@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-24 07:00",
+  "updated_at": "2026-12-24 07:29",
   "items": [
+    {
+      "id": "1wrz2z",
+      "title": "Soybean futures rise as outlook for South American weather turns adverse for crops (SOYB:NYSEARCA)",
+      "title_vi": "Giá đậu tương kỳ hạn tăng do triển vọng thời tiết Nam Mỹ trở nên bất lợi cho cây trồng (SOYB:NYSEARCA)",
+      "summary_vi": "Giá đậu tương kỳ hạn lấy lại phần nào trong phiên trước",
+      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/184878412/image_184878412.jpg?io=getty-c-og",
+      "link": "https://seekingalpha.com/news/4686508-soybean-futures-rise-as-outlook-for-south-american-weather-turns-adverse-for-crops",
+      "source": "Seeking Alpha",
+      "category": "agri",
+      "published": "2026-12-24 06:15"
+    },
     {
       "id": "rumc7d",
       "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
@@ -22,17 +33,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-24 04:00"
-    },
-    {
-      "id": "19lwxal",
-      "title": "Soybean Futures Rise on South American Weather Outlook -- Daily Grain Highlights",
-      "title_vi": "Giá đậu tương kỳ hạn tăng do dự báo thời tiết ở Nam Mỹ -- Điểm nổi bật về ngũ cốc hàng ngày",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.marketscreener.com/news/soybean-futures-rise-on-south-american-weather-outlook-daily-grain-highlights-ce7959dad188fe23",
-      "source": "marketscreener.com",
-      "category": "agri",
-      "published": "2026-12-24 03:25"
     },
     {
       "id": "1kqdiw2",
@@ -266,6 +266,17 @@
       "published": "2026-12-23 15:08"
     },
     {
+      "id": "19ti8l6",
+      "title": "How Chernobyl Turned a Nuclear Accident Into a Wheat Price Shock",
+      "title_vi": "Chernobyl biến tai nạn hạt nhân thành cú sốc giá lúa mì như thế nào",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.stonex.com/en/insights/how-chernobyl-turned-a-nuclear-accident-into-a-wheat-price-shock-2026-12-22/",
+      "source": "www.stonex.com",
+      "category": "energy",
+      "published": "2026-12-23 14:09"
+    },
+    {
       "id": "1x2y6bn",
       "title": "OUTLOOK '27: GCC appetite for PET imports hinges on geopolitical development",
       "title_vi": "TRIỂN VỌNG '27: Nhu cầu nhập khẩu PET của GCC phụ thuộc vào sự phát triển địa chính trị",
@@ -286,6 +297,17 @@
       "source": "S&P Global",
       "category": "metal",
       "published": "2026-12-23 06:51"
+    },
+    {
+      "id": "1tw6z0k",
+      "title": "Costco cuts prices on beef, coffee and more after tariff refunds",
+      "title_vi": "Costco giảm giá thịt bò, cà phê và nhiều mặt hàng khác sau khi hoàn thuế",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://mynorthwest.com/money/costco-beef-coffee-tariffs/4315211",
+      "source": "MyNorthwest.com",
+      "category": "soft",
+      "published": "2026-12-23 06:00"
     },
     {
       "id": "i73cf0",
@@ -528,28 +550,6 @@
       "source": "www.stonex.com",
       "category": "metal",
       "published": "2026-12-22 11:40"
-    },
-    {
-      "id": "1auv9s",
-      "title": "Oil Futures Mixed as Markets Face Escalating Geopolitical Risks",
-      "title_vi": "Giá dầu kỳ hạn hỗn hợp khi thị trường đối mặt với rủi ro địa chính trị leo thang",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.wsj.com/finance/commodities-futures/oil-futures-mixed-as-markets-face-escalating-geopolitical-risks-6703af7f",
-      "source": "WSJ",
-      "category": "energy",
-      "published": "2026-12-22 08:58"
-    },
-    {
-      "id": "1cxj5az",
-      "title": "Mass. gas prices fall 9 cents ahead of holiday travel despite climbing oil prices",
-      "title_vi": "Giá xăng hàng loạt giảm 9 xu trước kỳ nghỉ lễ mặc dù giá dầu tăng",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.masslive.com/news/2026/12/mass-gas-prices-fall-9-cents-ahead-of-holiday-travel-despite-climbing-oil-prices.html",
-      "source": "MassLive",
-      "category": "energy",
-      "published": "2026-12-22 05:06"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 12:00",
+  "updated_at": "2026-12-24 13:00",
   "items": [
     {
       "id": "7grz1a",
@@ -187,6 +187,17 @@
       "source": "Natural Gas Intelligence",
       "category": "energy",
       "published": "2026-12-23 23:54"
+    },
+    {
+      "id": "t15ia4",
+      "title": "Silver Forecast: Is XAG/USD Heading for a Bearish Year-End?",
+      "title_vi": "Dự báo bạc: XAG/USD có hướng đến một đợt giảm giá cuối năm không?",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.forex.com/en-us/news-and-analysis/silver-forecast-is-xag-usd-heading-for-a-bearish-year-end/",
+      "source": "Forex.com",
+      "category": "metal",
+      "published": "2026-12-23 23:38"
     },
     {
       "id": "z3afe4",
@@ -530,26 +541,15 @@
       "published": "2026-12-22 19:13"
     },
     {
-      "id": "1cvl4w3",
-      "title": "US Natgas Rises 5% to Three-Week High on Colder Weather Outlook",
-      "title_vi": "Natgas của Mỹ tăng 5% lên mức cao nhất trong ba tuần do thời tiết lạnh hơn",
+      "id": "1ltu325",
+      "title": "Analysis of water scarcity risks in wheat–maize rotation fields in the Sichuan Basin using copula-based stochastic simulation",
+      "title_vi": "Phân tích rủi ro khan hiếm nước trên các cánh đồng luân canh lúa mì-ngô ở lưu vực Tứ Xuyên bằng cách sử dụng mô phỏng ngẫu nhiên dựa trên copula",
       "summary_vi": "",
       "image": "",
-      "link": "https://energynow.com/2026/11/us-natgas-rises-5-to-three-week-high-on-colder-weather-outlook/",
-      "source": "EnergyNow.com",
-      "category": "energy",
-      "published": "2026-12-22 17:04"
-    },
-    {
-      "id": "18o1a5f",
-      "title": "Platinum and Palladium Price Forecast: Prices Slip Ahead of US PCE",
-      "title_vi": "Dự báo giá bạch kim và palladium: Giá trượt trước PCE của Mỹ",
-      "summary_vi": "Bạch kim và palladium vẫn dễ bị tổn thương do sản lượng cao của Mỹ và nhu cầu ô tô yếu gây áp lực lên giá trước báo cáo lạm phát PCE của Mỹ.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/10/Platinum-Palladium-1.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/platinum-and-palladium-price-forecast-prices-slip-ahead-of-us-pce-1654236",
-      "source": "FXEmpire",
-      "category": "metal",
-      "published": "2026-12-22 16:15"
+      "link": "https://www.nature.com/articles/s41598-026-84654-1",
+      "source": "Nature",
+      "category": "agri",
+      "published": "2026-12-22 17:43"
     }
   ]
 }

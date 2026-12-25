@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 23:00",
+  "updated_at": "2026-12-26 00:04",
   "items": [
     {
       "id": "1211mjc",
@@ -11,6 +11,17 @@
       "source": "Louisville Public Media",
       "category": "soft",
       "published": "2026-12-25 16:00"
+    },
+    {
+      "id": "1lmrni2",
+      "title": "Silver forecast: Is XAG/USD about to take out the $40 support?",
+      "title_vi": "Dự báo giá bạc: XAG/USD sắp thủng hỗ trợ 40 USD?",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.stonex.com/en-gb/news-and-analysis/silver-forecast-is-xag-usd-about-to-take-out-the-40-support/",
+      "source": "www.stonex.com",
+      "category": "metal",
+      "published": "2026-12-25 13:02"
     },
     {
       "id": "1vuljn2",
@@ -539,17 +550,6 @@
       "source": "Nasdaq",
       "category": "energy",
       "published": "2026-12-23 22:31"
-    },
-    {
-      "id": "1omqa1f",
-      "title": "Silver Is Quietly Losing Ground to an Eight-Week Dollar Run",
-      "title_vi": "Bạc đang lặng lẽ mất điểm sau đợt tăng giá đồng đô la kéo dài 8 tuần",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.stonex.com/en-gb/news-and-analysis/silver-is-quietly-losing-ground-to-an-eight-week-dollar-run/",
-      "source": "www.stonex.com",
-      "category": "metal",
-      "published": "2026-12-23 21:06"
     }
   ]
 }

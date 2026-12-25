@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:01",
+  "updated_at": "2026-12-25 13:27",
   "items": [
     {
       "id": "17jyuq0",
@@ -55,6 +55,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-25 03:00"
+    },
+    {
+      "id": "7grz1a",
+      "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+      "title_vi": "Vàng giữ mức tăng khi dữ liệu lạm phát cung cấp manh mối cho lộ trình lãi suất của Fed",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
+      "source": "Bloomberg.com",
+      "category": "metal",
+      "published": "2026-12-25 01:56"
     },
     {
       "id": "1os3tdz",
@@ -231,17 +242,6 @@
       "source": "WSJ",
       "category": "energy",
       "published": "2026-12-24 14:53"
-    },
-    {
-      "id": "1fguynn",
-      "title": "Gold rises but heads for weekly loss as Fed rate hike odds grow",
-      "title_vi": "Vàng tăng nhưng có nguy cơ giảm hàng tuần khi tỷ lệ tăng lãi suất của Fed tăng",
-      "summary_vi": "Bengaluru, ngày 24 tháng 12 (SANA) Giá vàng tăng hôm thứ Năm nhưng vẫn có xu hướng giảm hàng tuần do các nhà giao dịch nhận thấy khả năng Cục Dự trữ Liên bang sẽ hành động ngày càng tăng.",
-      "image": "https://sana.sy/en/wp-content/uploads/2026/12/photo_2026-12-24_09-25-26.jpg",
-      "link": "https://sana.sy/en/economic/2371184/",
-      "source": "سانا",
-      "category": "metal",
-      "published": "2026-12-24 13:31"
     },
     {
       "id": "1lv8xsq",

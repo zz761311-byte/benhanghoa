@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 14:02",
+  "updated_at": "2026-12-25 15:00",
   "items": [
     {
       "id": "17jyuq0",
@@ -220,6 +220,17 @@
       "source": "FXEmpire",
       "category": "metal",
       "published": "2026-12-24 17:47"
+    },
+    {
+      "id": "1xby5ra",
+      "title": "Platinum Market Faces 279,000-Ounce Deficit in 2027 as Demand Surges",
+      "title_vi": "Thị trường bạch kim đối mặt với thâm hụt 279.000 ounce vào năm 2027 khi nhu cầu tăng cao",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.chemanalyst.com/NewsAndDeals/NewsDetails/platinum-market-faces-279000-ounce-deficit-in-2027-as-46100",
+      "source": "ChemAnalyst",
+      "category": "metal",
+      "published": "2026-12-24 17:02"
     },
     {
       "id": "la0a4g",
@@ -539,17 +550,6 @@
       "source": "Rigzone",
       "category": "energy",
       "published": "2026-12-23 20:08"
-    },
-    {
-      "id": "4ftvo4",
-      "title": "Commodities in 2027: A changing balance of risks",
-      "title_vi": "Hàng hóa năm 2027: Cán cân rủi ro thay đổi",
-      "summary_vi": "Thị trường hàng hóa phải đối mặt với một bước ngoặt tiềm năng vào năm 2027 khi nới lỏng các hạn chế về nguồn cung và tốc độ tăng trưởng toàn cầu chậm lại sẽ định hình lại triển vọng. Giá dầu có thể chịu áp lực do nguồn cung tăng, trong khi kim loại công nghiệp sẽ được hưởng lợi từ đầu tư AI và điện khí hóa bền vững. Tuy nhiên, căng thẳng địa chính trị, tình hình tài chính ngày càng chặt chẽ hơn.",
-      "image": "https://storage.googleapis.com/web-content.oanda.com/images/3b4fbf3d-haydn-ZT3i-6XW8J8-unsplash.original.jpg",
-      "link": "https://www.marketpulse.com/markets/commodities-in-2027-a-changing-balance-of-risks/",
-      "source": "MarketPulse",
-      "category": "macro",
-      "published": "2026-12-23 20:00"
     }
   ]
 }

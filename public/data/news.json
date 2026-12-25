@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:27",
+  "updated_at": "2026-12-25 14:02",
   "items": [
     {
       "id": "17jyuq0",
@@ -176,6 +176,17 @@
       "source": "WSJ",
       "category": "energy",
       "published": "2026-12-24 20:50"
+    },
+    {
+      "id": "v9ehjg",
+      "title": "Tame Forecasts Dampen Festivities for Natural Gas Bulls",
+      "title_vi": "Dự báo ôn hòa làm giảm bớt sự phấn khích của phe mua khí tự nhiên",
+      "summary_vi": "Hợp đồng tương lai khí tự nhiên giảm khi dự báo thời tiết ôn hòa hạn chế nhu cầu dịp năm mới, nới rộng thặng dư kho dự trữ và làm dịu lo ngại nguồn cung mùa đông bất chấp xuất khẩu LNG mạnh mẽ",
+      "image": "https://apppack-app-naturalgasintel-prod-publics3bucket-8jv5bxjtvpgq.s3.amazonaws.com/images/Market-Open-20260429-v2.width-900.format-webp.webp",
+      "link": "https://naturalgasintel.com/news/tame-forecasts-dampen-festivities-for-natural-gas-bulls/",
+      "source": "Natural Gas Intelligence",
+      "category": "energy",
+      "published": "2026-12-24 20:49"
     },
     {
       "id": "1shssxg",
@@ -539,17 +550,6 @@
       "source": "MarketPulse",
       "category": "macro",
       "published": "2026-12-23 20:00"
-    },
-    {
-      "id": "vo1vs",
-      "title": "Midroog Assigns A2.il Rating and Positive Outlook to Enlight Renewable Energy Ltd. Debentures",
-      "title_vi": "Midroog chỉ định xếp hạng A2.il và triển vọng tích cực cho các trái phiếu của Công ty TNHH Năng lượng tái tạo",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.nasdaq.com/articles/midroog-assigns-a2il-rating-and-positive-outlook-enlight-renewable-energy-ltd-debentures",
-      "source": "Nasdaq",
-      "category": "soft",
-      "published": "2026-12-23 18:29"
     }
   ]
 }

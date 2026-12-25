@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 07:00",
+  "updated_at": "2026-12-25 07:21",
   "items": [
     {
       "id": "1jisyxs",
@@ -77,6 +77,17 @@
       "source": "Nasdaq",
       "category": "soft",
       "published": "2026-12-25 01:44"
+    },
+    {
+      "id": "bagjhk",
+      "title": "Copper (HGUSD) Price Forecast & Prediction 2026–2030",
+      "title_vi": "Dự báo và dự đoán giá đồng (HGUSD) 2026–2030",
+      "summary_vi": "Nhận dự báo giá Đồng mới nhất cho ngày mai và tuần tới. Đi trước thị trường với dự đoán giá HGUSD của chúng tôi cho năm 2026 và 2027 đến 2030.",
+      "image": "https://imagecodex.com/v1/media/417bb76f-e4ee-401d-9344-6da32767d18c.png",
+      "link": "https://coincodex.com/commodity/copper/price-prediction/",
+      "source": "CoinCodex",
+      "category": "metal",
+      "published": "2026-12-25 01:37"
     },
     {
       "id": "1guab77",
@@ -539,17 +550,6 @@
       "source": "Nasdaq",
       "category": "soft",
       "published": "2026-12-23 18:29"
-    },
-    {
-      "id": "6seer",
-      "title": "US to impose 100% tariff on anthracite coal imports",
-      "title_vi": "Mỹ áp thuế 100% đối với than antraxit nhập khẩu",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/122226-us-to-impose-100-tariff-on-anthracite-coal-imports",
-      "source": "S&P Global",
-      "category": "macro",
-      "published": "2026-12-23 18:26"
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-25 16:01",
+  "updated_at": "2026-12-25 17:00",
   "items": [
+    {
+      "id": "1211mjc",
+      "title": "Sugar market forecasts price hikes, leaving candy customers with a bitter taste",
+      "title_vi": "Thị trường đường dự báo giá tăng, khách hàng ăn kẹo phải đắng lòng",
+      "summary_vi": "Những người làm bánh trong mùa lễ này có thể nhận thấy đường và đồ ngọt đắt hơn một chút. Thị trường tương lai cho thấy giá có thể còn tăng hơn nữa.",
+      "image": "https://npr.brightspotcdn.com/dims4/default/e43ce74/2147483647/strip/true/crop/2048x1075+0+126/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fa9%2F6f1d9a914f1dbe80d2c4364047c3%2Fjmh2463.jpg",
+      "link": "https://www.lpm.org/news/2026-12-25/sugar-market-forecasts-price-hikes-leaving-candy-customers-with-a-bitter-taste",
+      "source": "Louisville Public Media",
+      "category": "soft",
+      "published": "2026-12-25 16:00"
+    },
     {
       "id": "17jyuq0",
       "title": "Gold climbs 0.5% but heads for third consecutive weekly loss",
@@ -539,17 +550,6 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-23 20:43"
-    },
-    {
-      "id": "1cy8be7",
-      "title": "Oil, Gas Cos Rue Volatility, Uncertainty",
-      "title_vi": "Dầu, Khí Cos Rue Biến động, Sự không chắc chắn",
-      "summary_vi": "Chủ đề về sự biến động và sự không chắc chắn xuyên suốt một",
-      "image": "https://images.rigzone.com/images/news/articles/Oil-Gas-Cos-Rue-Volatility-Uncertainty-185388-1200x628.png",
-      "link": "https://www.rigzone.com/news/oil_gas_cos_rue_volatility_uncertainty-23-dec-2026-185388-article/",
-      "source": "Rigzone",
-      "category": "energy",
-      "published": "2026-12-23 20:08"
     }
   ]
 }

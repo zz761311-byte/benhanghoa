@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 20:00",
+  "updated_at": "2026-12-25 21:00",
   "items": [
     {
       "id": "1211mjc",
@@ -209,6 +209,17 @@
       "source": "Farm Progress",
       "category": "agri",
       "published": "2026-12-24 19:51"
+    },
+    {
+      "id": "1lrkwix",
+      "title": "US Natural Gas Supply Outlook Hinges on Three Key Shale Basins: Maguire",
+      "title_vi": "Triển vọng cung cấp khí đốt tự nhiên của Hoa Kỳ phụ thuộc vào ba lưu vực đá phiến chính: Maguire",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/04/us-natural-gas-supply-outlook-hinges-on-three-key-shale-basins-maguire/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-24 18:57"
     },
     {
       "id": "e83xw1",
@@ -539,17 +550,6 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-23 20:46"
-    },
-    {
-      "id": "qtf0bj",
-      "title": "2026 in Review: 10 Standout New Coffee Shops on the West Coast",
-      "title_vi": "Đánh giá năm 2026: 10 quán cà phê mới nổi bật ở Bờ Tây",
-      "summary_vi": "Đã báo cáo về gần 30 cửa hàng cà phê nổi bật mở ở Bờ Tây Hoa Kỳ trong năm nay, việc thu hẹp danh sách xuống còn 10 cửa hàng liên quan đến một số lựa chọn khó khăn. Nhiều cửa hàng đã đến...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/23/2026-in-review-10-standout-new-coffee-shops-on-the-west-coast/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-23 20:43"
     }
   ]
 }

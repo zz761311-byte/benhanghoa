@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 22:00",
+  "updated_at": "2026-12-25 23:00",
   "items": [
     {
       "id": "1211mjc",
@@ -376,6 +376,17 @@
       "published": "2026-12-24 05:48"
     },
     {
+      "id": "1h8xvnz",
+      "title": "Cocoa Prices Mixed on Weather Risks and Higher Nigerian Cocoa Exports",
+      "title_vi": "Giá ca cao hỗn hợp do rủi ro thời tiết và xuất khẩu ca cao của Nigeria cao hơn",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.nasdaq.com/articles/cocoa-prices-mixed-weather-risks-and-higher-nigerian-cocoa-exports",
+      "source": "Nasdaq",
+      "category": "soft",
+      "published": "2026-12-24 05:18"
+    },
+    {
       "id": "1uis7jj",
       "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
       "title_vi": "Sự dư thừa LNG bị đẩy lùi khi sự gián đoạn xuất khẩu của Qatar kéo sang năm 2027",
@@ -539,17 +550,6 @@
       "source": "www.stonex.com",
       "category": "metal",
       "published": "2026-12-23 21:06"
-    },
-    {
-      "id": "1wtdhn8",
-      "title": "Diesel prices fall again but rise in shipping attacks adds to uncertainty",
-      "title_vi": "Giá dầu diesel giảm trở lại nhưng các cuộc tấn công vận chuyển gia tăng làm tăng thêm sự không chắc chắn",
-      "summary_vi": "EIA cho biết giá dầu diesel đã giảm ít nhất 20 xu trong tuần trước ở mọi khu vực chính trên cả nước. Tuy nhiên, giá dầu thô đã tăng khoảng 10 USD/thùng trong những ngày gần đây.",
-      "image": "https://img.fleetowner.com/files/base/ebm/fleetowner/image/2026/12/6b2abad1c55ff38aa397f083-trucks_fuel_pumps_1_803641_david_gaylor_dreamstime.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630",
-      "link": "https://www.fleetowner.com/emissions-efficiency/news/55426840/us-diesel-prices-fall-to-479-as-crude-oil-rebounds",
-      "source": "FleetOwner",
-      "category": "energy",
-      "published": "2026-12-23 20:48"
     }
   ]
 }

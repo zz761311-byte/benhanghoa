@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 21:00",
+  "updated_at": "2026-12-25 21:20",
   "items": [
     {
       "id": "1211mjc",
@@ -11,6 +11,17 @@
       "source": "Louisville Public Media",
       "category": "soft",
       "published": "2026-12-25 16:00"
+    },
+    {
+      "id": "1vuljn2",
+      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "title_vi": "Đồng phải đối mặt với khoảng cách đầu tư khai thác trị giá 332 tỷ USD ngay cả khi giá trượt",
+      "summary_vi": "Đồng chạm mức thấp nhất trong một năm vào giữa tháng 12. Cần đầu tư 332 tỷ USD vào các mỏ mới để thu hẹp khoảng cách nguồn cung dự kiến ​​vào năm 2050.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108574547-1797599317873-gettyimages-1047292596-MONGOLIA_OYU_TOLGOI.jpeg?v=1797599342&w=1920&h=1080",
+      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "source": "CNBC",
+      "category": "metal",
+      "published": "2026-12-25 09:26"
     },
     {
       "id": "17jyuq0",
@@ -539,17 +550,6 @@
       "source": "FleetOwner",
       "category": "energy",
       "published": "2026-12-23 20:48"
-    },
-    {
-      "id": "15ajexw",
-      "title": "2026 in Review: Big Coffee Got Even Bigger",
-      "title_vi": "Đánh giá năm 2026: Cà phê lớn thậm chí còn lớn hơn",
-      "summary_vi": "Hàng tỷ đô la đã được trao tay trong toàn ngành cà phê toàn cầu vào năm 2026, khi một số công ty cà phê lớn nhất thế giới phát triển lớn hơn đáng kể và các công ty đầu tư đổ tiền vào nhanh chóng...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/23/2026-in-review-big-coffee-got-even-bigger/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-23 20:46"
     }
   ]
 }

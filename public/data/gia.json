@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-25T12:00:27.019Z",
+ "capNhat": "2026-12-25T13:00:29.654Z",
  "nguon": "Yahoo Finance",
  "soMatHang": 18,
  "tyGia": {
@@ -17,7 +17,7 @@
    "Cacao"
   ],
   "canhBao": [
-   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 162 giờ trước): Cacao"
+   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 163 giờ trước): Cacao"
   ]
  },
  "items": {
@@ -180,7 +180,7 @@
    "doi": -0.0548,
    "doiPhanTram": -2.21,
    "caoTrongNgay": 2.4803,
-   "thapTrongNgay": 2.4156,
+   "thapTrongNgay": 2.4163,
    "cao52Tuan": 3.8232,
    "thap52Tuan": 1.6656,
    "doiMotTuan": -1.24,
@@ -332,7 +332,7 @@
    "dongCuaTruoc": 344,
    "doi": 1.8,
    "doiPhanTram": 0.52,
-   "caoTrongNgay": 348.8,
+   "caoTrongNgay": 348.9,
    "thapTrongNgay": 345.2,
    "cao52Tuan": 377.6,
    "thap52Tuan": 286.4,
@@ -384,7 +384,7 @@
    "doi": 0.72,
    "doiPhanTram": 1.24,
    "caoTrongNgay": 59.09,
-   "thapTrongNgay": 58.5,
+   "thapTrongNgay": 58.51,
    "cao52Tuan": 79.69,
    "thap52Tuan": 48,
    "doiMotTuan": 0.31,
@@ -434,7 +434,7 @@
    "dongCuaTruoc": 553.25,
    "doi": -3,
    "doiPhanTram": -0.54,
-   "caoTrongNgay": 555.25,
+   "caoTrongNgay": 555.75,
    "thapTrongNgay": 549.25,
    "cao52Tuan": 775.75,
    "thap52Tuan": 501.5,
@@ -485,7 +485,7 @@
    "dongCuaTruoc": 295.45,
    "doi": -2.3,
    "doiPhanTram": -0.78,
-   "caoTrongNgay": 285.9,
+   "caoTrongNgay": 287,
    "thapTrongNgay": 282.4,
    "cao52Tuan": 383.85,
    "thap52Tuan": 242.7,
@@ -736,10 +736,10 @@
     3646.7
    ],
    "giaoNgay": {
-    "gia": 3638.1001,
-    "lechSoVoiHopDong": 0.24,
+    "gia": 3636.99,
+    "lechSoVoiHopDong": 0.27,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-25T12:00:11Z"
+    "capNhat": "2026-12-25T13:00:12Z"
    }
   },
   "bac": {
@@ -793,10 +793,10 @@
     42.424
    ],
    "giaoNgay": {
-    "gia": 42.75,
-    "lechSoVoiHopDong": 0.01,
+    "gia": 42.622,
+    "lechSoVoiHopDong": 0.31,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-25T12:00:11Z"
+    "capNhat": "2026-12-25T13:00:11Z"
    }
   },
   "dong": {
@@ -804,7 +804,7 @@
    "dongCuaTruoc": 5.411,
    "doi": 0.1025,
    "doiPhanTram": 1.89,
-   "caoTrongNgay": 5.5475,
+   "caoTrongNgay": 5.548,
    "thapTrongNgay": 5.473,
    "cao52Tuan": 6.83,
    "thap52Tuan": 5.191,
@@ -901,10 +901,10 @@
     1378.9
    ],
    "giaoNgay": {
-    "gia": 1389,
-    "lechSoVoiHopDong": -0.76,
+    "gia": 1384.65,
+    "lechSoVoiHopDong": -0.45,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-25T12:00:15Z"
+    "capNhat": "2026-12-25T13:00:15Z"
    }
   },
   "nhom": {

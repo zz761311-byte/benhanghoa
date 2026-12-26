@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 19:00",
+  "updated_at": "2026-12-26 20:01",
   "items": [
     {
       "id": "gqz98i",
@@ -376,6 +376,17 @@
       "published": "2026-12-24 18:29"
     },
     {
+      "id": "k0rs7e",
+      "title": "Oil Prices Stabilize in Christmas Eve Trading After Sharp Selloff as Middle East Supply Risks Persist",
+      "title_vi": "Giá dầu ổn định trong giao dịch đêm Giáng sinh sau đợt bán tháo mạnh do rủi ro nguồn cung ở Trung Đông vẫn tồn tại",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-24 18:28"
+    },
+    {
       "id": "1ob05pi",
       "title": "Copper Price Forecast: Rebound Builds as Chile Extends Mine Shutdown",
       "title_vi": "Dự báo giá đồng: Sự phục hồi tăng lên khi Chile kéo dài thời gian đóng cửa mỏ",
@@ -539,17 +550,6 @@
       "source": "Nasdaq",
       "category": "soft",
       "published": "2026-12-24 05:18"
-    },
-    {
-      "id": "1mfkzb1",
-      "title": "Severe weather forecast for Chicago area Wednesday lessens",
-      "title_vi": "Dự báo thời tiết khắc nghiệt ở khu vực Chicago vào thứ Tư giảm bớt",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.cbsnews.com/chicago/video/severe-weather-forecast-for-chicago-area-wednesday-lessens/",
-      "source": "CBS News",
-      "category": "soft",
-      "published": "2026-12-24 05:15"
     }
   ]
 }

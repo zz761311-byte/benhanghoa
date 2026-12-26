@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 09:01",
+  "updated_at": "2026-12-26 10:00",
   "items": [
     {
       "id": "1kw8er0",
@@ -22,6 +22,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-26 03:00"
+    },
+    {
+      "id": "15fnxsi",
+      "title": "Precious Metals Forecast 2027: Platinum, Palladium and Copper Outlook",
+      "title_vi": "Dự báo kim loại quý năm 2027: Triển vọng bạch kim, palladium và đồng",
+      "summary_vi": "Dự báo kim loại quý vào năm 2027: bạch kim giữ mức xoay quanh 1.330,37 USD, palađi bảo vệ ở mức 862,65 USD và đồng kiểm tra mức 5,29 USD khi Fed tăng lãi suất và thuế quan của Mỹ sắp xuất hiện.",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/precious-metals-market-illustration-01-2.jpg?width=1201",
+      "link": "https://www.fxempire.com/forecasts/article/precious-metals-forecast-2027-platinum-palladium-and-copper-outlook-1655221",
+      "source": "FXEmpire",
+      "category": "metal",
+      "published": "2026-12-25 22:58"
     },
     {
       "id": "1rkysy3",
@@ -539,17 +550,6 @@
       "source": "Forex.com",
       "category": "metal",
       "published": "2026-12-23 23:38"
-    },
-    {
-      "id": "n207ij",
-      "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
-      "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/09/what-commodity-markets-can-expect-from-the-trump-xi-summit/",
-      "source": "EnergyNow.com",
-      "category": "macro",
-      "published": "2026-12-23 23:33"
     }
   ]
 }

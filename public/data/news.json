@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 13:03",
+  "updated_at": "2026-12-26 13:12",
   "items": [
     {
       "id": "61p4p4",
@@ -409,6 +409,17 @@
       "published": "2026-12-24 13:07"
     },
     {
+      "id": "1cbxlex",
+      "title": "Cocoa Beach Pier Surf Report, Surf Forecast and Surf Cams",
+      "title_vi": "Báo cáo lướt sóng trên bến tàu trên bãi biển Cocoa, dự báo lướt sóng và máy quay lướt sóng",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.surfline.com/surf-report/cocoa-beach-pier/5842041f4e65fad6a7708872",
+      "source": "Surfline",
+      "category": "soft",
+      "published": "2026-12-24 11:57"
+    },
+    {
       "id": "1qmmoa6",
       "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
       "title_vi": "Nhu cầu khí đốt sau năm 2027 phụ thuộc vào việc AI có tự trả tiền hay không",
@@ -539,17 +550,6 @@
       "source": "FXStreet",
       "category": "metal",
       "published": "2026-12-24 00:09"
-    },
-    {
-      "id": "1obapcz",
-      "title": "Natural Gas and Oil Prices Ease, but US Inflation Proves Stubbornly High",
-      "title_vi": "Giá khí đốt và dầu tự nhiên giảm nhưng lạm phát ở Mỹ vẫn ở mức cao",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://naturalgasintel.com/news/natural-gas-and-oil-prices-ease-but-us-inflation-proves-stubbornly-high/",
-      "source": "Natural Gas Intelligence",
-      "category": "energy",
-      "published": "2026-12-23 23:54"
     }
   ]
 }

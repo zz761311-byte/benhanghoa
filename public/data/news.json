@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 14:00",
+  "updated_at": "2026-12-26 15:01",
   "items": [
     {
       "id": "61p4p4",
@@ -253,6 +253,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-24 22:08"
+    },
+    {
+      "id": "tnhtpg",
+      "title": "Silver Forecast: Fade Rallies Near $45 After Orders Fall 1.6%",
+      "title_vi": "Dự báo bạc: Các đợt tăng giá giảm dần gần $ 45 sau khi đơn đặt hàng giảm 1,6%",
+      "summary_vi": "Đơn đặt hàng mới giảm 1,6% xuống còn 340,6 tỷ USD, làm gián đoạn mức tăng 5 tháng, với đơn đặt hàng vận tải giảm 4,3%.",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/10/silver-precious-metal-price-chart-04-5.jpg?width=1201",
+      "link": "https://www.fxempire.com/forecasts/article/silver-forecast-fade-rallies-near-45-after-orders-fall-1-6-1652134",
+      "source": "FXEmpire",
+      "category": "metal",
+      "published": "2026-12-24 21:14"
     },
     {
       "id": "12s08cr",
@@ -539,17 +550,6 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "category": "energy",
       "published": "2026-12-24 00:39"
-    },
-    {
-      "id": "1tbxjo4",
-      "title": "Silver Price Forecast: Bearish technical setup keeps downside risks intact",
-      "title_vi": "Dự báo giá bạc: Thiết lập kỹ thuật giảm giá giữ nguyên rủi ro giảm giá",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWGhOdHZFUXh5Y1pLUlRiRzRvQWZNV3Vmdy1ITXFKSmVHRVAwRmdtWEpLclpDVVZUeElENXp2Q1dPV1dIVVpQSlZhTkp2Y1hIMmtHTkktbmt5N2dsZThEdDF4QUc5c3VFd19mWUQwNnFjYnVBd19CVEQzc0gtZWZIdTNhSGNjX0F5d0Z5Z3dVTVVTZElRRGk2V1VUUDVnWlpydjlZczJVMElRbTNVQk5DaDA1Q3hKbEk?oc=5",
-      "source": "FXStreet",
-      "category": "metal",
-      "published": "2026-12-24 00:09"
     }
   ]
 }

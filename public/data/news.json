@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 07:01",
+  "updated_at": "2026-12-26 07:13",
   "items": [
     {
       "id": "1kw8er0",
@@ -22,6 +22,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-26 03:00"
+    },
+    {
+      "id": "1rkysy3",
+      "title": "Brazilian harvest triggers global soybean price pressure",
+      "title_vi": "Vụ thu hoạch của Brazil gây áp lực giá đậu tương toàn cầu",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://farmtario.com/markets-business/markets/brazilian-harvest-triggers-global-soybean-price-pressure/",
+      "source": "Farmtario",
+      "category": "agri",
+      "published": "2026-12-25 18:06"
     },
     {
       "id": "1211mjc",
@@ -539,17 +550,6 @@
       "source": "EnergyNow.com",
       "category": "macro",
       "published": "2026-12-23 23:33"
-    },
-    {
-      "id": "1hebga",
-      "title": "A Guide to Trump’s Section 232 Tariffs, in Maps",
-      "title_vi": "Hướng dẫn về Thuế quan Mục 232 của Trump, trên Bản đồ",
-      "summary_vi": "Tổng thống Donald Trump đã phát động một làn sóng áp dụng thuế quan và điều tra theo Mục 232, nhằm tìm cách bảo vệ an ninh quốc gia của Hoa Kỳ. Những đồ họa này cho thấy quy mô và cấu trúc sự phụ thuộc của Hoa Kỳ vào các nhà cung cấp nước ngoài đối với các sản phẩm từ ô tô đến đồng.",
-      "image": "https://assets.cfr.org/images/t_og_image_landscape/v1758106502/result_GettyImages-2209945896_6171e7758/result_GettyImages-2209945896_6171e7758.jpg",
-      "link": "https://www.cfr.org/articles/guide-trumps-section-232-tariffs-nine-maps",
-      "source": "Council on Foreign Relations",
-      "category": "macro",
-      "published": "2026-12-23 23:20"
     }
   ]
 }

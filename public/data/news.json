@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-26 18:00",
+  "updated_at": "2026-12-26 19:00",
   "items": [
+    {
+      "id": "gqz98i",
+      "title": "Marines, Metals and Modernisation: Trump’s New Geopolitical Dilemma",
+      "title_vi": "Thủy quân lục chiến, kim loại và hiện đại hóa: Thế lưỡng nan địa chính trị mới của Trump",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.modernghana.com/news/1556923/marines-metals-and-modernisation-trumps-new.html",
+      "source": "Modern Ghana",
+      "category": "metal",
+      "published": "2026-12-26 18:13"
+    },
     {
       "id": "61p4p4",
       "title": "13th St. South Surf Report, Surf Forecast and Surf Cam",
@@ -409,6 +420,17 @@
       "published": "2026-12-24 15:01"
     },
     {
+      "id": "my7osy",
+      "title": "U.S.-China trade truce extended; corn sales surge as soybeans cool",
+      "title_vi": "Thỏa thuận ngừng bắn thương mại Mỹ-Trung kéo dài; doanh số bán ngô tăng do đậu nành hạ nhiệt",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
+      "source": "Farm Progress",
+      "category": "agri",
+      "published": "2026-12-24 15:00"
+    },
+    {
       "id": "bkh7ad",
       "title": "Oil Extends Losses as Middle East Supply Concerns Ease",
       "title_vi": "Dầu tiếp tục thua lỗ khi mối lo ngại về nguồn cung ở Trung Đông giảm bớt",
@@ -528,28 +550,6 @@
       "source": "CBS News",
       "category": "soft",
       "published": "2026-12-24 05:15"
-    },
-    {
-      "id": "exvd0j",
-      "title": "SOFTS-Arabica coffee surges amid forecast for dry, hot weather in Brazil",
-      "title_vi": "Cà phê SOFTS-Arabica tăng vọt do dự báo thời tiết khô nóng ở Brazil",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.marketscreener.com/news/softs-arabica-coffee-surges-amid-forecast-for-dry-hot-weather-in-brazil-ce7959dad188f62d",
-      "source": "marketscreener.com",
-      "category": "soft",
-      "published": "2026-12-24 02:48"
-    },
-    {
-      "id": "yfklqa",
-      "title": "Russia's Oil Revenue Heads for Six-Year Low Despite Price Surge",
-      "title_vi": "Doanh thu từ dầu mỏ của Nga hướng tới mức thấp nhất trong 6 năm bất chấp giá tăng",
-      "summary_vi": "Nga đang trên đà thu về doanh thu dầu khí hàng năm thấp nhất kể từ năm 2020, bất chấp giá dầu thô Brent tăng 50% trong năm nay.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-23_cd6zbv9rlk.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "category": "energy",
-      "published": "2026-12-24 02:00"
     }
   ]
 }

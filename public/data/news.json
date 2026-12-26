@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-26 10:00",
+  "updated_at": "2026-12-26 11:01",
   "items": [
+    {
+      "id": "61p4p4",
+      "title": "13th St. South Surf Report, Surf Forecast and Surf Cam",
+      "title_vi": "Báo cáo Lướt sóng Nam lần thứ 13, Dự báo Lướt sóng và Cam Lướt sóng",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.surfline.com/surf-report/13th-st-south/6a8ff118fa760604340aa1e4",
+      "source": "Surfline",
+      "category": "soft",
+      "published": "2026-12-26 08:59"
+    },
     {
       "id": "1kw8er0",
       "title": "World’s Largest Wind Farm Begins Operations in North Sea",
@@ -198,6 +209,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-25 01:00"
+    },
+    {
+      "id": "n207ij",
+      "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
+      "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/09/what-commodity-markets-can-expect-from-the-trump-xi-summit/",
+      "source": "EnergyNow.com",
+      "category": "macro",
+      "published": "2026-12-24 23:04"
     },
     {
       "id": "iqyegv",
@@ -528,28 +550,6 @@
       "source": "Natural Gas Intelligence",
       "category": "energy",
       "published": "2026-12-23 23:54"
-    },
-    {
-      "id": "1cvl4w3",
-      "title": "US Natgas Rises 5% to Three-Week High on Colder Weather Outlook",
-      "title_vi": "Natgas của Mỹ tăng 5% lên mức cao nhất trong ba tuần do thời tiết lạnh hơn",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/11/us-natgas-rises-5-to-three-week-high-on-colder-weather-outlook/",
-      "source": "EnergyNow.com",
-      "category": "energy",
-      "published": "2026-12-23 23:49"
-    },
-    {
-      "id": "t15ia4",
-      "title": "Silver Forecast: Is XAG/USD Heading for a Bearish Year-End?",
-      "title_vi": "Dự báo bạc: XAG/USD có hướng đến một đợt giảm giá cuối năm không?",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.forex.com/en-us/news-and-analysis/silver-forecast-is-xag-usd-heading-for-a-bearish-year-end/",
-      "source": "Forex.com",
-      "category": "metal",
-      "published": "2026-12-23 23:38"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 00:00",
+  "updated_at": "2026-12-27 01:02",
   "items": [
     {
       "id": "1conqba",
@@ -154,6 +154,17 @@
       "source": "CME Group",
       "category": "agri",
       "published": "2026-12-25 07:07"
+    },
+    {
+      "id": "1c4ae9h",
+      "title": "Aluminum price slumps to nearly 15-month low as surplus looms",
+      "title_vi": "Giá nhôm giảm xuống mức thấp nhất trong gần 15 tháng khi dư cung cận kề",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzJqUnhsdVY1NWNsRjZQbnFPcEZMSGdOTi1CQUI5U1ZnVm9QQkdMTVlDLVQ1UUFQQWhkbi11TnJaN0p1anRYNGNmM29KeU43U3l5ZDJzXzB4TFFlLXprcHl3RTAtRW9BOF83YjBYVG1LMGJFV0kxNjN6Z01Sdko4TWFGV1d0UFlXVFl6cm5qejlGcTg?oc=5",
+      "source": "Mining.com",
+      "category": "metal",
+      "published": "2026-12-25 06:52"
     },
     {
       "id": "93xgp0",
@@ -539,17 +550,6 @@
       "source": "Invezz",
       "category": "metal",
       "published": "2026-12-24 06:26"
-    },
-    {
-      "id": "1wrz2z",
-      "title": "Soybean futures rise as outlook for South American weather turns adverse for crops (SOYB:NYSEARCA)",
-      "title_vi": "Giá đậu tương kỳ hạn tăng do triển vọng thời tiết Nam Mỹ trở nên bất lợi cho cây trồng (SOYB:NYSEARCA)",
-      "summary_vi": "Giá đậu tương kỳ hạn lấy lại phần nào trong phiên trước",
-      "image": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/184878412/image_184878412.jpg?io=getty-c-og",
-      "link": "https://seekingalpha.com/news/4686508-soybean-futures-rise-as-outlook-for-south-american-weather-turns-adverse-for-crops",
-      "source": "Seeking Alpha",
-      "category": "agri",
-      "published": "2026-12-24 06:15"
     }
   ]
 }

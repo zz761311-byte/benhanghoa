@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 16:00",
+  "updated_at": "2026-12-26 17:01",
   "items": [
     {
       "id": "61p4p4",
@@ -110,6 +110,17 @@
       "source": "Nation Thailand",
       "category": "metal",
       "published": "2026-12-25 07:45"
+    },
+    {
+      "id": "1c5u3w4",
+      "title": "Black Sea Wheat (CVB) Financially Settled (Argus) Futures Contract Specs",
+      "title_vi": "Thông số hợp đồng tương lai lúa mì Biển Đen (CVB) được thanh toán bằng tài chính (Argus)",
+      "summary_vi": "Tìm thông tin về Thông số hợp đồng tương lai lúa mì Biển Đen (CVB) thanh toán bằng tài chính (Argus) do CME Group cung cấp. Xem thông số hợp đồng",
+      "image": "https://www.cmegroup.com/content/dam/cmegroup/markets/agriculture/images/black-sea-cvb-wheat-thumbnail.jpg",
+      "link": "https://www.cmegroup.com/markets/agriculture/grains/black-sea-wheat-cvb-financially-settled-argus/specs",
+      "source": "CME Group",
+      "category": "agri",
+      "published": "2026-12-25 07:07"
     },
     {
       "id": "1jisyxs",
@@ -508,6 +519,17 @@
       "published": "2026-12-24 05:18"
     },
     {
+      "id": "1mfkzb1",
+      "title": "Severe weather forecast for Chicago area Wednesday lessens",
+      "title_vi": "Dự báo thời tiết khắc nghiệt ở khu vực Chicago vào thứ Tư giảm bớt",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.cbsnews.com/chicago/video/severe-weather-forecast-for-chicago-area-wednesday-lessens/",
+      "source": "CBS News",
+      "category": "soft",
+      "published": "2026-12-24 05:15"
+    },
+    {
       "id": "exvd0j",
       "title": "SOFTS-Arabica coffee surges amid forecast for dry, hot weather in Brazil",
       "title_vi": "Cà phê SOFTS-Arabica tăng vọt do dự báo thời tiết khô nóng ở Brazil",
@@ -528,28 +550,6 @@
       "source": "Crude Oil Prices Today | OilPrice.com",
       "category": "energy",
       "published": "2026-12-24 02:00"
-    },
-    {
-      "id": "j44g33",
-      "title": "Brazil cuts sugarcane crush forecast due to impact of El Niño",
-      "title_vi": "Brazil cắt giảm dự báo sản lượng mía do ảnh hưởng của El Niño",
-      "summary_vi": "Mưa quá nhiều đã làm trì hoãn công việc thực địa và giảm diện tích thu hoạch, đồng thời làm giảm dự báo sản lượng đường và ethanol từ CONAB",
-      "image": "https://s2-valorinternational.glbimg.com/KZeGJxv6zG99slQoNB_gLPlWx-o=/1773x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_37554604729d4b2f9f3eb9ad8a691345/internal_photos/bs/2023/F/9/VM37pXQHuqnxgTgrX8bw/cortesia-20unica1.jpg",
-      "link": "https://valorinternational.globo.com/agribusiness/news/2026/12/23/brazil-cuts-sugarcane-crush-forecast-due-to-impact-of-el-nino.ghtml",
-      "source": "Valor International",
-      "category": "soft",
-      "published": "2026-12-24 01:00"
-    },
-    {
-      "id": "15uuqdi",
-      "title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News",
-      "title_vi": "Ukraine dùng hơn 1.000 máy bay không người lái tấn công Nga, tấn công kho dầu ở St. Petersburg - ABC News",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://abcnews.com/International/ukraine-targets-russia-1000-drones-striking-oil-terminal/story?id",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "category": "energy",
-      "published": "2026-12-24 00:39"
     }
   ]
 }

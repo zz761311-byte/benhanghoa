@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 05:00",
+  "updated_at": "2026-12-28 06:00",
   "items": [
     {
       "id": "xmjarm",
@@ -198,6 +198,17 @@
       "source": "FXEmpire",
       "category": "metal",
       "published": "2026-12-25 22:58"
+    },
+    {
+      "id": "1lrkwix",
+      "title": "US Natural Gas Supply Outlook Hinges on Three Key Shale Basins: Maguire",
+      "title_vi": "Triển vọng cung cấp khí đốt tự nhiên của Hoa Kỳ phụ thuộc vào ba lưu vực đá phiến chính: Maguire",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/04/us-natural-gas-supply-outlook-hinges-on-three-key-shale-basins-maguire/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-25 20:03"
     },
     {
       "id": "1rkysy3",
@@ -539,17 +550,6 @@
       "source": "Natural Gas Intelligence",
       "category": "energy",
       "published": "2026-12-24 20:49"
-    },
-    {
-      "id": "1shssxg",
-      "title": "El Niño cuts Brazil's corn forecast, threatens soy crop",
-      "title_vi": "El Niño cắt giảm dự báo ngô của Brazil, đe dọa vụ đậu nành",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.farmprogress.com/tv-and-radio/el-ni-o-cuts-brazil-s-corn-forecast-threatens-soy-crop",
-      "source": "Farm Progress",
-      "category": "agri",
-      "published": "2026-12-24 19:51"
     }
   ]
 }

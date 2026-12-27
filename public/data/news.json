@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 15:01",
+  "updated_at": "2026-12-27 16:01",
   "items": [
     {
       "id": "7pltfs",
@@ -22,6 +22,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-27 07:00"
+    },
+    {
+      "id": "1voe5kl",
+      "title": "Cocoa Prices Mixed on West African Weather and Larger Global Supplies",
+      "title_vi": "Giá ca cao biến động trái chiều do thời tiết Tây Phi và nguồn cung toàn cầu tăng lớn",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.nasdaq.com/articles/cocoa-prices-mixed-west-african-weather-and-larger-global-supplies",
+      "source": "Nasdaq",
+      "category": "soft",
+      "published": "2026-12-27 04:14"
     },
     {
       "id": "1hw2rmd",
@@ -539,17 +550,6 @@
       "source": "ChemAnalyst",
       "category": "metal",
       "published": "2026-12-24 17:02"
-    },
-    {
-      "id": "1quga4",
-      "title": "Cotton prices may stay at loftier levels in 2027",
-      "title_vi": "Giá bông có thể ở mức cao hơn vào năm 2027",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.farmprogress.com/cotton/cotton-prices-may-stay-at-loftier-levels-in-2027",
-      "source": "Farm Progress",
-      "category": "soft",
-      "published": "2026-12-24 15:01"
     }
   ]
 }

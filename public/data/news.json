@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 12:01",
+  "updated_at": "2026-12-27 13:01",
   "items": [
     {
       "id": "7pltfs",
@@ -165,6 +165,17 @@
       "source": "www.stonex.com",
       "category": "metal",
       "published": "2026-12-25 13:02"
+    },
+    {
+      "id": "15uuqdi",
+      "title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News",
+      "title_vi": "Ukraine dùng hơn 1.000 máy bay không người lái tấn công Nga, tấn công kho dầu ở St. Petersburg - ABC News",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://abcnews.com/International/ukraine-targets-russia-1000-drones-striking-oil-terminal/story?id",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "category": "energy",
+      "published": "2026-12-25 11:06"
     },
     {
       "id": "1vuljn2",
@@ -539,17 +550,6 @@
       "source": "WSJ",
       "category": "energy",
       "published": "2026-12-24 14:53"
-    },
-    {
-      "id": "1lv8xsq",
-      "title": "Oil and Gas Federalism in Iraq: An Analysis of the Federal Supreme Court’s Interpretative Decision No. 268/Federal/2026",
-      "title_vi": "Chủ nghĩa liên bang dầu khí ở Iraq: Phân tích Quyết định giải thích của Tòa án Tối cao Liên bang số 268/Liên bang/2026",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.iconnectblog.com/oil-and-gas-federalism-in-iraq-an-analysis-of-the-federal-supreme-courts-interpretative-decision-no-268-federal-2026/",
-      "source": "www.iconnectblog.com",
-      "category": "energy",
-      "published": "2026-12-24 13:07"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 04:00",
+  "updated_at": "2026-12-28 05:00",
   "items": [
     {
       "id": "xmjarm",
@@ -77,6 +77,17 @@
       "source": "Nasdaq",
       "category": "soft",
       "published": "2026-12-27 04:14"
+    },
+    {
+      "id": "schipg",
+      "title": "Hudson: Growers Feel the Squeeze Even as Optimism Rises",
+      "title_vi": "Hudson: Người trồng trọt cảm thấy bị siết chặt ngay cả khi sự lạc quan gia tăng",
+      "summary_vi": "Chi phí đầu vào tiếp tục cản trở sản xuất bông.",
+      "image": "https://www.cottongrower.com/wp-content/uploads/2020/01/Farmers-on-tablet.jpg",
+      "link": "https://www.cottongrower.com/market-analysis/hudson-growers-feel-the-squeeze-even-as-optimism-rises/",
+      "source": "Cotton Grower",
+      "category": "soft",
+      "published": "2026-12-27 03:20"
     },
     {
       "id": "1hw2rmd",
@@ -539,17 +550,6 @@
       "source": "Farm Progress",
       "category": "agri",
       "published": "2026-12-24 19:51"
-    },
-    {
-      "id": "1lrkwix",
-      "title": "US Natural Gas Supply Outlook Hinges on Three Key Shale Basins: Maguire",
-      "title_vi": "Triển vọng cung cấp khí đốt tự nhiên của Hoa Kỳ phụ thuộc vào ba lưu vực đá phiến chính: Maguire",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/04/us-natural-gas-supply-outlook-hinges-on-three-key-shale-basins-maguire/",
-      "source": "EnergyNow.com",
-      "category": "energy",
-      "published": "2026-12-24 18:57"
     }
   ]
 }

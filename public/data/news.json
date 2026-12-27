@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 23:00",
+  "updated_at": "2026-12-27 23:20",
   "items": [
     {
       "id": "xmjarm",
@@ -22,6 +22,17 @@
       "source": "NPR",
       "category": "energy",
       "published": "2026-12-27 20:09"
+    },
+    {
+      "id": "1eagb26",
+      "title": "Continued Growth Forecast For Both Supply, Demand This Winter Heating Season | Cover Story | Magazine",
+      "title_vi": "Dự Báo Tiếp Tục Tăng Trưởng Cho Cả Cung, Cầu Trong Mùa Sưởi Ấm Mùa Đông Này | Truyện Bìa | Tạp chí",
+      "summary_vi": "WASHINGTON — Trong khi nguồn cung bổ sung mạnh mẽ, xuất khẩu khí đốt tự nhiên hóa lỏng ngày càng tăng và nhu cầu của ngành điện ngày càng tăng khiến các nhà sản xuất Hoa Kỳ tiếp tục tăng trưởng thị trường, lượng hàng tồn kho dồi dào và sản lượng sản xuất kỷ lục dự kiến ​​sẽ làm giảm xu hướng giá theo mùa, theo Natural Gas Supp",
+      "image": "https://www.aogr.com/uploads/general/img-1226-cs-social.png",
+      "link": "https://www.aogr.com/magazine/cover-story/continued-growth-forecast-for-both-supply-demand-this-winter-heating-season",
+      "source": "American Oil & Gas Reporter",
+      "category": "energy",
+      "published": "2026-12-27 20:06"
     },
     {
       "id": "7pltfs",
@@ -539,17 +550,6 @@
       "source": "EnergyNow.com",
       "category": "energy",
       "published": "2026-12-24 18:29"
-    },
-    {
-      "id": "k0rs7e",
-      "title": "Oil Prices Stabilize in Christmas Eve Trading After Sharp Selloff as Middle East Supply Risks Persist",
-      "title_vi": "Giá dầu ổn định trong giao dịch đêm Giáng sinh sau đợt bán tháo mạnh do rủi ro nguồn cung ở Trung Đông vẫn tồn tại",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/12/the-day-before-christmas-oil-prices-stabilize-in-christmas-eve-trading-after-sharp-selloff-as-middle-east-supply-risks-persist/",
-      "source": "EnergyNow.com",
-      "category": "energy",
-      "published": "2026-12-24 18:28"
     }
   ]
 }

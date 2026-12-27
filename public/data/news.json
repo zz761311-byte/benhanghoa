@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-27 21:00",
+  "updated_at": "2026-12-27 22:00",
   "items": [
+    {
+      "id": "88rpuj",
+      "title": "The price of oil and gas saw wild fluctuations in 2026",
+      "title_vi": "Giá dầu khí biến động mạnh trong năm 2026",
+      "summary_vi": "Giá dầu là một trong những câu chuyện lớn nhất trong năm khi giá xăng tăng vọt sau khi Mỹ và Israel tấn công Iran. Chúng tôi tóm tắt lại những hậu quả của việc này vào năm 2026, cả về chính trị và kinh tế.",
+      "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+      "source": "NPR",
+      "category": "energy",
+      "published": "2026-12-27 20:09"
+    },
     {
       "id": "7pltfs",
       "title": "Sunday rain, North Georgia snow before dry New Year forecast",
@@ -539,17 +550,6 @@
       "source": "FXEmpire",
       "category": "metal",
       "published": "2026-12-24 17:47"
-    },
-    {
-      "id": "1jjakp1",
-      "title": "Average global copper prices surge 35.6% as US stockpiles copper and African nation approves $258 million energy expansion",
-      "title_vi": "Giá đồng trung bình toàn cầu tăng 35,6% do Mỹ dự trữ đồng và quốc gia châu Phi phê duyệt mở rộng năng lượng 258 triệu USD",
-      "summary_vi": "Giá đồng toàn cầu trung bình 35",
-      "image": "https://ocdn.eu/pulscms-transforms/1/CtSktkqTURBXy9jNjljY2Q2NGNjYjM0M2Q1NWEzMDJmMGJlYmNiOGI0OS5qcGVnkpUDAADNCWDNBUaTBc0EsM0Cdg",
-      "link": "https://africa.businessinsider.com/local/markets/average-global-copper-prices-surge-356-as-us-stockpiles-copper-and-african-nation/emwt9t5",
-      "source": "Business Insider Africa",
-      "category": "metal",
-      "published": "2026-12-24 17:07"
     }
   ]
 }

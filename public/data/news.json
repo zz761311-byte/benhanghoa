@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 09:01",
+  "updated_at": "2026-12-27 11:01",
   "items": [
     {
       "id": "27o4zs",
@@ -264,6 +264,17 @@
       "source": "Barchart.com",
       "category": "soft",
       "published": "2026-12-25 02:22"
+    },
+    {
+      "id": "rdmpfm",
+      "title": "Corn, Soybeans and Wheat Settle Near the Lows | Thursday, Dec. 24, 2026",
+      "title_vi": "Ngô, đậu nành và lúa mì định cư gần mức thấp | Thứ Năm, ngày 24 tháng 12 năm 2026",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.agriculture.com/corn-soybeans-and-wheat-settle-near-the-lows-or-thursday-dec-24-2026-12413619",
+      "source": "Successful Farming",
+      "category": "agri",
+      "published": "2026-12-25 02:11"
     },
     {
       "id": "1os3tdz",
@@ -539,17 +550,6 @@
       "source": "Economies.com",
       "category": "metal",
       "published": "2026-12-24 12:01"
-    },
-    {
-      "id": "1cbxlex",
-      "title": "Cocoa Beach Pier Surf Report, Surf Forecast and Surf Cams",
-      "title_vi": "Báo cáo lướt sóng trên bến tàu trên bãi biển Cocoa, dự báo lướt sóng và máy quay lướt sóng",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.surfline.com/surf-report/cocoa-beach-pier/5842041f4e65fad6a7708872",
-      "source": "Surfline",
-      "category": "soft",
-      "published": "2026-12-24 11:57"
     }
   ]
 }

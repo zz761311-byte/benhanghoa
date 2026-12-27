@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 13:01",
+  "updated_at": "2026-12-27 14:01",
   "items": [
     {
       "id": "7pltfs",
@@ -231,6 +231,17 @@
       "source": "StockInvest.us",
       "category": "metal",
       "published": "2026-12-25 06:22"
+    },
+    {
+      "id": "917a4c",
+      "title": "Luckin Coffee Stock Price Forecast. Should You Buy LKNCY?",
+      "title_vi": "Dự báo giá cổ phiếu cà phê Luckin. Bạn có nên mua LKNCY?",
+      "summary_vi": "Khám phá đánh giá mua/giữ/bán LKNCY, điểm kỹ thuật, dự báo xu hướng 3 tháng, biểu đồ giá, hỗ trợ và kháng cự cũng như hiệu suất.",
+      "image": "https://stockinvest.us/storage/chart/LKNCY/main/3.png",
+      "link": "https://stockinvest.us/stock/LKNCY",
+      "source": "StockInvest.us",
+      "category": "soft",
+      "published": "2026-12-25 06:17"
     },
     {
       "id": "1jisyxs",
@@ -519,6 +530,17 @@
       "published": "2026-12-24 15:01"
     },
     {
+      "id": "z60eo1",
+      "title": "Copper price: Rio slashes production guidance",
+      "title_vi": "Giá đồng: Rio cắt giảm hướng dẫn sản xuất",
+      "summary_vi": "Việc triển khai bị trì hoãn tại Escondida, trình tự khai thác tại Kennecott.",
+      "image": "https://www.mining.com/wp-content/uploads/2016/06/rio-tintos-kennecott-wins-clean-air-lawsuit-in-the-us.jpg",
+      "link": "https://www.mining.com/copper-price-rio-slashes-production-guidance/",
+      "source": "Mining.com",
+      "category": "metal",
+      "published": "2026-12-24 15:00"
+    },
+    {
       "id": "lv9xly",
       "title": "Hydrogen, Catalysts and Jewellery: The Three Forces Behind Platinum Demand",
       "title_vi": "Hydro, chất xúc tác và đồ trang sức: Ba lực lượng đằng sau nhu cầu bạch kim",
@@ -528,28 +550,6 @@
       "source": "Beinsure",
       "category": "metal",
       "published": "2026-12-24 15:00"
-    },
-    {
-      "id": "my7osy",
-      "title": "U.S.-China trade truce extended; corn sales surge as soybeans cool",
-      "title_vi": "Thỏa thuận ngừng bắn thương mại Mỹ-Trung kéo dài; doanh số bán ngô tăng do đậu nành hạ nhiệt",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.farmprogress.com/markets-and-quotes/morning-market-review",
-      "source": "Farm Progress",
-      "category": "agri",
-      "published": "2026-12-24 15:00"
-    },
-    {
-      "id": "bkh7ad",
-      "title": "Oil Extends Losses as Middle East Supply Concerns Ease",
-      "title_vi": "Dầu tiếp tục thua lỗ khi mối lo ngại về nguồn cung ở Trung Đông giảm bớt",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1",
-      "source": "WSJ",
-      "category": "energy",
-      "published": "2026-12-24 14:53"
     }
   ]
 }

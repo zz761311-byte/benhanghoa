@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-29 04:01",
+  "updated_at": "2026-12-29 05:01",
   "items": [
+    {
+      "id": "1and317",
+      "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+      "title_vi": "Lệnh cấm LNG của Nga đến Châu Âu với mức dự trữ khí đốt ở mức thấp nhất trong 5 năm",
+      "summary_vi": "Hai chuyến hàng khí đốt tự nhiên hóa lỏng cuối cùng từ cơ sở Yamal LNG của Novatek đã rời Nga và đang trên đường đến Liên minh châu Âu trong chuyến giao hàng LNG cuối cùng của Nga cho khối trước khi lệnh cấm có hiệu lực vào thứ Sáu. Thời điểm không thể tồi tệ hơn.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-28_fjypwda6ou.jpg",
+      "link": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-29 05:00"
+    },
     {
       "id": "tgr2bp",
       "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
@@ -88,17 +99,6 @@
       "source": "OilPrice",
       "category": "macro",
       "published": "2026-12-29 00:00"
-    },
-    {
-      "id": "1rfm622",
-      "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
-      "title_vi": "Nigeria và Algeria thúc đẩy Dự án Đường ống dẫn khí xuyên Sahara trị giá 13 tỷ USD",
-      "summary_vi": "Các công ty năng lượng nhà nước của Nigeria và Algeria đang thúc đẩy tiến độ để đạt được quyết định đầu tư cuối cùng vào năm 2027 đối với dự án Đường ống dẫn khí xuyên Sahara lớn trị giá dự kiến 13 tỷ USD. NNPC của Nigeria và Sonatrach của Algeria đang đẩy mạnh công tác xây dựng ban đầu",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_jynzvpbc7f.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-28 23:30"
     },
     {
       "id": "ytoult",
@@ -198,6 +198,17 @@
       "source": "Crude Oil Prices Today | OilPrice.com",
       "category": "energy",
       "published": "2026-12-28 19:30"
+    },
+    {
+      "id": "cnacv3",
+      "title": "State Council Tariff Commission Releases 2027 Tariff Adjustment Plan",
+      "title_vi": "Ủy ban Thuế quan Hội đồng Nhà nước công bố Kế hoạch điều chỉnh thuế quan năm 2027",
+      "summary_vi": "Ủy ban Thuế quan Hải quan thuộc Hội đồng Nhà nước đã công bố Kế hoạch điều chỉnh thuế quan năm 2027, có hiệu lực từ ngày 1 tháng 1 năm 2027, giảm thuế nhập khẩu tạm thời đối với 936 mặt hàng, bao gồm các bộ phận chính...",
+      "image": "https://static.metal.com/common.metal.com/images/og-logo.png",
+      "link": "https://news.metal.com/newscontent/JKE5XUGQSH3TZJCJHIKVAYOMWH4MKUVYBCM6D4A-state-council-tariff-commission-releases-2027-tariff-adjustment-plan",
+      "source": "Shanghai Metals Market",
+      "category": "macro",
+      "published": "2026-12-28 18:25"
     },
     {
       "id": "30k9j2",
@@ -539,17 +550,6 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "category": "energy",
       "published": "2026-12-25 11:06"
-    },
-    {
-      "id": "1vuljn2",
-      "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-      "title_vi": "Đồng phải đối mặt với khoảng cách đầu tư khai thác trị giá 332 tỷ USD ngay cả khi giá trượt",
-      "summary_vi": "Đồng chạm mức thấp nhất trong một năm vào giữa tháng 12. Cần đầu tư 332 tỷ USD vào các mỏ mới để thu hẹp khoảng cách nguồn cung dự kiến ​​vào năm 2050.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108574547-1797599317873-gettyimages-1047292596-MONGOLIA_OYU_TOLGOI.jpeg?v=1797599342&w=1920&h=1080",
-      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-      "source": "CNBC",
-      "category": "metal",
-      "published": "2026-12-25 09:26"
     }
   ]
 }

@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-28 19:01",
+  "updated_at": "2026-12-28 20:01",
   "items": [
+    {
+      "id": "yneqm",
+      "title": "European Gas Prices Near Four-Month Low as Stock Draws Slow",
+      "title_vi": "Giá khí đốt châu Âu gần mức thấp nhất trong 4 tháng do tồn kho giảm chậm",
+      "summary_vi": "Giá khí đốt tự nhiên chuẩn của châu Âu tăng vào sáng thứ Hai tại Amsterdam, nhưng vẫn ở gần mức thấp nhất trong 4 tháng do nhập khẩu LNG mạnh và thời tiết ôn hòa hơn ở tây bắc châu Âu đã làm chậm lại sự sụt giảm hàng tồn kho trong những tuần gần đây. Giá tháng trước tại Hà Lan",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_qbmxygnb30.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-28 19:30"
+    },
+    {
+      "id": "xh7n2w",
+      "title": "Firm dollar and Fed rate hike bets pressure gold",
+      "title_vi": "Đồng đô la vững và kỳ vọng Fed tăng lãi suất gây áp lực lên vàng",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/world/india/gold-slips-firm-dollar-fed-rate-hike-bets-weigh-2026-12-28/",
+      "source": "Reuters",
+      "category": "metal",
+      "published": "2026-12-28 19:22"
+    },
     {
       "id": "1r7nydy",
       "title": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
@@ -44,17 +66,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-28 15:50"
-    },
-    {
-      "id": "2iui1e",
-      "title": "Firm dollar, Fed rate hike bets keep gold under pressure",
-      "title_vi": "Đồng đô la vững, đặt cược tăng lãi suất của Fed khiến vàng chịu áp lực",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-      "source": "Reuters",
-      "category": "metal",
-      "published": "2026-12-28 14:47"
     },
     {
       "id": "1aep014",
@@ -200,17 +211,6 @@
       "published": "2026-12-27 03:20"
     },
     {
-      "id": "1hw2rmd",
-      "title": "The Hidden Cost of the World’s Nuclear Revival",
-      "title_vi": "Cái giá tiềm ẩn của sự hồi sinh hạt nhân của thế giới",
-      "summary_vi": "Thời kỳ phục hưng hạt nhân đang diễn ra trên toàn thế giới khi các chính phủ tìm cách đa dạng hóa tổ hợp năng lượng và giảm sự phụ thuộc vào nhiên liệu hóa thạch để tăng cường an ninh năng lượng. Năng lượng hạt nhân có thể cung cấp nguồn năng lượng sạch dồi dào trong vài thập kỷ, với độ tin cậy cao hơn năng lượng tái tạo.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-23_djqufbzbk1.jpg",
-      "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-27 03:00"
-    },
-    {
       "id": "1cephri",
       "title": "March return of Capitol Limited, Silver Star brings winners and losers: Analysis",
       "title_vi": "Tháng 3 trở lại của Capitol Limited, Silver Star mang đến người thắng kẻ thua: Phân tích",
@@ -286,6 +286,17 @@
       "source": "FXEmpire",
       "category": "metal",
       "published": "2026-12-25 22:58"
+    },
+    {
+      "id": "q3c6eo",
+      "title": "Russia’s Oil Refining Capacity Is Running Out—2027 Could Be the Final Straw—The Insider",
+      "title_vi": "Công suất lọc dầu của Nga sắp cạn kiệt – 2027 có thể là giọt nước tràn ly – Người trong cuộc",
+      "summary_vi": "Các nhà máy lọc dầu của Nga đã cắt giảm hoạt động xử lý xuống mức thấp nhất trong thời kỳ hậu Xô Viết và việc sửa chữa các thiết bị bị hư hỏng có thể mất tới 8 tháng.",
+      "image": "https://s.militarnyi.com/Y-NnT-5cwRzTLF47/i/1200x630/p/5/c3/08773a231d05b1c24c6cf2a3eb54dc35.jpg",
+      "link": "https://militarnyi.com/en/news/russias-oil-refining-capacity-is-running-out-2027-could-be-the-final-straw-the-insider/",
+      "source": "Мілітарний",
+      "category": "energy",
+      "published": "2026-12-25 22:16"
     },
     {
       "id": "1lrkwix",
@@ -539,17 +550,6 @@
       "source": "FXEmpire",
       "category": "metal",
       "published": "2026-12-24 21:14"
-    },
-    {
-      "id": "12s08cr",
-      "title": "2026 in Review: New Commercial Espresso and Brewing Equipment",
-      "title_vi": "Đánh giá năm 2026: Thiết bị pha cà phê và cà phê espresso thương mại mới",
-      "summary_vi": "Nếu có một câu châm ngôn hữu ích để tổng hợp hướng đi của thiết bị pha cà phê thương mại và cà phê espresso vào năm 2026, thì đó có thể là: Chặt chẽ, bay, khuất tầm mắt. Chặt chẽ là...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/24/2026-in-review-new-commercial-espresso-and-brewing-equipment/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-24 20:57"
     }
   ]
 }

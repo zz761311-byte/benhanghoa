@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 03:01",
+  "updated_at": "2026-12-29 04:01",
   "items": [
     {
       "id": "tgr2bp",
@@ -187,6 +187,28 @@
       "source": "Rigzone",
       "category": "energy",
       "published": "2026-12-28 19:58"
+    },
+    {
+      "id": "yneqm",
+      "title": "European Gas Prices Near Four-Month Low as Stock Draws Slow",
+      "title_vi": "Giá khí đốt châu Âu gần mức thấp nhất trong 4 tháng do tồn kho giảm chậm",
+      "summary_vi": "Giá khí đốt ở châu Âu gần mức thấp nhất trong 4 tháng do LNG của Mỹ và thời tiết ôn hòa làm chậm việc lưu trữ, mặc dù tồn kho ở EU vẫn thấp hơn nhiều so với mức trung bình 5 năm.",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-28_qbmxygnb30.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html",
+      "source": "Crude Oil Prices Today | OilPrice.com",
+      "category": "energy",
+      "published": "2026-12-28 19:30"
+    },
+    {
+      "id": "30k9j2",
+      "title": "The Real Story Behind the Nvidia Chip Scandal",
+      "title_vi": "Câu chuyện có thật đằng sau vụ bê bối chip Nvidia",
+      "summary_vi": "Vụ bê bối chip Nvidia còn lớn hơn vụ Jensen Huang. Trung Quốc có được chip tiên tiến của Mỹ vì Trump bắt đầu cuộc chiến thương mại mà ông không thể thắng.",
+      "image": "https://washingtonmonthly.com/wp-content/uploads/2026/12/AP26210703588062-scaled.jpg",
+      "link": "https://washingtonmonthly.com/2026/12/28/nvidia-chip-scandal-trump-china-trade-war/",
+      "source": "Washington Monthly",
+      "category": "macro",
+      "published": "2026-12-28 17:00"
     },
     {
       "id": "1dkgeyn",
@@ -528,28 +550,6 @@
       "source": "CNBC",
       "category": "metal",
       "published": "2026-12-25 09:26"
-    },
-    {
-      "id": "1c5u3w4",
-      "title": "Black Sea Wheat (CVB) Financially Settled (Argus) Futures Contract Specs",
-      "title_vi": "Thông số hợp đồng tương lai lúa mì Biển Đen (CVB) được thanh toán bằng tài chính (Argus)",
-      "summary_vi": "Tìm thông tin về Thông số hợp đồng tương lai lúa mì Biển Đen (CVB) thanh toán bằng tài chính (Argus) do CME Group cung cấp. Xem thông số hợp đồng",
-      "image": "https://www.cmegroup.com/content/dam/cmegroup/markets/agriculture/images/black-sea-cvb-wheat-thumbnail.jpg",
-      "link": "https://www.cmegroup.com/markets/agriculture/grains/black-sea-wheat-cvb-financially-settled-argus/specs",
-      "source": "CME Group",
-      "category": "agri",
-      "published": "2026-12-25 07:07"
-    },
-    {
-      "id": "1c4ae9h",
-      "title": "Aluminum price slumps to nearly 15-month low as surplus looms",
-      "title_vi": "Giá nhôm giảm xuống mức thấp nhất trong gần 15 tháng khi dư cung cận kề",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQzJqUnhsdVY1NWNsRjZQbnFPcEZMSGdOTi1CQUI5U1ZnVm9QQkdMTVlDLVQ1UUFQQWhkbi11TnJaN0p1anRYNGNmM29KeU43U3l5ZDJzXzB4TFFlLXprcHl3RTAtRW9BOF83YjBYVG1LMGJFV0kxNjN6Z01Sdko4TWFGV1d0UFlXVFl6cm5qejlGcTg?oc=5",
-      "source": "Mining.com",
-      "category": "metal",
-      "published": "2026-12-25 06:52"
     }
   ]
 }

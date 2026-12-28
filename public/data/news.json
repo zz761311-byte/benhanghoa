@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-28 21:01",
+  "updated_at": "2026-12-28 22:01",
   "items": [
+    {
+      "id": "t1cds2",
+      "title": "The 10 Biggest Energy Stories of 2026",
+      "title_vi": "10 câu chuyện năng lượng lớn nhất năm 2026",
+      "summary_vi": "Vài năm đã chứng minh sự phức tạp của hệ thống năng lượng toàn cầu giống như năm 2026. Vào tháng 1, Cơ quan Thông tin Năng lượng Hoa Kỳ (EIA) dự báo dầu thô Brent sẽ có giá trung bình 56 USD/thùng trong năm nay. Đến tháng 12, ước tính đó đã tăng lên 96 USD/thùng,",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-27_x5mz6jm0lu.jpg",
+      "link": "https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-28 22:00"
+    },
+    {
+      "id": "1b7d607",
+      "title": "NZXT C1200 PLATINUM ATX 3.1 1200W Power Supply Review",
+      "title_vi": "Đánh giá bộ nguồn NZXT C1200 PLATINUM ATX 3.1 1200W",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.tweaktown.com/reviews/11723/nzxt-c1200-platinum-atx-3-1-1200w-power-supply/index.html",
+      "source": "TweakTown",
+      "category": "metal",
+      "published": "2026-12-28 21:57"
+    },
     {
       "id": "4arn5p",
       "title": "Asia Bargains for Better Term Oil Supply Deals for 2027",
@@ -132,17 +154,6 @@
       "source": "OilPrice",
       "category": "macro",
       "published": "2026-12-28 14:30"
-    },
-    {
-      "id": "b1s77n",
-      "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-      "title_vi": "Giá dầu giữ ổn định khi Mỹ thúc đẩy đàm phán trực tiếp với Iran",
-      "summary_vi": "Giá dầu thô ít thay đổi vào thứ Hai sau khi Reuters đưa tin dẫn lời một quan chức chính phủ Iran cho biết Phó Tổng thống Mỹ JD Vance đã đề xuất khởi động lại các cuộc đàm phán hòa bình trực tiếp. Tại thời điểm viết bài, dầu thô Brent đang giao dịch ở mức 90,75 USD/thùng, giảm 0,06%.",
-      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-28 12:55"
     },
     {
       "id": "n00a59",
@@ -319,6 +330,17 @@
       "source": "Yahoo Finance",
       "category": "metal",
       "published": "2026-12-26 07:11"
+    },
+    {
+      "id": "n207ij",
+      "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
+      "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/09/what-commodity-markets-can-expect-from-the-trump-xi-summit/",
+      "source": "EnergyNow.com",
+      "category": "macro",
+      "published": "2026-12-25 23:37"
     },
     {
       "id": "15fnxsi",
@@ -528,28 +550,6 @@
       "source": "WSJ",
       "category": "energy",
       "published": "2026-12-25 02:21"
-    },
-    {
-      "id": "rdmpfm",
-      "title": "Corn, Soybeans and Wheat Settle Near the Lows | Thursday, Dec. 24, 2026",
-      "title_vi": "Ngô, đậu nành và lúa mì định cư gần mức thấp | Thứ Năm, ngày 24 tháng 12 năm 2026",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.agriculture.com/corn-soybeans-and-wheat-settle-near-the-lows-or-thursday-dec-24-2026-12413619",
-      "source": "Successful Farming",
-      "category": "agri",
-      "published": "2026-12-25 02:11"
-    },
-    {
-      "id": "1os3tdz",
-      "title": "Palladium Price December 28 2026",
-      "title_vi": "Giá Palladium ngày 28 tháng 12 năm 2026",
-      "summary_vi": "Hợp đồng tương lai palladium ngày 27 tháng 3 sẽ kết thúc vào ngày 28 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
-      "image": "https://robinhood.com/api/public/og/event?id=11cda244-8f74-416c-b3bc-f6160cea2a29",
-      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/palladium-price-december-28-2026-dec-28-2026/",
-      "source": "Robinhood",
-      "category": "metal",
-      "published": "2026-12-25 01:56"
     }
   ]
 }

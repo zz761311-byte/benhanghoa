@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-28T21:00:47.338Z",
+ "capNhat": "2026-12-28T22:00:47.006Z",
  "nguon": "Yahoo Finance",
  "soMatHang": 18,
  "tyGia": {
@@ -17,28 +17,28 @@
    "Cacao"
   ],
   "canhBao": [
-   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 243 giờ trước): Cacao"
+   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 244 giờ trước): Cacao"
   ]
  },
  "items": {
   "dau-tho-wti": {
-   "gia": 80.15,
+   "gia": 80.07,
    "dongCuaTruoc": 80.93,
-   "doi": -0.78,
-   "doiPhanTram": -0.96,
+   "doi": -0.86,
+   "doiPhanTram": -1.06,
    "caoTrongNgay": 82.18,
    "thapTrongNgay": 79.35,
    "cao52Tuan": 119.48,
    "thap52Tuan": 55.76,
-   "doiMotTuan": -2.18,
-   "doiMotThang": -3.53,
+   "doiMotTuan": -2.28,
+   "doiMotThang": -3.62,
    "doiMotNam": null,
-   "khoiLuong30Phien": 6008527,
+   "khoiLuong30Phien": 6009813,
    "tienTe": "USD",
    "tenHopDong": "Crude Oil Feb 27",
    "kyHan": "T2/27",
    "san": "NY Mercantile",
-   "capNhat": "2026-12-28T20:50:43.000Z",
+   "capNhat": "2026-12-28T21:50:21.000Z",
    "duongGia": [
     88.56,
     85.72,
@@ -69,27 +69,27 @@
     84.34,
     81.29,
     80.93,
-    80.15
+    80.07
    ]
   },
   "dau-brent": {
-   "gia": 88.16,
+   "gia": 88,
    "dongCuaTruoc": 90.8,
-   "doi": -2.64,
-   "doiPhanTram": -2.91,
+   "doi": -2.8,
+   "doiPhanTram": -3.08,
    "caoTrongNgay": 89.4,
    "thapTrongNgay": 87.14,
    "cao52Tuan": 126.1,
    "thap52Tuan": 59.45,
-   "doiMotTuan": -2.7,
-   "doiMotThang": -7.63,
+   "doiMotTuan": -2.88,
+   "doiMotThang": -7.8,
    "doiMotNam": null,
-   "khoiLuong30Phien": 694906,
+   "khoiLuong30Phien": 695148,
    "tienTe": "USD",
    "tenHopDong": "Brent Crude Oil Last Day Financ",
    "kyHan": null,
    "san": "NY Mercantile",
-   "capNhat": "2026-12-28T20:48:01.000Z",
+   "capNhat": "2026-12-28T21:50:11.000Z",
    "duongGia": [
     95.84,
     92.44,
@@ -120,27 +120,27 @@
     93.9,
     90.65,
     90.8,
-    88.16
+    88
    ]
   },
   "khi-tu-nhien": {
-   "gia": 2.747,
+   "gia": 2.75,
    "dongCuaTruoc": 3.444,
-   "doi": -0.697,
-   "doiPhanTram": -20.24,
+   "doi": -0.694,
+   "doiPhanTram": -20.15,
    "caoTrongNgay": 3.017,
    "thapTrongNgay": 2.723,
    "cao52Tuan": 7.827,
    "thap52Tuan": 2.483,
-   "doiMotTuan": -21.49,
-   "doiMotThang": -21.31,
+   "doiMotTuan": -21.41,
+   "doiMotThang": -21.23,
    "doiMotNam": null,
-   "khoiLuong30Phien": 5303158,
+   "khoiLuong30Phien": 5306192,
    "tienTe": "USD",
    "tenHopDong": "Natural Gas Feb 27",
    "kyHan": "T2/27",
    "san": "NY Mercantile",
-   "capNhat": "2026-12-28T20:50:33.000Z",
+   "capNhat": "2026-12-28T21:50:42.000Z",
    "duongGia": [
     3.23,
     3.122,
@@ -171,27 +171,27 @@
     3.579,
     3.543,
     3.444,
-    2.747
+    2.75
    ]
   },
   "xang-rbob": {
-   "gia": 2.4276,
+   "gia": 2.4225,
    "dongCuaTruoc": 2.418,
-   "doi": 0.0096,
-   "doiPhanTram": 0.4,
+   "doi": 0.0045,
+   "doiPhanTram": 0.19,
    "caoTrongNgay": 2.4609,
    "thapTrongNgay": 2.4031,
    "cao52Tuan": 3.8232,
    "thap52Tuan": 1.6656,
-   "doiMotTuan": -1.73,
-   "doiMotThang": -0.67,
+   "doiMotTuan": -1.94,
+   "doiMotThang": -0.88,
    "doiMotNam": null,
-   "khoiLuong30Phien": 1043620,
+   "khoiLuong30Phien": 1044122,
    "tienTe": "USD",
    "tenHopDong": "RBOB Gasoline Feb 27",
    "kyHan": "T2/27",
    "san": "NY Mercantile",
-   "capNhat": "2026-12-28T20:49:40.000Z",
+   "capNhat": "2026-12-28T21:50:40.000Z",
    "duongGia": [
     2.6214,
     2.5379,
@@ -222,7 +222,7 @@
     2.5033,
     2.4771,
     2.418,
-    2.4276
+    2.4225
    ]
   },
   "ngo": {
@@ -686,23 +686,23 @@
    ]
   },
   "vang": {
-   "gia": 3606.5,
+   "gia": 3606.9,
    "dongCuaTruoc": 3646.7,
-   "doi": -40.2,
-   "doiPhanTram": -1.1,
+   "doi": -39.8,
+   "doiPhanTram": -1.09,
    "caoTrongNgay": 3659.9,
    "thapTrongNgay": 3594.1,
    "cao52Tuan": 5586.2,
    "thap52Tuan": 3425.2,
-   "doiMotTuan": -0.81,
-   "doiMotThang": -0.91,
+   "doiMotTuan": -0.8,
+   "doiMotThang": -0.9,
    "doiMotNam": null,
-   "khoiLuong30Phien": 4657901,
+   "khoiLuong30Phien": 4659205,
    "tienTe": "USD",
    "tenHopDong": "Gold Feb 27",
    "kyHan": "T2/27",
    "san": "COMEX",
-   "capNhat": "2026-12-28T20:50:41.000Z",
+   "capNhat": "2026-12-28T21:50:28.000Z",
    "duongGia": [
     3886.3,
     3853,
@@ -733,33 +733,33 @@
     3607.3,
     3618.6001,
     3646.7,
-    3606.5
+    3606.8999
    ],
    "giaoNgay": {
-    "gia": 3593.6499,
+    "gia": 3593.99,
     "lechSoVoiHopDong": 0.36,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-28T21:00:22Z"
+    "capNhat": "2026-12-28T22:00:22Z"
    }
   },
   "bac": {
-   "gia": 42.005,
+   "gia": 42.08,
    "dongCuaTruoc": 42.424,
-   "doi": -0.419,
-   "doiPhanTram": -0.99,
+   "doi": -0.344,
+   "doiPhanTram": -0.81,
    "caoTrongNgay": 43.24,
    "thapTrongNgay": 41.67,
    "cao52Tuan": 121.3,
    "thap52Tuan": 40.052,
-   "doiMotTuan": 0.19,
-   "doiMotThang": -2.69,
+   "doiMotTuan": 0.37,
+   "doiMotThang": -2.52,
    "doiMotNam": null,
-   "khoiLuong30Phien": 93265,
+   "khoiLuong30Phien": 93871,
    "tienTe": "USD",
    "tenHopDong": "Silver Mar 27",
    "kyHan": "T3/27",
    "san": "COMEX",
-   "capNhat": "2026-12-28T20:50:40.000Z",
+   "capNhat": "2026-12-28T21:50:28.000Z",
    "duongGia": [
     49.031,
     46.785,
@@ -790,33 +790,33 @@
     40.977,
     41.461,
     42.424,
-    42.005
+    42.08
    ],
    "giaoNgay": {
-    "gia": 41.8445,
-    "lechSoVoiHopDong": 0.38,
+    "gia": 41.8885,
+    "lechSoVoiHopDong": 0.46,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-28T21:00:21Z"
+    "capNhat": "2026-12-28T22:00:21Z"
    }
   },
   "dong": {
-   "gia": 5.4815,
+   "gia": 5.478,
    "dongCuaTruoc": 5.455,
-   "doi": 0.0265,
-   "doiPhanTram": 0.49,
+   "doi": 0.023,
+   "doiPhanTram": 0.42,
    "caoTrongNgay": 5.5925,
    "thapTrongNgay": 5.4415,
    "cao52Tuan": 6.83,
    "thap52Tuan": 5.191,
-   "doiMotTuan": 1.21,
-   "doiMotThang": -0.64,
+   "doiMotTuan": 1.14,
+   "doiMotThang": -0.71,
    "doiMotNam": null,
-   "khoiLuong30Phien": 88496,
+   "khoiLuong30Phien": 89003,
    "tienTe": "USD",
    "tenHopDong": "Copper Mar 27",
    "kyHan": "T3/27",
    "san": "COMEX",
-   "capNhat": "2026-12-28T20:50:00.000Z",
+   "capNhat": "2026-12-28T21:50:21.000Z",
    "duongGia": [
     6.0795,
     5.9975,
@@ -847,27 +847,27 @@
     5.3885,
     5.411,
     5.455,
-    5.4815
+    5.478
    ]
   },
   "bach-kim": {
-   "gia": 1375.6,
+   "gia": 1375,
    "dongCuaTruoc": 1378.9,
-   "doi": -3.3,
-   "doiPhanTram": -0.24,
+   "doi": -3.9,
+   "doiPhanTram": -0.28,
    "caoTrongNgay": 1396.1,
    "thapTrongNgay": 1361,
    "cao52Tuan": 2852.4,
    "thap52Tuan": 1241.4,
-   "doiMotTuan": 4.51,
-   "doiMotThang": 4.7,
+   "doiMotTuan": 4.47,
+   "doiMotThang": 4.65,
    "doiMotNam": null,
-   "khoiLuong30Phien": 22709,
+   "khoiLuong30Phien": 22960,
    "tienTe": "USD",
    "tenHopDong": "Platinum Jan 27",
    "kyHan": "T1/27",
    "san": "NY Mercantile",
-   "capNhat": "2026-12-28T20:50:22.000Z",
+   "capNhat": "2026-12-28T21:50:28.000Z",
    "duongGia": [
     1488.5,
     1448,
@@ -898,13 +898,13 @@
     1304,
     1343.9,
     1378.9,
-    1375.6
+    1375
    ],
    "giaoNgay": {
     "gia": 1384.65,
-    "lechSoVoiHopDong": -0.65,
+    "lechSoVoiHopDong": -0.7,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-28T21:00:25Z"
+    "capNhat": "2026-12-28T22:00:25Z"
    }
   },
   "nhom": {

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-29 19:01",
+  "updated_at": "2026-12-29 20:01",
   "items": [
+    {
+      "id": "85wuw8",
+      "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+      "title_vi": "Xe tải Iraq chở dầu thô tới Syria khi Hormuz tấn công núi lửa",
+      "summary_vi": "Iraq đã xuất khẩu hai lô dầu thô từ Syria trong hai tháng do Baghdad tìm cách giảm sự phụ thuộc vào eo biển Hormuz bằng các tuyến đường thay thế khác nhau, bao gồm vận chuyển dầu thô đến cảng Syria để xuất khẩu. Một tàu chở dầu Aframax, Minerva Pelagia, đã khởi hành từ Syria",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_pad2nhgn6i.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-29 19:30"
+    },
     {
       "id": "1jnu9b7",
       "title": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring",
@@ -266,17 +277,6 @@
       "published": "2026-12-29 05:05"
     },
     {
-      "id": "1and317",
-      "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
-      "title_vi": "Lệnh cấm LNG của Nga đến Châu Âu với mức dự trữ khí đốt ở mức thấp nhất trong 5 năm",
-      "summary_vi": "Hai chuyến hàng khí đốt tự nhiên hóa lỏng cuối cùng từ cơ sở Yamal LNG của Novatek đã rời Nga và đang trên đường đến Liên minh châu Âu trong chuyến giao hàng LNG cuối cùng của Nga cho khối trước khi lệnh cấm có hiệu lực vào thứ Sáu. Thời điểm không thể tồi tệ hơn.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-28_fjypwda6ou.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-29 05:00"
-    },
-    {
       "id": "1s1i4dg",
       "title": "Platinum is ending 2026 under half its peak as a shortage turns to surplus",
       "title_vi": "Bạch kim sẽ kết thúc năm 2026 dưới một nửa thời kỳ đỉnh cao khi thiếu hụt chuyển sang dư thừa",
@@ -486,6 +486,17 @@
       "published": "2026-12-28 18:25"
     },
     {
+      "id": "1ddfzs0",
+      "title": "US Natgas Rises 5% to Three-Week High on Colder Weather Outlook",
+      "title_vi": "Natgas của Mỹ tăng 5% lên mức cao nhất trong ba tuần do thời tiết lạnh hơn",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYWMwNDJJNkZVQ1ViTmc5bEo0empsbEtPN0FGU0FLT0FuUHc0OWItcFB1V0RGTmx1eGFhMU5FWDZRdFhYMU1KSlgxY2FrcGxvdEZ3NjRxQmluUWNPaWJZdnZFR0gxaDNGZExmaUxULUJrdktzYnVxdHk1WHdHTEhkcTNrY1B3Z0hackNkb1dlR1g1TUwzR0NneQ?oc=5",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-28 18:19"
+    },
+    {
       "id": "30k9j2",
       "title": "The Real Story Behind the Nvidia Chip Scandal",
       "title_vi": "Câu chuyện có thật đằng sau vụ bê bối chip Nvidia",
@@ -539,17 +550,6 @@
       "source": "Coinpaper",
       "category": "metal",
       "published": "2026-12-28 06:49"
-    },
-    {
-      "id": "1os3tdz",
-      "title": "Palladium Price December 28 2026",
-      "title_vi": "Giá Palladium ngày 28 tháng 12 năm 2026",
-      "summary_vi": "Hợp đồng tương lai palladium ngày 27 tháng 3 sẽ kết thúc vào ngày 28 tháng 12 năm 2026 như thế nào? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
-      "image": "https://robinhood.com/api/public/og/event?id=11cda244-8f74-416c-b3bc-f6160cea2a29",
-      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/palladium-price-december-28-2026-dec-28-2026/",
-      "source": "Robinhood",
-      "category": "metal",
-      "published": "2026-12-27 23:15"
     }
   ]
 }

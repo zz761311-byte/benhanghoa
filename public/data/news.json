@@ -1,6 +1,28 @@
 {
-  "updated_at": "2026-12-30 00:01",
+  "updated_at": "2026-12-30 00:35",
   "items": [
+    {
+      "id": "13gy20y",
+      "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+      "title_vi": "Brent gần 90 USD, dầu Nga dưới 50 USD khi mức giảm giá đạt kỷ lục",
+      "summary_vi": "Một số loại dầu thô của Nga hiện đang được bán với giá dưới 50 USD/thùng, bất chấp giá dầu Brent giao dịch gần 90 USD, gây thêm áp lực lên khả năng tài trợ cho cuộc chiến ở Ukraine của Moscow. Doanh thu từ dầu khí đang hướng tới mức thấp nhất kể từ năm 2020. Với mức giá thấp này, l",
+      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_vqz9yafhu8.jpg",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-30 00:30"
+    },
+    {
+      "id": "5d53vp",
+      "title": "Wheat vs. diesel: How much grain buys a gallon in America, Argentina and Brazil?",
+      "title_vi": "Lúa mì và dầu diesel: Một gallon mua được bao nhiêu ngũ cốc ở Mỹ, Argentina và Brazil?",
+      "summary_vi": "Nông dân Mỹ cần gần một giạ lúa mì để mua một gallon dầu diesel vào tháng 11, cho thấy sự khác biệt đáng kể về chi phí sản xuất quốc tế.",
+      "image": "https://www.agrolatam.com/files/image/86/86358/6b33e56cadbd0_600_315!.jpg?s=4c371b342e6db6e4001c16bc30fc0510&d=1798563632",
+      "link": "https://www.agrolatam.com/usa/news/wheat-vs-diesel-how-much-grain-buys-a-gallon-in-america-argentina-and-brazil/",
+      "source": "AgroLatam",
+      "category": "agri",
+      "published": "2026-12-30 00:00"
+    },
     {
       "id": "15g9iep",
       "title": "How Long Could Cuba Hold Out Against a US Invasion?",
@@ -143,17 +165,6 @@
       "source": "Mining.com",
       "category": "metal",
       "published": "2026-12-29 19:59"
-    },
-    {
-      "id": "85wuw8",
-      "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
-      "title_vi": "Xe tải Iraq chở dầu thô tới Syria khi Hormuz tấn công núi lửa",
-      "summary_vi": "Iraq đã xuất khẩu hai lô dầu thô từ Syria trong hai tháng do Baghdad tìm cách giảm sự phụ thuộc vào eo biển Hormuz bằng các tuyến đường thay thế khác nhau, bao gồm vận chuyển dầu thô đến cảng Syria để xuất khẩu. Một tàu chở dầu Aframax, Minerva Pelagia, đã khởi hành từ Syria",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-29_pad2nhgn6i.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-29 19:30"
     },
     {
       "id": "modhwu",
@@ -539,17 +550,6 @@
       "source": "Saxo",
       "category": "metal",
       "published": "2026-12-28 20:00"
-    },
-    {
-      "id": "hsueyp",
-      "title": "Analysts Explain USA Natural Gas Price Drop",
-      "title_vi": "Các nhà phân tích giải thích sự sụt giảm giá khí đốt tự nhiên của Hoa Kỳ",
-      "summary_vi": "Rigzone đã nói chuyện với các nhà phân tích vào thứ Hai để tìm hiểu lý do tại sao giá khí đốt tự nhiên của Mỹ lại giảm hôm nay.",
-      "image": "https://images.rigzone.com/images/news/articles/Analysts-Explain-USA-Natural-Gas-Price-Drop-185410-1200x628.png",
-      "link": "https://www.rigzone.com/news/analysts_explain_usa_natural_gas_price_drop-28-dec-2026-185410-article/",
-      "source": "Rigzone",
-      "category": "energy",
-      "published": "2026-12-28 19:58"
     }
   ]
 }

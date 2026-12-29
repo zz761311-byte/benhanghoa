@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-29 09:01",
+  "updated_at": "2026-12-29 10:00",
   "items": [
+    {
+      "id": "bkh7ad",
+      "title": "Oil Futures End Mixed Ahead of Holiday Weekend",
+      "title_vi": "Hợp đồng tương lai dầu kết thúc hỗn hợp trước kỳ nghỉ cuối tuần",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/business/energy-oil/oil-extends-losses-as-middle-east-supply-concerns-ease-ab6020b1",
+      "source": "WSJ",
+      "category": "energy",
+      "published": "2026-12-29 07:42"
+    },
     {
       "id": "16rancw",
       "title": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
@@ -143,6 +154,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-29 01:00"
+    },
+    {
+      "id": "1lrkwix",
+      "title": "US Natural Gas Supply Outlook Hinges on Three Key Shale Basins: Maguire",
+      "title_vi": "Triển vọng cung cấp khí đốt tự nhiên của Hoa Kỳ phụ thuộc vào ba lưu vực đá phiến chính: Maguire",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/04/us-natural-gas-supply-outlook-hinges-on-three-key-shale-basins-maguire/",
+      "source": "EnergyNow.com",
+      "category": "energy",
+      "published": "2026-12-28 22:35"
     },
     {
       "id": "ytoult",
@@ -528,28 +550,6 @@
       "source": "EnergyNow.com",
       "category": "macro",
       "published": "2026-12-25 23:37"
-    },
-    {
-      "id": "15fnxsi",
-      "title": "Precious Metals Forecast 2027: Platinum, Palladium and Copper Outlook",
-      "title_vi": "Dự báo kim loại quý năm 2027: Triển vọng bạch kim, palladium và đồng",
-      "summary_vi": "Dự báo kim loại quý vào năm 2027: bạch kim giữ mức xoay quanh 1.330,37 USD, palađi bảo vệ ở mức 862,65 USD và đồng kiểm tra mức 5,29 USD khi Fed tăng lãi suất và thuế quan của Mỹ sắp xuất hiện.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/precious-metals-market-illustration-01-2.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/precious-metals-forecast-2027-platinum-palladium-and-copper-outlook-1655221",
-      "source": "FXEmpire",
-      "category": "metal",
-      "published": "2026-12-25 22:58"
-    },
-    {
-      "id": "q3c6eo",
-      "title": "Russia’s Oil Refining Capacity Is Running Out—2027 Could Be the Final Straw—The Insider",
-      "title_vi": "Công suất lọc dầu của Nga sắp cạn kiệt – 2027 có thể là giọt nước tràn ly – Người trong cuộc",
-      "summary_vi": "Các nhà máy lọc dầu của Nga đã cắt giảm hoạt động xử lý xuống mức thấp nhất trong thời kỳ hậu Xô Viết và việc sửa chữa các thiết bị bị hư hỏng có thể mất tới 8 tháng.",
-      "image": "https://s.militarnyi.com/Y-NnT-5cwRzTLF47/i/1200x630/p/5/c3/08773a231d05b1c24c6cf2a3eb54dc35.jpg",
-      "link": "https://militarnyi.com/en/news/russias-oil-refining-capacity-is-running-out-2027-could-be-the-final-straw-the-insider/",
-      "source": "Мілітарний",
-      "category": "energy",
-      "published": "2026-12-25 22:16"
     }
   ]
 }

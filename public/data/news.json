@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 07:01",
+  "updated_at": "2026-12-29 08:01",
   "items": [
     {
       "id": "16rancw",
@@ -44,6 +44,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-29 05:00"
+    },
+    {
+      "id": "1s1i4dg",
+      "title": "Platinum is ending 2026 under half its peak as a shortage turns to surplus",
+      "title_vi": "Bạch kim sẽ kết thúc năm 2026 dưới một nửa thời kỳ đỉnh cao khi thiếu hụt chuyển sang dư thừa",
+      "summary_vi": "Tại sao giá bạch kim giảm? Nhà đầu tư bán và nhu cầu trang sức yếu đã lật đổ WPIC",
+      "image": "https://startupfortune.com/wp-content/uploads/2026/12/metals-focus-edward-sterck-world-platinum-investment-council.jpg",
+      "link": "https://startupfortune.com/platinum-is-ending-2026-under-half-its-peak-as-a-shortage-turns-to-surplus/",
+      "source": "Startup Fortune",
+      "category": "metal",
+      "published": "2026-12-29 04:36"
     },
     {
       "id": "1gdc94k",
@@ -266,6 +277,17 @@
       "published": "2026-12-28 16:48"
     },
     {
+      "id": "1hc3kra",
+      "title": "What domestic demand means for corn, soybeans and wheat prices",
+      "title_vi": "Nhu cầu trong nước có ý nghĩa gì đối với giá ngô, đậu nành và lúa mì",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.farmprogress.com/marketing/what-domestic-demand-means-for-corn-soybeans-and-wheat-prices",
+      "source": "Farm Progress",
+      "category": "agri",
+      "published": "2026-12-28 15:03"
+    },
+    {
       "id": "1466vnh",
       "title": "Gold and Silver Price Forecast: Strong Dollar Adds to Selling Pressure",
       "title_vi": "Dự báo giá vàng và bạc: Đồng đô la mạnh tăng thêm áp lực bán",
@@ -352,6 +374,17 @@
       "source": "American Oil & Gas Reporter",
       "category": "energy",
       "published": "2026-12-27 20:06"
+    },
+    {
+      "id": "17z185g",
+      "title": "Silver forecast: Is XAG/USD about to take out the $40 support?",
+      "title_vi": "Dự báo bạc: XAG/USD có sắp nhận được mức hỗ trợ 40 USD không?",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.forex.com/en-us/news-and-analysis/silver-forecast-is-xag-usd-about-to-take-out-the-40-support/",
+      "source": "Forex.com",
+      "category": "metal",
+      "published": "2026-12-27 19:21"
     },
     {
       "id": "1pvysxr",
@@ -517,39 +550,6 @@
       "source": "EnergyNow.com",
       "category": "energy",
       "published": "2026-12-25 20:03"
-    },
-    {
-      "id": "1rkysy3",
-      "title": "Brazilian harvest triggers global soybean price pressure",
-      "title_vi": "Vụ thu hoạch của Brazil gây áp lực giá đậu tương toàn cầu",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://farmtario.com/markets-business/markets/brazilian-harvest-triggers-global-soybean-price-pressure/",
-      "source": "Farmtario",
-      "category": "agri",
-      "published": "2026-12-25 18:06"
-    },
-    {
-      "id": "1211mjc",
-      "title": "Sugar market forecasts price hikes, leaving candy customers with a bitter taste",
-      "title_vi": "Thị trường đường dự báo giá tăng, khách hàng ăn kẹo phải đắng lòng",
-      "summary_vi": "Những người làm bánh trong mùa lễ này có thể nhận thấy đường và đồ ngọt đắt hơn một chút. Thị trường tương lai cho thấy giá có thể còn tăng hơn nữa.",
-      "image": "https://npr.brightspotcdn.com/dims4/default/e43ce74/2147483647/strip/true/crop/2048x1075+0+126/resize/1200x630!/quality/90/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2Fa9%2F6f1d9a914f1dbe80d2c4364047c3%2Fjmh2463.jpg",
-      "link": "https://www.lpm.org/news/2026-12-25/sugar-market-forecasts-price-hikes-leaving-candy-customers-with-a-bitter-taste",
-      "source": "Louisville Public Media",
-      "category": "soft",
-      "published": "2026-12-25 16:00"
-    },
-    {
-      "id": "1rmhqhf",
-      "title": "Live Platinum Price in Swiss Franc (CHF)",
-      "title_vi": "Giá bạch kim trực tiếp bằng Franc Thụy Sĩ (CHF)",
-      "summary_vi": "Giá bạch kim trực tiếp bằng đồng franc Thụy Sĩ (CHF), 24/5. Theo dõi giá bạch kim trên troy ounce, gam và kg trên các thị trường kim loại quý lớn trên thế giới.",
-      "image": "https://goldbroker.com/assets/og/og-image-en.png",
-      "link": "https://goldbroker.com/charts/platinum-price/chf",
-      "source": "GoldBroker",
-      "category": "metal",
-      "published": "2026-12-25 15:00"
     }
   ]
 }

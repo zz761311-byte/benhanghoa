@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 08:58",
+  "updated_at": "2026-12-29 09:01",
   "items": [
     {
       "id": "16rancw",
@@ -33,6 +33,17 @@
       "source": "Forex.com",
       "category": "metal",
       "published": "2026-12-29 05:22"
+    },
+    {
+      "id": "mt78py",
+      "title": "What does a strong U.S. dollar mean for the economy in 2027?",
+      "title_vi": "Đồng đô la Mỹ mạnh có ý nghĩa gì đối với nền kinh tế vào năm 2027?",
+      "summary_vi": "Đồng đô la đã tăng hơn 8% vào năm 2026. Các nhà phân tích cho rằng nó có thể tiếp tục mạnh mẽ đến năm 2027 nếu lạm phát khiến Fed tiếp tục tăng lãi suất.",
+      "image": "https://img.apmcdn.org/48c3b38c4a29e23b4952eef314f1ca058f917d20/widescreen/a68276-20261228-hundred-dollar-u-s-banknotes-file-through-a-counting-machine-2000.jpg",
+      "link": "https://www.marketplace.org/story/2026/12/28/what-a-strong-us-dollar-could-mean-for-the-economy-in-2027",
+      "source": "Marketplace.org",
+      "category": "macro",
+      "published": "2026-12-29 05:05"
     },
     {
       "id": "1and317",
@@ -539,17 +550,6 @@
       "source": "Мілітарний",
       "category": "energy",
       "published": "2026-12-25 22:16"
-    },
-    {
-      "id": "1lrkwix",
-      "title": "US Natural Gas Supply Outlook Hinges on Three Key Shale Basins: Maguire",
-      "title_vi": "Triển vọng cung cấp khí đốt tự nhiên của Hoa Kỳ phụ thuộc vào ba lưu vực đá phiến chính: Maguire",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/04/us-natural-gas-supply-outlook-hinges-on-three-key-shale-basins-maguire/",
-      "source": "EnergyNow.com",
-      "category": "energy",
-      "published": "2026-12-25 20:03"
     }
   ]
 }

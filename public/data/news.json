@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-29 11:01",
+  "updated_at": "2026-12-29 12:01",
   "items": [
+    {
+      "id": "1wc6ub6",
+      "title": "Aluminum Falls in Metals Selloff as US Strikes on Cuba Weigh",
+      "title_vi": "Nhôm giảm khiến kim loại bị bán tháo khi Mỹ tấn công Cuba",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
+      "source": "Bloomberg.com",
+      "category": "metal",
+      "published": "2026-12-29 09:46"
+    },
     {
       "id": "bkh7ad",
       "title": "Oil Futures End Mixed Ahead of Holiday Weekend",
@@ -42,7 +53,7 @@
       "image": "https://www.agrolatam.com/files/image/86/86296/6b32e6e6c10d4_600_315!.jpg?s=1ca5a7536d7ee8a8d5a7126dfb60d728&d=1798498350",
       "link": "https://www.agrolatam.com/usa/news/cotton-futures-limit-down-grain-prices/",
       "source": "AgroLatam",
-      "category": "macro",
+      "category": "agri",
       "published": "2026-12-29 05:54"
     },
     {
@@ -539,17 +550,6 @@
       "source": "Surfline",
       "category": "soft",
       "published": "2026-12-26 08:59"
-    },
-    {
-      "id": "1quga4",
-      "title": "Cotton prices may stay at loftier levels in 2027",
-      "title_vi": "Giá bông có thể ở mức cao hơn vào năm 2027",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.farmprogress.com/cotton/cotton-prices-may-stay-at-loftier-levels-in-2027",
-      "source": "Farm Progress",
-      "category": "soft",
-      "published": "2026-12-26 08:18"
     }
   ]
 }

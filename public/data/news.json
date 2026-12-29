@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 10:00",
+  "updated_at": "2026-12-29 11:01",
   "items": [
     {
       "id": "bkh7ad",
@@ -33,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-29 06:00"
+    },
+    {
+      "id": "zlmc1k",
+      "title": "Cotton hits daily loss limit as corn, soybeans and wheat slide on trade fears",
+      "title_vi": "Bông đạt giới hạn tổn thất hàng ngày do ngô, đậu nành và lúa mì trượt dốc do lo ngại thương mại",
+      "summary_vi": "Đồng đô la mạnh hơn và sự không chắc chắn về hoạt động mua nông sản của Trung Quốc khiến giá hàng hóa giảm, tạo thêm áp lực lên kỳ vọng doanh thu nông nghiệp vào năm 2027.",
+      "image": "https://www.agrolatam.com/files/image/86/86296/6b32e6e6c10d4_600_315!.jpg?s=1ca5a7536d7ee8a8d5a7126dfb60d728&d=1798498350",
+      "link": "https://www.agrolatam.com/usa/news/cotton-futures-limit-down-grain-prices/",
+      "source": "AgroLatam",
+      "category": "macro",
+      "published": "2026-12-29 05:54"
     },
     {
       "id": "18sd8ai",
@@ -121,6 +132,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-29 02:30"
+    },
+    {
+      "id": "sau9u7",
+      "title": "Money will flow to metals as US economy and dollar weaken, with silver poised for biggest gains in 2027 – Barchart’s Newsom",
+      "title_vi": "Tiền sẽ chảy vào kim loại khi nền kinh tế Mỹ và đồng đô la suy yếu, trong đó bạc sẵn sàng đạt mức tăng lớn nhất vào năm 2027 - Barchart's Newsom",
+      "summary_vi": "Lưu ý của biên tập viên: Triển vọng hàng năm của Kitco News là loạt bài xã luận hàng đầu của chúng tôi. Phiên bản 2027 tập hợp các nhà phân tích, nhà kinh tế, giám đốc điều hành khai thác mỏ và nhà quản lý danh mục đầu tư để xem xét những gì ở phía trước…",
+      "image": "https://images.kitco.com/img/extract_159_0_905_508,width_1200,enlarge,format_jpeg/icms/623123e1-8e4a-4ddb-858d-809e64afb0fa.webp",
+      "link": "https://www.kitco.com/news/article/2026-12-28/money-will-flow-metals-us-economy-and-dollar-weaken-silver-poised-biggest",
+      "source": "Kitco",
+      "category": "metal",
+      "published": "2026-12-29 02:00"
     },
     {
       "id": "17lu05y",
@@ -528,28 +550,6 @@
       "source": "Farm Progress",
       "category": "soft",
       "published": "2026-12-26 08:18"
-    },
-    {
-      "id": "1gf4d0l",
-      "title": "Freeport McMoRan (FCX) Stock May Trade At A Discount On Copper Price Rebound",
-      "title_vi": "Cổ phiếu Freeport McMoRan (FCX) có thể giao dịch với mức chiết khấu khi giá đồng phục hồi",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/freeport-mcmoran-fcx-stock-may-001149639.html",
-      "source": "Yahoo Finance",
-      "category": "metal",
-      "published": "2026-12-26 07:11"
-    },
-    {
-      "id": "n207ij",
-      "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
-      "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/09/what-commodity-markets-can-expect-from-the-trump-xi-summit/",
-      "source": "EnergyNow.com",
-      "category": "macro",
-      "published": "2026-12-25 23:37"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 01:01",
+  "updated_at": "2026-12-31 01:32",
   "items": [
     {
       "id": "1u3j6wy",
@@ -99,6 +99,28 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-30 21:54"
+    },
+    {
+      "id": "h8w966",
+      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "title_vi": "Các đường ống đi qua eo biển Hormuz cung cấp các đầu ra quan trọng cho dầu thô Trung Đông",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtU0VXLWs0YWlqdnc2dFQwb19TOHJlQWlmYWZfbXVrakc4QkxIWlVnM0ZpZElXTHlRY0JydEpGSWdmVE93UHNkdGJWeHdaUUk4Rm9nSzZvd09DaHVKRUhUQlVtcw?oc=5",
+      "source": "U.S. Energy Information Administration (EIA) (.gov)",
+      "category": "energy",
+      "published": "2026-12-30 21:04"
+    },
+    {
+      "id": "1mvhy5g",
+      "title": "Aluminum price carves out fresh lows after Middle East smelter returns",
+      "title_vi": "Giá nhôm chạm mức thấp mới sau khi nhà máy luyện kim ở Trung Đông quay trở lại",
+      "summary_vi": "Nhiều nhà phân tích kỳ vọng sẽ có thặng dư trong năm tới do sản lượng tăng ở Indonesia và sự phục hồi sản xuất ở Trung Đông.",
+      "image": "https://www.mining.com/wp-content/uploads/2026/04/Al-Taweelah.jpg",
+      "link": "https://www.mining.com/web/aluminum-price-carves-out-fresh-lows-after-middle-east-smelter-returns/",
+      "source": "Mining.com",
+      "category": "metal",
+      "published": "2026-12-30 20:54"
     },
     {
       "id": "w6bu1h",
@@ -528,28 +550,6 @@
       "source": "China's State Council Information Office",
       "category": "macro",
       "published": "2026-12-29 12:21"
-    },
-    {
-      "id": "p4xuyo",
-      "title": "India's sugar mills find a sweeter deal overseas as crop outlook sours",
-      "title_vi": "Các nhà máy đường của Ấn Độ tìm được thỏa thuận ngọt ngào hơn ở nước ngoài khi triển vọng mùa vụ trở nên tồi tệ",
-      "summary_vi": "Người mua ở Ấn Độ đã đặt mua 700.000 đến 800.000 tấn đường thô theo hạn ngạch không có thuế nhập khẩu. Khoảng 400.000 tấn đã được cập bến và nhập khẩu có thể đạt 3 triệu tấn trong niên vụ 2026-27. New Delhi đã gia hạn hạn ngạch đến hết tháng 7 khi giá giảm và vụ thu hoạch của Brazil tăng tốc trong tháng 11. đường của Ấn Độ",
-      "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-125402,resizemode-75,msid-137127549/news/economy/agriculture/india-sugar-mills-find-a-sweeter-deal-overseas-as-crop-outlook-sours-import-global-prices.jpg",
-      "link": "https://m.economictimes.com/news/economy/agriculture/india-sugar-mills-find-a-sweeter-deal-overseas-as-crop-outlook-sours-import-global-prices/articleshow/137127549.cms",
-      "source": "The Economic Times",
-      "category": "soft",
-      "published": "2026-12-29 11:45"
-    },
-    {
-      "id": "5z4dsa",
-      "title": "Silver Forecast: XAG/USD holds bullish bias; eyes trend-channel hurdle",
-      "title_vi": "Dự báo bạc: XAG/USD giữ xu hướng tăng; mắt kênh xu hướng rào cản",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-could-aim-to-test-channel-resistance-near-4175-202612290404",
-      "source": "FXStreet",
-      "category": "metal",
-      "published": "2026-12-29 11:04"
     }
   ]
 }

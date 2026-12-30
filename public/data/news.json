@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 10:01",
+  "updated_at": "2026-12-30 10:04",
   "items": [
     {
       "id": "1p4005f",
@@ -165,6 +165,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-30 03:00"
+    },
+    {
+      "id": "95q459",
+      "title": "Organic corn, soybean prices offer relief from conventional market downturn",
+      "title_vi": "Giá ngô hữu cơ, đậu nành giúp giảm bớt sự suy thoái của thị trường truyền thống",
+      "summary_vi": "Một nông dân ở vùng tây nam Nebraska cho biết nhu cầu về một số loại cây trồng hữu cơ đã giúp cải thiện lợi nhuận hoạt động của ông. Tom Schwartz cho biết ông có thể nhận được mức giá cao hơn đáng kể cho ngô và đậu nành của mình so với các sản phẩm đối lưu. “Chúng tôi nhận thấy đợt giảm giá này đáng kể so với mức giá thông thường của chúng tôi.",
+      "image": "https://brownfieldagnews.com/wp-content/uploads/2017/03/Soybeans-1024x688.jpg",
+      "link": "https://brownfieldagnews.com/news/organic-corn-soybean-prices-offer-relief-from-conventional-market-downturn/",
+      "source": "Brownfield Ag News",
+      "category": "agri",
+      "published": "2026-12-30 02:38"
     },
     {
       "id": "1gaodyg",
@@ -539,17 +550,6 @@
       "source": "Startup Fortune",
       "category": "metal",
       "published": "2026-12-29 04:36"
-    },
-    {
-      "id": "1gdc94k",
-      "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
-      "title_vi": "Giá khí đốt tự nhiên giảm do triển vọng thời tiết ôn hòa, do rủi ro vận chuyển của Cuba làm tăng lo ngại về tình trạng dư cung",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd",
-      "source": "MarketWatch",
-      "category": "energy",
-      "published": "2026-12-29 03:55"
     }
   ]
 }

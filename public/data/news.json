@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 05:01",
+  "updated_at": "2026-12-31 06:01",
   "items": [
     {
       "id": "b3ylmx",
@@ -145,6 +145,17 @@
       "published": "2026-12-30 21:04"
     },
     {
+      "id": "ti9ifa",
+      "title": "Gold falls to five-week low, silver approaches $40 as investors await Fed minutes – Kitco AM Report",
+      "title_vi": "Vàng giảm xuống mức thấp nhất trong 5 tuần, bạc đạt 40 USD khi các nhà đầu tư chờ đợi biên bản của Fed - Báo cáo Kitco AM",
+      "summary_vi": "(Kitco NewsWire) - Giá vàng và bạc giao ngay giảm vào đầu phiên giao dịch tại Hoa Kỳ hôm thứ Tư, với vàng giảm xuống mức thấp nhất trong 5 tuần và bạc đạt gần 40 USD/ounce trước…",
+      "image": "https://images.kitco.com/img/extract_0_0_1022_576,width_1200,enlarge,format_jpeg/icms/d88093f1-7022-41dd-8a2a-30b7af713352.webp",
+      "link": "https://www.kitco.com/news/article/2026-12-30/gold-falls-five-week-low-silver-approaches-40-investors-await-fed-minutes",
+      "source": "Kitco",
+      "category": "metal",
+      "published": "2026-12-30 20:59"
+    },
+    {
       "id": "1mvhy5g",
       "title": "Aluminum price carves out fresh lows after Middle East smelter returns",
       "title_vi": "Giá nhôm chạm mức thấp mới sau khi nhà máy luyện kim ở Trung Đông quay trở lại",
@@ -275,17 +286,6 @@
       "source": "Bloomberg.com",
       "category": "metal",
       "published": "2026-12-30 14:10"
-    },
-    {
-      "id": "1awat0j",
-      "title": "Gold gains on bargain hunting, but firm dollar limits upside",
-      "title_vi": "Vàng tăng nhờ săn hàng giá rẻ, nhưng đồng đô la vững chắc hạn chế tăng giá",
-      "summary_vi": "Giá vàng tăng khi các nhà đầu tư tìm kiếm cơ hội mua sau khi chạm mức thấp hơn một tháng trước đó trong phiên, nhưng đồng đô la mạnh và kỳ vọng về việc Mỹ tăng lãi suất hơn nữa đã che mờ triển vọng của vàng thỏi.",
-      "image": "https://image.cnbcfm.com/api/v1/image/108134746-1745330034533-gettyimages-2210132918-AUSTRALIA_GOLD.jpeg?v=1798598322&w=1920&h=1080",
-      "link": "https://www.cnbc.com/2026/12/30/gold-price-today-federal-reserve-metals.html",
-      "source": "CNBC",
-      "category": "metal",
-      "published": "2026-12-30 09:42"
     },
     {
       "id": "20nrkf",
@@ -508,6 +508,17 @@
       "published": "2026-12-29 20:48"
     },
     {
+      "id": "128thgv",
+      "title": "Tariff adjustments represent balanced approach to domestic and global needs: China Daily editorial",
+      "title_vi": "Điều chỉnh thuế quan thể hiện cách tiếp cận cân bằng với nhu cầu trong nước và toàn cầu: Bài xã luận của China Daily",
+      "summary_vi": "",
+      "image": "https://img2.chinadaily.com.cn/images/202612/29/6b33bf73e4b03ebf74669879.jpeg",
+      "link": "https://global.chinadaily.com.cn/a/202612/29/WS6b33b683e4b03ebf851a50e9.html",
+      "source": "China Daily Global Edition",
+      "category": "macro",
+      "published": "2026-12-29 20:32"
+    },
+    {
       "id": "z8go88",
       "title": "Aluminum price hits 18-month low as squeeze fades, surplus looms",
       "title_vi": "Giá nhôm chạm mức thấp nhất trong 18 tháng do lực ép giảm dần, dư thừa dần xuất hiện",
@@ -539,17 +550,6 @@
       "source": "Startup Fortune",
       "category": "metal",
       "published": "2026-12-29 16:35"
-    },
-    {
-      "id": "gu5vif",
-      "title": "Silver Price Forecast: XAG/USD regains ground below $42 despite hawkish Fed narrative",
-      "title_vi": "Dự báo giá bạc: XAG/USD lấy lại mức dưới 42 USD bất chấp câu chuyện diều hâu của Fed",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-regains-ground-below-42-despite-hawkish-fed-narrative-202612290747",
-      "source": "FXStreet",
-      "category": "metal",
-      "published": "2026-12-29 14:47"
     }
   ]
 }

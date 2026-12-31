@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-31T18:41:35.384Z",
+ "capNhat": "2026-12-31T19:01:06.770Z",
  "nguon": "Yahoo Finance",
  "soMatHang": 18,
  "tyGia": {
@@ -19,7 +19,7 @@
    "Bông"
   ],
   "canhBao": [
-   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 312 giờ trước): Cacao"
+   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 313 giờ trước): Cacao"
   ]
  },
  "items": {
@@ -483,23 +483,23 @@
    ]
   },
   "ca-phe-arabica": {
-   "gia": 281.35,
+   "gia": 281.45,
    "dongCuaTruoc": 283.75,
-   "doi": -2.4,
-   "doiPhanTram": -0.85,
+   "doi": -2.3,
+   "doiPhanTram": -0.81,
    "caoTrongNgay": 284.85,
    "thapTrongNgay": 280.1,
    "cao52Tuan": 383.85,
    "thap52Tuan": 242.7,
-   "doiMotTuan": -4.03,
-   "doiMotThang": 5.28,
-   "doiMotNam": -19.33,
-   "khoiLuong30Phien": 117824,
+   "doiMotTuan": -3.99,
+   "doiMotThang": 5.31,
+   "doiMotNam": -19.3,
+   "khoiLuong30Phien": 117921,
    "tienTe": "USX",
    "tenHopDong": "Coffee May 27",
    "kyHan": "T5/27",
    "san": "ICE Futures",
-   "capNhat": "2026-12-31T18:21:23.000Z",
+   "capNhat": "2026-12-31T18:29:55.000Z",
    "duongGia": [
     280.95,
     282.05,
@@ -530,7 +530,7 @@
     287.8,
     282.85,
     283.75,
-    281.35
+    281.45
    ]
   },
   "duong": {
@@ -739,10 +739,10 @@
     3590.8
    ],
    "giaoNgay": {
-    "gia": 3580.9199,
-    "lechSoVoiHopDong": 0.28,
+    "gia": 3578.5601,
+    "lechSoVoiHopDong": 0.34,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-31T18:41:28Z"
+    "capNhat": "2026-12-31T19:00:58Z"
    }
   },
   "bac": {
@@ -796,10 +796,10 @@
     42.585
    ],
    "giaoNgay": {
-    "gia": 42.485,
-    "lechSoVoiHopDong": 0.24,
+    "gia": 42.36,
+    "lechSoVoiHopDong": 0.53,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-31T18:41:27Z"
+    "capNhat": "2026-12-31T19:00:57Z"
    }
   },
   "dong": {
@@ -904,10 +904,10 @@
     1458.6
    ],
    "giaoNgay": {
-    "gia": 1456.5601,
-    "lechSoVoiHopDong": 0.14,
+    "gia": 1454.88,
+    "lechSoVoiHopDong": 0.26,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-31T18:41:31Z"
+    "capNhat": "2026-12-31T19:01:01Z"
    }
   },
   "nhom": {

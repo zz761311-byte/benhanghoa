@@ -1,6 +1,39 @@
 {
-  "updated_at": "2026-12-31 14:01",
+  "updated_at": "2026-12-31 15:01",
   "items": [
+    {
+      "id": "ya346q",
+      "title": "U.S. Rig Count Holds at 614 in Final Baker Hughes Report of 2026",
+      "title_vi": "Số lượng giàn khoan của Hoa Kỳ vẫn ở mức 614 trong Báo cáo cuối cùng của Baker Hughes năm 2026",
+      "summary_vi": "Theo dữ liệu mới mà Baker Hughes công bố hôm thứ Tư trong báo cáo cuối cùng của năm, tổng số giàn khoan dầu khí đang hoạt động ở Hoa Kỳ không thay đổi trong kỳ báo cáo mới nhất. The total rig count in the US is still 614, up 68 from th",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-31_rvznlxh2lw.jpg",
+      "link": "https://oilprice.com/Energy/Crude-Oil/US-Rig-Count-Holds-at-614-in-Final-Baker-Hughes-Report-of-2026.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-31 14:53"
+    },
+    {
+      "id": "oex0fy",
+      "title": "Oil Prices Jump 4.5% as Trump Weighs New Iran Strikes",
+      "title_vi": "Giá dầu tăng vọt 4,5% khi ông Trump cân nhắc các cuộc tấn công mới nhằm vào Iran",
+      "summary_vi": "Giá dầu tăng hơn 4% vào thứ Năm, ngày giao dịch cuối cùng của năm 2026, sau khi có thông tin cho rằng Tổng thống Donald Trump đang xem xét quay trở lại các cuộc tấn công quân sự lớn vào Iran. Dầu thô Brent tăng 3,57 USD, tương đương 4,23%, lên 87,89 USD/thùng, trong khi West Texas Middle tăng 3,41 USD, hay 4,4",
+      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
+      "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2026-12-31 14:47"
+    },
+    {
+      "id": "rdwqk7",
+      "title": "Copper Jumps After U.S. Imposes New Tariff",
+      "title_vi": "Đồng tăng vọt sau khi Mỹ áp đặt mức thuế mới",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50",
+      "source": "WSJ",
+      "category": "metal",
+      "published": "2026-12-31 14:37"
+    },
     {
       "id": "yrpd38",
       "title": "Trump imposes 15% tariff on refined copper imports from January 1",
@@ -11,6 +44,17 @@
       "source": "Reuters",
       "category": "metal",
       "published": "2026-12-31 13:10"
+    },
+    {
+      "id": "3auryp",
+      "title": "Gold heads for worst year since 2013 as rate hikes dim its shine",
+      "title_vi": "Vàng hướng tới năm tồi tệ nhất kể từ 2013 khi lãi suất tăng làm giảm sức hấp dẫn của nó",
+      "summary_vi": "Vàng chuẩn bị kết thúc năm với mức giảm hàng năm lớn nhất trong 13 năm, khi các ngân hàng trung ương tăng lãi suất để chống lạm phát, làm giảm sức hấp dẫn của vàng thỏi.",
+      "image": "https://image.cnbcfm.com/api/v1/image/108134743-1745330034307-gettyimages-2210132726-AUSTRALIA_GOLD.jpeg?v=1798689229&w=1920&h=1080",
+      "link": "https://www.cnbc.com/2026/12/31/gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine.html",
+      "source": "CNBC",
+      "category": "metal",
+      "published": "2026-12-31 11:02"
     },
     {
       "id": "4zy9i4",
@@ -33,6 +77,17 @@
       "source": "Moomoo",
       "category": "metal",
       "published": "2026-12-31 08:38"
+    },
+    {
+      "id": "140tus5",
+      "title": "Silver Is Trailing Gold. Could It Catch Up in 2027?",
+      "title_vi": "Bạc đang theo sau vàng. Nó có thể bắt kịp vào năm 2027?",
+      "summary_vi": "Bạc đã tụt hậu so với vàng khi bước sang năm 2027. Hãy xem điều gì có thể giúp bạc phục hồi nhanh hơn và cách theo dõi tỷ lệ vàng trên bạc.",
+      "image": "https://goldsilver.com/wp-content/uploads/2026/12/silver-gold-catch-up-feature.jpg",
+      "link": "https://goldsilver.com/industry-news/goldsilver-news/silver-gold-catch-up-forecast/",
+      "source": "GoldSilver",
+      "category": "metal",
+      "published": "2026-12-31 08:02"
     },
     {
       "id": "17ulq48",
@@ -77,28 +132,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-31 03:00"
-    },
-    {
-      "id": "x76300",
-      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-      "title_vi": "Vàng giữ giá giảm khi lợi suất trái phiếu kho bạc tăng lên do rủi ro lạm phát",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-      "source": "Bloomberg",
-      "category": "metal",
-      "published": "2026-12-31 02:50"
-    },
-    {
-      "id": "860ept",
-      "title": "Gold price will reach $4,500/oz, copper will hit $14,500/t as structural demand for bullion and electricity increases in 2027 – Deutsche Bank",
-      "title_vi": "Giá vàng sẽ đạt 4.500 USD/oz, đồng sẽ đạt 14.500 USD/tấn khi nhu cầu cơ cấu về vàng thỏi và điện tăng vào năm 2027 - Deutsche Bank",
-      "summary_vi": "(Tin tức Kitco) – Việc xây dựng AI và những lo ngại về môi trường đang diễn ra sẽ thúc đẩy sự phát triển của các dự án điện khí hóa toàn cầu và thúc đẩy giá đồng trong năm tới, trong khi nhu cầu…",
-      "image": "https://images.kitco.com/img/extract_253_0_1439_808,width_1200,enlarge,format_jpeg/icms/ce6b3211-bde9-4b43-9f80-b36b55018ee8.webp",
-      "link": "https://www.kitco.com/news/article/2026-12-30/gold-price-will-reach-4500oz-copper-will-hit-14500t-structural-demand",
-      "source": "Kitco",
-      "category": "metal",
-      "published": "2026-12-31 02:22"
     },
     {
       "id": "eao0k5",
@@ -156,17 +189,6 @@
       "published": "2026-12-31 00:00"
     },
     {
-      "id": "1pqwfe1",
-      "title": "Germany Faces Daily Attacks on Its Grids",
-      "title_vi": "Đức phải đối mặt với các cuộc tấn công hàng ngày vào lưới điện của mình",
-      "summary_vi": "Các nhà điều hành lưới điện ở Đức phải đối mặt với các nỗ lực tấn công mạng và vật lý vào tài sản của họ hàng ngày, điều này đã trở thành điều bình thường mới, giám đốc điều hành cấp cao của nhà điều hành lưới điện lớn nhất ở Đức nói với Financial Times, trong bối cảnh các mối đe dọa ngày càng tăng đối với hệ thống điện và tài chính ở nhiều châu Âu",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_ag28pj9k7f.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-30 23:30"
-    },
-    {
       "id": "lkk5hh",
       "title": "Global, Wall Street shares slip ahead of Federal Reserve minutes",
       "title_vi": "Cổ phiếu toàn cầu, Phố Wall trượt dốc trước biên bản của Cục Dự trữ Liên bang",
@@ -189,17 +211,6 @@
       "published": "2026-12-30 22:57"
     },
     {
-      "id": "2pkten",
-      "title": "US Petroleum Inventories See Major Growth As Year Ends",
-      "title_vi": "Tồn kho xăng dầu của Mỹ có mức tăng trưởng lớn khi cuối năm",
-      "summary_vi": "Theo dữ liệu mới từ Cơ quan Thông tin Năng lượng Hoa Kỳ (EIA) công bố hôm thứ Tư, tồn kho dầu thô ở Hoa Kỳ đã tăng 5 triệu thùng trong tuần kết thúc vào ngày 25 tháng 12. Sự gia tăng này đưa dự trữ thương mại lên 428,3 triệu thùng",
-      "image": "https://d1o9e4un86hhpc.cloudfront.net/images/facebook-share-logo.png",
-      "link": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-30 22:56"
-    },
-    {
       "id": "vzu6h",
       "title": "Coffee Drinkers Show Differences in Gut Bacteria and Intestinal Movement",
       "title_vi": "Những người uống cà phê cho thấy sự khác biệt về vi khuẩn đường ruột và chuyển động của đường ruột",
@@ -209,6 +220,17 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-30 21:54"
+    },
+    {
+      "id": "sqp8j4",
+      "title": "India's Sugarcane Drought Raises Global Supply Concerns Heading Into 2027",
+      "title_vi": "Hạn hán mía ở Ấn Độ làm tăng mối lo ngại về nguồn cung toàn cầu vào năm 2027",
+      "summary_vi": "Hạn hán trên khắp sáu bang của Ấn Độ đe dọa sản lượng mía và hoạt động trồng trọt trong tương lai, làm tăng mối lo ngại về nguồn cung cho ngành công nghiệp đường và thực phẩm toàn cầu.",
+      "image": "https://www.agrolatam.com/files/image/74/74325/69fb23810d4e9_600_315!.png?s=6fe74f552a3c035248f4a334daf223e1&d=1791204235",
+      "link": "https://www.agrolatam.com/usa/crops/indias-sugarcane-drought-raises-global-supply-concerns-heading-into-2027/",
+      "source": "AgroLatam",
+      "category": "soft",
+      "published": "2026-12-30 21:16"
     },
     {
       "id": "h8w966",
@@ -528,28 +550,6 @@
       "source": "The Motley Fool",
       "category": "metal",
       "published": "2026-12-29 23:43"
-    },
-    {
-      "id": "18gqqwp",
-      "title": "What's ahead for the energy market in 2027",
-      "title_vi": "Điều gì phía trước cho thị trường năng lượng vào năm 2027",
-      "summary_vi": "Sau gần một năm gián đoạn dòng chảy dầu toàn cầu, giá năng lượng đã rời khỏi mức đỉnh.",
-      "image": "https://img.apmcdn.org/5ed53c421c5fc3cd7ca03778dd53c6960649ec19/widescreen/5993c3-20260415-an-oil-pump-jack-near-a-gas-station-2000.jpg",
-      "link": "https://www.marketplace.org/story/2026/12/29/energy-outlook-for-2027-appears-less-bumpy-but-delicate",
-      "source": "Marketplace.org",
-      "category": "energy",
-      "published": "2026-12-29 23:12"
-    },
-    {
-      "id": "bl3nsx",
-      "title": "2027 copper market outlook",
-      "title_vi": "Triển vọng thị trường đồng năm 2027",
-      "summary_vi": "Lưu ý của biên tập viên: Triển vọng hàng năm của Kitco News là loạt bài xã luận hàng đầu của chúng tôi. Ấn bản năm 2027 quy tụ các nhà phân tích, nhà kinh tế, giám đốc điều hành khai thác mỏ và nhà quản lý danh mục đầu tư để xem xét những gì ở phía trước…",
-      "image": "https://images.kitco.com/img/extract_175_0_988_556,width_1200,enlarge,format_jpeg/icms/bfebe41a-8b43-4699-ba35-9799aed733db.jpeg",
-      "link": "https://www.kitco.com/news/article/2026-12-29/2027-copper-market-outlook",
-      "source": "Kitco",
-      "category": "metal",
-      "published": "2026-12-29 22:14"
     }
   ]
 }

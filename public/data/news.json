@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 07:01",
+  "updated_at": "2026-12-31 07:09",
   "items": [
     {
       "id": "17ulq48",
@@ -33,6 +33,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-31 03:00"
+    },
+    {
+      "id": "x76300",
+      "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
+      "title_vi": "Vàng giữ giá giảm khi lợi suất trái phiếu kho bạc tăng lên do rủi ro lạm phát",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+      "source": "Bloomberg",
+      "category": "metal",
+      "published": "2026-12-31 02:50"
     },
     {
       "id": "eao0k5",
@@ -275,17 +286,6 @@
       "source": "Forex.com",
       "category": "macro",
       "published": "2026-12-30 15:46"
-    },
-    {
-      "id": "1wf9ux1",
-      "title": "Gold and Silver Price Forecast: Metals Slide Ahead of Fed Minutes",
-      "title_vi": "Dự báo giá vàng và bạc: Kim loại trượt trước Biên bản Fed",
-      "summary_vi": "Vàng và bạc phải đối mặt với áp lực bán mới khi kỳ vọng về việc Fed tăng lãi suất thêm vào năm 2027 đè nặng lên cả hai kim loại này gần các mức hỗ trợ quan trọng.",
-      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/10/gold-and-silver-precious-metals-02-1.jpg?width=1201",
-      "link": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-metals-slide-ahead-of-fed-minutes-1656246",
-      "source": "FXEmpire",
-      "category": "metal",
-      "published": "2026-12-30 14:53"
     },
     {
       "id": "20nrkf",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 11:00",
+  "updated_at": "2026-12-31 12:01",
   "items": [
     {
       "id": "yrpd38",
@@ -11,6 +11,17 @@
       "source": "Reuters",
       "category": "metal",
       "published": "2026-12-31 10:08"
+    },
+    {
+      "id": "4zy9i4",
+      "title": "Chile’s State-Owned Miner Struggles to Hit Annual Target as Copper Price Volatility May Widen",
+      "title_vi": "Công ty khai thác thuộc sở hữu nhà nước của Chile đang gặp khó khăn để đạt được mục tiêu hàng năm khi biến động giá đồng có thể gia tăng",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://nai500.com/blog/2026/12/chiles-state-owned-miner-struggles-to-hit-annual-target-as-copper-price-volatility-may-widen/",
+      "source": "NAI500",
+      "category": "metal",
+      "published": "2026-12-31 10:00"
     },
     {
       "id": "1gpca1z",
@@ -99,6 +110,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2026-12-31 02:00"
+    },
+    {
+      "id": "1lqh5fu",
+      "title": "Silver Price Forecast: $40 support faces test as MACD stays bearish",
+      "title_vi": "Dự báo giá bạc: Hỗ trợ $ 40 phải đối mặt với thử thách khi MACD tiếp tục giảm",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.fxstreet.com/news/silver-price-forecast-40-support-faces-test-as-macd-stays-bearish-202612301825",
+      "source": "FXStreet",
+      "category": "metal",
+      "published": "2026-12-31 01:25"
     },
     {
       "id": "1u3j6wy",
@@ -242,6 +264,17 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-30 20:24"
+    },
+    {
+      "id": "n207ij",
+      "title": "What Commodity Markets Can Expect From the Trump-Xi Summit",
+      "title_vi": "Thị trường hàng hóa có thể mong đợi gì từ Hội nghị thượng đỉnh Trump-Xi",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://energynow.com/2026/09/what-commodity-markets-can-expect-from-the-trump-xi-summit/",
+      "source": "EnergyNow.com",
+      "category": "macro",
+      "published": "2026-12-30 20:17"
     },
     {
       "id": "4f2102",
@@ -517,39 +550,6 @@
       "source": "Daily Coffee News",
       "category": "soft",
       "published": "2026-12-29 20:51"
-    },
-    {
-      "id": "1u3y29p",
-      "title": "2026 in Review: Home Coffee Equipment Adds Complexity and Automation",
-      "title_vi": "Nhìn lại năm 2026: Thiết bị pha cà phê tại nhà ngày càng phức tạp và tự động hóa",
-      "summary_vi": "Đối với những người pha cà phê tại nhà, năm 2026 là năm mà các nhà sản xuất thiết bị pha chế và rang xay đã đi sâu khám phá những chi tiết tinh tế hơn. Từ những điều chỉnh nhỏ về cấu hình rang cho đến...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/29/2026-in-review-home-coffee-equipment-adds-complexity-and-automation/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-29 20:51"
-    },
-    {
-      "id": "cpchmg",
-      "title": "2026 in Review: New Rules, Old Problems in Green Coffee",
-      "title_vi": "Đánh giá năm 2026: Quy định mới, vấn đề cũ trong cà phê xanh",
-      "summary_vi": "Không có vấn đề nào lớn hơn đối với thương mại cà phê xanh toàn cầu vào năm 2026 so với Quy định phá rừng của Liên minh Châu Âu (EUDR). Sau nhiều năm tranh luận, vận động hành lang, trì hoãn và đầu tư đáng kể vào...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/29/2026-in-review-new-rules-old-problems-in-green-coffee/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-29 20:48"
-    },
-    {
-      "id": "128thgv",
-      "title": "Tariff adjustments represent balanced approach to domestic and global needs: China Daily editorial",
-      "title_vi": "Điều chỉnh thuế quan thể hiện cách tiếp cận cân bằng với nhu cầu trong nước và toàn cầu: Bài xã luận của China Daily",
-      "summary_vi": "",
-      "image": "https://img2.chinadaily.com.cn/images/202612/29/6b33bf73e4b03ebf74669879.jpeg",
-      "link": "https://global.chinadaily.com.cn/a/202612/29/WS6b33b683e4b03ebf851a50e9.html",
-      "source": "China Daily Global Edition",
-      "category": "macro",
-      "published": "2026-12-29 20:32"
     }
   ]
 }

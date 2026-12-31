@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31 10:01",
+  "updated_at": "2026-12-31 11:00",
   "items": [
+    {
+      "id": "yrpd38",
+      "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+      "title_vi": "Trump áp thuế 15% đối với đồng tinh chế nhập khẩu từ ngày 1 tháng 1",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
+      "source": "Reuters",
+      "category": "metal",
+      "published": "2026-12-31 10:08"
+    },
     {
       "id": "1gpca1z",
       "title": "The Federal Reserve hints at rate hikes in 2027; the U.S. dollar hits a 22-month high, while gold falls to a five-week low.",
@@ -539,17 +550,6 @@
       "source": "China Daily Global Edition",
       "category": "macro",
       "published": "2026-12-29 20:32"
-    },
-    {
-      "id": "z8go88",
-      "title": "Aluminum price hits 18-month low as squeeze fades, surplus looms",
-      "title_vi": "Giá nhôm chạm mức thấp nhất trong 18 tháng do lực ép giảm dần, dư thừa dần xuất hiện",
-      "summary_vi": "Động thái mới nhất của LME nhằm phản ứng trước tình trạng siết chặt đã ảnh hưởng đến giá nhôm trong bối cảnh thị trường đang có dấu hiệu dư thừa.",
-      "image": "https://www.mining.com/wp-content/uploads/2025/11/AdobeStock_1724176487-scaled-e1763044587186.jpeg",
-      "link": "https://www.mining.com/web/aluminum-price-hits-18-month-low-as-squeeze-fades-surplus-looms/",
-      "source": "Mining.com",
-      "category": "metal",
-      "published": "2026-12-29 19:59"
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31 16:01",
+  "updated_at": "2026-12-31 17:01",
   "items": [
+    {
+      "id": "yrpd38",
+      "title": "Trump imposes 15% import duty on refined copper from January 1",
+      "title_vi": "Trump áp thuế nhập khẩu 15% đối với đồng tinh chế từ ngày 1 tháng 1",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
+      "source": "Reuters",
+      "category": "metal",
+      "published": "2026-12-31 15:55"
+    },
     {
       "id": "ya346q",
       "title": "U.S. Rig Count Holds at 614 in Final Baker Hughes Report of 2026",
@@ -24,6 +35,17 @@
       "published": "2026-12-31 14:47"
     },
     {
+      "id": "1tq31bd",
+      "title": "Technical Analysis of Son La Sugar JSC (HOSE:SLS)",
+      "title_vi": "Phân tích kỹ thuật CTCP Đường Sơn La (HOSE:SLS)",
+      "summary_vi": "Những công cụ phân tích kỹ thuật nào có thể được sử dụng để phân tích CTCP Đường Sơn La? Kiểm tra các chỉ báo dao động, đường trung bình động và các chỉ báo kỹ thuật khác trên TradingView.",
+      "image": "https://s3-symbol-logo.tradingview.com/son-la-sugar-jsc--600.png",
+      "link": "https://www.tradingview.com/symbols/HOSE-SLS/technicals/",
+      "source": "TradingView",
+      "category": "soft",
+      "published": "2026-12-31 14:40"
+    },
+    {
       "id": "rdwqk7",
       "title": "Copper Jumps After U.S. Imposes New Tariff",
       "title_vi": "Đồng tăng vọt sau khi Mỹ áp đặt mức thuế mới",
@@ -35,28 +57,6 @@
       "published": "2026-12-31 14:37"
     },
     {
-      "id": "1ovfb7a",
-      "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
-      "title_vi": "Giá đồng tăng hơn 18% ở New York khi Trump áp thuế đối với kim loại tinh chế",
-      "summary_vi": "Freeport-McMoRan và Southern Copper tăng vọt trong giao dịch qua đêm khi Washington cũng đặt ra mức thuế tăng gấp đôi lên 30% vào năm 2028, với nguồn cung đồng trong một năm đã có ở Mỹ.",
-      "image": "https://www.mining.com/wp-content/uploads/2026/07/First-Quantum-Minerals-Kansanshi-smelter-in-Zambia.jpg",
-      "link": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
-      "source": "Mining.com",
-      "category": "metal",
-      "published": "2026-12-31 13:24"
-    },
-    {
-      "id": "1n6cflm",
-      "title": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
-      "title_vi": "Mỹ áp thuế 15% đối với đồng tinh luyện nhập khẩu từ ngày 1 tháng 1",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
-      "source": "Bloomberg.com",
-      "category": "metal",
-      "published": "2026-12-31 11:56"
-    },
-    {
       "id": "3auryp",
       "title": "Gold heads for worst year since 2013 as rate hikes dim its shine",
       "title_vi": "Vàng hướng tới năm tồi tệ nhất kể từ 2013 khi lãi suất tăng làm giảm sức hấp dẫn của nó",
@@ -66,6 +66,17 @@
       "source": "CNBC",
       "category": "metal",
       "published": "2026-12-31 11:02"
+    },
+    {
+      "id": "1fdp7al",
+      "title": "Silver Price Forecast: XAG/USD surges above $41.50 ahead of New Year eve",
+      "title_vi": "Dự báo giá bạc: XAG/USD tăng trên 41,50 USD trước đêm giao thừa",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-surges-above-4150-ahead-of-christmas-eve-202612310320",
+      "source": "FXStreet",
+      "category": "metal",
+      "published": "2026-12-31 10:20"
     },
     {
       "id": "4zy9i4",
@@ -539,17 +550,6 @@
       "source": "Oklahoma Farm Report",
       "category": "agri",
       "published": "2026-12-30 01:04"
-    },
-    {
-      "id": "5d53vp",
-      "title": "Wheat vs. diesel: How much grain buys a gallon in America, Argentina and Brazil?",
-      "title_vi": "Lúa mì và dầu diesel: Một gallon mua được bao nhiêu ngũ cốc ở Mỹ, Argentina và Brazil?",
-      "summary_vi": "Nông dân Mỹ cần gần một giạ lúa mì để mua một gallon dầu diesel vào tháng 11, cho thấy sự khác biệt đáng kể về chi phí sản xuất quốc tế.",
-      "image": "https://www.agrolatam.com/files/image/86/86358/6b33e56cadbd0_600_315!.jpg?s=4c371b342e6db6e4001c16bc30fc0510&d=1798563632",
-      "link": "https://www.agrolatam.com/usa/news/wheat-vs-diesel-how-much-grain-buys-a-gallon-in-america-argentina-and-brazil/",
-      "source": "AgroLatam",
-      "category": "agri",
-      "published": "2026-12-30 00:00"
     }
   ]
 }

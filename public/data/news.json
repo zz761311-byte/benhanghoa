@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 02:01",
+  "updated_at": "2027-01-01 03:01",
   "items": [
     {
       "id": "awefpj",
@@ -11,6 +11,17 @@
       "source": "NBC News",
       "category": "metal",
       "published": "2027-01-01 00:20"
+    },
+    {
+      "id": "1ynz776",
+      "title": "Here's what it will cost to enter the Cotton Bowl to see Notre Dame",
+      "title_vi": "Đây là chi phí để vào Cotton Bowl để xem Nhà thờ Đức Bà",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://fightingirishwire.usatoday.com/story/sports/college/fighting-irish/football/2026/12/31/notre-dame-football-cotton-bowl-price-of-entry-iowa-hawkeyes/93437551007/",
+      "source": "Fighting Irish Wire",
+      "category": "soft",
+      "published": "2026-12-31 23:59"
     },
     {
       "id": "yrpd38",
@@ -539,17 +550,6 @@
       "source": "Forex.com",
       "category": "macro",
       "published": "2026-12-30 15:46"
-    },
-    {
-      "id": "fee2tr",
-      "title": "Is the Copper Tariff Trade Back? One Thing Stands in Its Way",
-      "title_vi": "Thương mại thuế đồng có quay trở lại không? Có một điều cản đường nó",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://beincrypto.com/copper-price-trump-refined-copper-tariff/",
-      "source": "BeInCrypto",
-      "category": "metal",
-      "published": "2026-12-30 08:28"
     }
   ]
 }

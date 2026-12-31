@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-01 03:01",
+  "updated_at": "2027-01-01 04:01",
   "items": [
+    {
+      "id": "fee2tr",
+      "title": "Is the Copper Tariff Trade Back? One Thing Stands in Its Way",
+      "title_vi": "Thương mại thuế đồng có quay trở lại không? Có một điều cản đường nó",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://beincrypto.com/copper-price-trump-refined-copper-tariff/",
+      "source": "BeInCrypto",
+      "category": "metal",
+      "published": "2027-01-01 00:24"
+    },
     {
       "id": "awefpj",
       "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026",
@@ -539,17 +550,6 @@
       "source": "Financial Times",
       "category": "energy",
       "published": "2026-12-30 16:39"
-    },
-    {
-      "id": "k2sym9",
-      "title": "Currencies, Commodities, and Indices: Scenarios Heading Into 2027",
-      "title_vi": "Tiền tệ, hàng hóa và chỉ số: Các kịch bản hướng tới năm 2027",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.forex.com/en-us/news-and-analysis/currencies-commodities-and-indices-scenarios-heading-into-2027/",
-      "source": "Forex.com",
-      "category": "macro",
-      "published": "2026-12-30 15:46"
     }
   ]
 }

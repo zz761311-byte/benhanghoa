@@ -1,5 +1,5 @@
 {
- "capNhat": "2026-12-31T02:38:07.223Z",
+ "capNhat": "2026-12-31T03:01:04.971Z",
  "nguon": "Yahoo Finance",
  "soMatHang": 18,
  "tyGia": {
@@ -19,7 +19,7 @@
    "Bông"
   ],
   "canhBao": [
-   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 296 giờ trước): Cacao"
+   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 297 giờ trước): Cacao"
   ]
  },
  "items": {
@@ -739,10 +739,10 @@
     3541.7
    ],
    "giaoNgay": {
-    "gia": 3536.74,
-    "lechSoVoiHopDong": 0.14,
+    "gia": 3567.29,
+    "lechSoVoiHopDong": -0.72,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-31T02:37:57Z"
+    "capNhat": "2026-12-31T03:00:56Z"
    }
   },
   "bac": {
@@ -796,10 +796,10 @@
     40.66
    ],
    "giaoNgay": {
-    "gia": 40.557,
-    "lechSoVoiHopDong": 0.25,
+    "gia": 41.574,
+    "lechSoVoiHopDong": -2.2,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-31T02:37:56Z"
+    "capNhat": "2026-12-31T03:00:56Z"
    }
   },
   "dong": {
@@ -904,10 +904,10 @@
     1387.6
    ],
    "giaoNgay": {
-    "gia": 1396.13,
-    "lechSoVoiHopDong": -0.61,
+    "gia": 1438.12,
+    "lechSoVoiHopDong": -3.51,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-31T02:38:00Z"
+    "capNhat": "2026-12-31T03:01:00Z"
    }
   },
   "nhom": {

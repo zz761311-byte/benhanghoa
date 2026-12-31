@@ -1,6 +1,17 @@
 {
-  "updated_at": "2026-12-31 20:01",
+  "updated_at": "2026-12-31 21:00",
   "items": [
+    {
+      "id": "1t28ir6",
+      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "title_vi": "Giá đồng tăng vọt khi Trump áp thuế 15% đối với sản phẩm tinh chế",
+      "summary_vi": "Giá đồng kỳ hạn tăng sau khi Trump áp đặt mức thuế 15% của Mỹ đối với nhập khẩu đồng tinh chế từ ngày 1 tháng 1. Mức thuế này sẽ tăng lên 30% vào năm 2028.",
+      "image": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
+      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "source": "CNBC",
+      "category": "metal",
+      "published": "2026-12-31 19:52"
+    },
     {
       "id": "1su1802",
       "title": "Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981",
@@ -11,6 +22,17 @@
       "source": "BullionVault",
       "category": "metal",
       "published": "2026-12-31 19:38"
+    },
+    {
+      "id": "1e77pgf",
+      "title": "Copper Tariff Shock: Can Copper Pull Silver Prices Higher Into 2027? | Metals Minute Phil Streible",
+      "title_vi": "Cú sốc thuế quan đồng: Đồng có thể kéo giá bạc lên cao hơn vào năm 2027? | Phút kim loại Phil Streible",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.barchart.com/story/news/9491875/copper-tariff-shock-can-copper-pull-silver-prices-higher-into-2027-metals-minute-phil-streible",
+      "source": "Barchart.com",
+      "category": "metal",
+      "published": "2026-12-31 19:19"
     },
     {
       "id": "1e3szo1",
@@ -68,17 +90,6 @@
       "published": "2026-12-31 16:59"
     },
     {
-      "id": "yrpd38",
-      "title": "Trump imposes 15% import duty on refined copper from January 1",
-      "title_vi": "Trump áp thuế nhập khẩu 15% đối với đồng tinh chế từ ngày 1 tháng 1",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
-      "source": "Reuters",
-      "category": "metal",
-      "published": "2026-12-31 15:55"
-    },
-    {
       "id": "ya346q",
       "title": "U.S. Rig Count Holds at 614 in Final Baker Hughes Report of 2026",
       "title_vi": "Số lượng giàn khoan của Hoa Kỳ vẫn ở mức 614 trong Báo cáo cuối cùng của Baker Hughes năm 2026",
@@ -121,17 +132,6 @@
       "source": "WSJ",
       "category": "metal",
       "published": "2026-12-31 14:37"
-    },
-    {
-      "id": "1ovfb7a",
-      "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
-      "title_vi": "Giá đồng tăng vọt hơn 18% ở New York khi Trump áp thuế đối với kim loại tinh chế",
-      "summary_vi": "Freeport-McMoRan và Southern Copper tăng vọt trong giao dịch qua đêm khi Washington cũng đặt ra mức thuế tăng gấp đôi lên 30% vào năm 2028, với nguồn cung đồng trong một năm đã có ở Mỹ.",
-      "image": "https://www.mining.com/wp-content/uploads/2026/07/First-Quantum-Minerals-Kansanshi-smelter-in-Zambia.jpg",
-      "link": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
-      "source": "Mining.com",
-      "category": "metal",
-      "published": "2026-12-31 13:24"
     },
     {
       "id": "3auryp",

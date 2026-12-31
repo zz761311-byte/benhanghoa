@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 15:01",
+  "updated_at": "2026-12-31 16:01",
   "items": [
     {
       "id": "ya346q",
@@ -35,15 +35,26 @@
       "published": "2026-12-31 14:37"
     },
     {
-      "id": "yrpd38",
-      "title": "Trump imposes 15% tariff on refined copper imports from January 1",
-      "title_vi": "Trump áp thuế 15% đối với đồng tinh chế nhập khẩu từ ngày 1 tháng 1",
+      "id": "1ovfb7a",
+      "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal",
+      "title_vi": "Giá đồng tăng hơn 18% ở New York khi Trump áp thuế đối với kim loại tinh chế",
+      "summary_vi": "Freeport-McMoRan và Southern Copper tăng vọt trong giao dịch qua đêm khi Washington cũng đặt ra mức thuế tăng gấp đôi lên 30% vào năm 2028, với nguồn cung đồng trong một năm đã có ở Mỹ.",
+      "image": "https://www.mining.com/wp-content/uploads/2026/07/First-Quantum-Minerals-Kansanshi-smelter-in-Zambia.jpg",
+      "link": "https://www.mining.com/copper-price-soars-17-in-new-york-as-trump-imposes-tariff-on-refined-metal/",
+      "source": "Mining.com",
+      "category": "metal",
+      "published": "2026-12-31 13:24"
+    },
+    {
+      "id": "1n6cflm",
+      "title": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
+      "title_vi": "Mỹ áp thuế 15% đối với đồng tinh luyện nhập khẩu từ ngày 1 tháng 1",
       "summary_vi": "",
       "image": "",
-      "link": "https://www.reuters.com/business/trump-signs-proclamation-imposing-15-import-duty-refined-copper-january-1-2026-12-31/",
-      "source": "Reuters",
+      "link": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1",
+      "source": "Bloomberg.com",
       "category": "metal",
-      "published": "2026-12-31 13:10"
+      "published": "2026-12-31 11:56"
     },
     {
       "id": "3auryp",
@@ -539,17 +550,6 @@
       "source": "AgroLatam",
       "category": "agri",
       "published": "2026-12-30 00:00"
-    },
-    {
-      "id": "xu6jvy",
-      "title": "Why Critical Metals Stock Popped on Tuesday",
-      "title_vi": "Tại sao cổ phiếu kim loại quan trọng lại xuất hiện vào thứ Ba",
-      "summary_vi": "Một cuộc chiến thương mại đang nổ ra và Mỹ có thể sớm cần một nguồn kim loại quan trọng mới - các nguyên tố đất hiếm.",
-      "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F24109fd90aa50a41b2a7a27b331c724a7795a828-4000x2670.jpg&w=1200&op=resize",
-      "link": "https://www.fool.com/investing/2026/12/29/why-critical-metals-stock-popped-on-tuesday/",
-      "source": "The Motley Fool",
-      "category": "metal",
-      "published": "2026-12-29 23:43"
     }
   ]
 }

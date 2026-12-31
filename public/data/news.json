@@ -1,6 +1,28 @@
 {
-  "updated_at": "2027-01-01 04:26",
+  "updated_at": "2027-01-01 05:01",
   "items": [
+    {
+      "id": "1auy93m",
+      "title": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+      "title_vi": "Đề xuất thuế quan 50% của Trump đe dọa ngành công nghiệp ô tô Bắc Mỹ",
+      "summary_vi": "Theo CBC, các nhà lãnh đạo ngành ô tô của Mỹ đang cùng với các đối tác Canada cảnh báo rằng đề xuất tăng thuế của Tổng thống Donald Trump có thể làm gián đoạn nghiêm trọng hoạt động sản xuất ở cả hai bên biên giới. Trump đe dọa vào tháng 8 sẽ tăng gấp đôi thuế nhập khẩu đối với Canada",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_8yqxld9bfs.jpg",
+      "link": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+      "source": "OilPrice",
+      "category": "macro",
+      "published": "2027-01-01 05:00"
+    },
+    {
+      "id": "16twnpe",
+      "title": "4 trends impacting grain prices in 2027",
+      "title_vi": "4 xu hướng tác động tới giá ngũ cốc năm 2027",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.farmprogress.com/marketing/4-trends-impacting-grain-prices-in-2027",
+      "source": "Farm Progress",
+      "category": "agri",
+      "published": "2027-01-01 04:14"
+    },
     {
       "id": "fee2tr",
       "title": "Is the Copper Tariff Trade Back? One Thing Stands in Its Way",
@@ -143,6 +165,17 @@
       "source": "Barchart.com",
       "category": "metal",
       "published": "2026-12-31 19:19"
+    },
+    {
+      "id": "dlwdk9",
+      "title": "US copper tariffs deepen global supply divide",
+      "title_vi": "Thuế đồng của Mỹ làm sâu sắc thêm sự phân chia nguồn cung toàn cầu",
+      "summary_vi": "Đồng tăng vọt khi Mỹ xác nhận thuế quan",
+      "image": "https://think.ing.com/uploads/hero/_w800h450/Copper.jpg",
+      "link": "https://think.ing.com/articles/us-copper-tariffs-deepen-global-supply-divide/",
+      "source": "ING THINK Economic and financial analysis | ING THINK",
+      "category": "metal",
+      "published": "2026-12-31 18:29"
     },
     {
       "id": "1e3szo1",
@@ -354,17 +387,6 @@
       "published": "2026-12-31 03:00"
     },
     {
-      "id": "eao0k5",
-      "title": "China Challenges U.S. AI Dominance With New Global Organization",
-      "title_vi": "Trung Quốc thách thức vị thế thống trị AI của Mỹ bằng tổ chức toàn cầu mới",
-      "summary_vi": "Trung Quốc khép lại năm 2026 bằng việc thành lập một tổ chức nhằm giúp Bắc Kinh giành vị trí dẫn đầu toàn cầu về phát triển trí tuệ nhân tạo. Tổ chức Hợp tác Trí tuệ Nhân tạo Thế giới (WAICO), chính thức ra mắt vào tháng 7 vừa qua, đã tổ chức hội nghị toàn thể đầu tiên vào ngày 19 tháng 12 tại Thiệu",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-29_ughqevnjoc.jpg",
-      "link": "https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2026-12-31 02:00"
-    },
-    {
       "id": "1lqh5fu",
       "title": "Silver Price Forecast: $40 support faces test as MACD stays bearish",
       "title_vi": "Dự báo giá bạc: Hỗ trợ $ 40 phải đối mặt với thử thách khi MACD tiếp tục giảm",
@@ -528,28 +550,6 @@
       "source": "FXStreet",
       "category": "metal",
       "published": "2026-12-30 18:31"
-    },
-    {
-      "id": "rt4939",
-      "title": "2026 was a roller-coaster year for fuel prices. What’s next for 2027?",
-      "title_vi": "Năm 2026 là một năm đầy biến động về giá nhiên liệu. Điều gì tiếp theo cho năm 2027?",
-      "summary_vi": "Năm 2026 là một chặng đường gập ghềnh đối với các tài xế khi họ phải đối mặt với giá nhiên liệu tăng cao và thay đổi nhanh chóng. Họ thể hiện sự bất bình của mình trong cuộc bầu cử giữa nhiệm kỳ.",
-      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5261x2959+0+336/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fc4%2F2ba859ac474eafda3b0e980f1d00%2Fgas-prices-flag.jpg",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
-      "source": "NPR",
-      "category": "energy",
-      "published": "2026-12-30 17:00"
-    },
-    {
-      "id": "1cq1rmp",
-      "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
-      "title_vi": "Nga tấn công nguồn cung cấp điện và nước của Ukraine vài giờ trước lệnh ngừng bắn hai ngày",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
-      "source": "Financial Times",
-      "category": "energy",
-      "published": "2026-12-30 16:39"
     }
   ]
 }

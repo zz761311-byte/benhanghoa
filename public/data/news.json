@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 05:01",
+  "updated_at": "2027-01-01 06:01",
   "items": [
     {
       "id": "1auy93m",
@@ -143,6 +143,17 @@
       "source": "American Oil & Gas Reporter",
       "category": "energy",
       "published": "2026-12-31 20:45"
+    },
+    {
+      "id": "1si7hee",
+      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "title_vi": "Giá đồng tăng mạnh nhất kể từ tháng 7 năm 2025 sau mức thuế 15% của Trump",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
+      "source": "CNBC",
+      "category": "metal",
+      "published": "2026-12-31 19:52"
     },
     {
       "id": "1su1802",
@@ -354,6 +365,17 @@
       "published": "2026-12-31 07:00"
     },
     {
+      "id": "gi3ryd",
+      "title": "Soybean futures slip on CONAB report; Wheat futures firm.",
+      "title_vi": "Giá đậu nành tương lai trượt trên báo cáo CONAB; Công ty tương lai lúa mì.",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWC1PYlEtZG5BWlFwREI4am15czRQTlQ5VnlOdm5LUUNqVkVraUdHVUFfOVJGVV9vRlNmQ1RITjVvcDN6cml3UDk3dnlpYU9OSm00UWFTRGpGclZuRVJsOUpSSFNBb2V2SzF1cHdBUFZJamhlNW9Sa0FkYWFJUU15Y0dYcEJ2WnpOOGhkVjIzNm9MX3RDSU9yV3I4UmF2U2RYMFlmTU1SQ3diLXNJVUVN?oc=5",
+      "source": "CME Group",
+      "category": "agri",
+      "published": "2026-12-31 05:26"
+    },
+    {
       "id": "11huhw3",
       "title": "The Billionaire Sugar Magnate Cheering Trump’s War on Cuba",
       "title_vi": "Tỷ phú đường cổ vũ cuộc chiến của Trump ở Cuba",
@@ -528,28 +550,6 @@
       "source": "Global Banking & Finance Review",
       "category": "macro",
       "published": "2026-12-30 19:46"
-    },
-    {
-      "id": "1xmztgd",
-      "title": "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz",
-      "title_vi": "Goldman hạ dự báo giá dầu về thỏa thuận mở lại eo biển Hormuz",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/06/goldman-lowers-oil-price-forecasts-on-deal-to-reopen-strait-of-hormuz/",
-      "source": "EnergyNow.com",
-      "category": "energy",
-      "published": "2026-12-30 19:02"
-    },
-    {
-      "id": "roq4vn",
-      "title": "Silver Price Forecast: XAG/USD turns upside down ahead of FOMC minutes",
-      "title_vi": "Dự báo giá bạc: XAG/USD đảo lộn trước phút FOMC",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.fxstreet.com/news/silver-price-forecast-xag-usd-turns-upside-down-ahead-of-fomc-minutes-202612301131",
-      "source": "FXStreet",
-      "category": "metal",
-      "published": "2026-12-30 18:31"
     }
   ]
 }

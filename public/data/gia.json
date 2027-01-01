@@ -1,5 +1,5 @@
 {
- "capNhat": "2027-01-01T00:00:44.322Z",
+ "capNhat": "2027-01-01T00:29:17.584Z",
  "nguon": "Yahoo Finance",
  "soMatHang": 18,
  "tyGia": {
@@ -494,7 +494,7 @@
    "doiMotTuan": -3.99,
    "doiMotThang": 4.11,
    "doiMotNam": -19.3,
-   "khoiLuong30Phien": 117926,
+   "khoiLuong30Phien": 109322,
    "tienTe": "USX",
    "tenHopDong": "Coffee May 27",
    "kyHan": "T5/27",
@@ -545,7 +545,7 @@
    "doiMotTuan": -2.86,
    "doiMotThang": -6.18,
    "doiMotNam": 13.26,
-   "khoiLuong30Phien": 1855876,
+   "khoiLuong30Phien": 1816047,
    "tienTe": "USX",
    "tenHopDong": "Sugar #11 Mar 27",
    "kyHan": "T3/27",
@@ -742,7 +742,7 @@
     "gia": 3577.6299,
     "lechSoVoiHopDong": 0.32,
     "nguon": "gold-api.com",
-    "capNhat": "2027-01-01T00:00:28Z"
+    "capNhat": "2027-01-01T00:28:58Z"
    }
   },
   "bac": {
@@ -799,7 +799,7 @@
     "gia": 42.2615,
     "lechSoVoiHopDong": 0.66,
     "nguon": "gold-api.com",
-    "capNhat": "2027-01-01T00:00:27Z"
+    "capNhat": "2027-01-01T00:28:57Z"
    }
   },
   "dong": {
@@ -907,7 +907,7 @@
     "gia": 1454.53,
     "lechSoVoiHopDong": -0.25,
     "nguon": "gold-api.com",
-    "capNhat": "2027-01-01T00:00:32Z"
+    "capNhat": "2027-01-01T00:29:01Z"
    }
   },
   "nhom": {

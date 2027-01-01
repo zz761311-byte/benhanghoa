@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-01 16:01",
+  "updated_at": "2027-01-01 16:55",
   "items": [
+    {
+      "id": "15uuqdi",
+      "title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News",
+      "title_vi": "Ukraine dùng hơn 1.000 máy bay không người lái tấn công Nga, tấn công kho dầu ở St. Petersburg - ABC News",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://abcnews.com/International/ukraine-targets-russia-1000-drones-striking-oil-terminal/story?id",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "category": "energy",
+      "published": "2027-01-01 15:08"
+    },
     {
       "id": "iysu5z",
       "title": "Libya’s Oil Revival Faces a Crisis of Confidence",
@@ -44,6 +55,17 @@
       "source": "Marketplace.org",
       "category": "metal",
       "published": "2027-01-01 04:39"
+    },
+    {
+      "id": "awefpj",
+      "title": "S&P stock index ends year on four-month losing streak for first time since 1941",
+      "title_vi": "Chỉ số chứng khoán S&P kết thúc năm với chuỗi giảm điểm kéo dài 4 tháng lần đầu tiên kể từ năm 1941",
+      "summary_vi": "Lợi tức trái phiếu kho bạc 10 năm quan trọng đã kết thúc ngày ở mức cao nhất trong bất kỳ phiên giao dịch cuối cùng nào trong năm kể từ năm 1999.",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-copper-rs-e6be4a.jpg",
+      "link": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
+      "source": "NBC News",
+      "category": "macro",
+      "published": "2027-01-01 04:36"
     },
     {
       "id": "16twnpe",
@@ -528,28 +550,6 @@
       "source": "Mining.com",
       "category": "metal",
       "published": "2026-12-30 20:54"
-    },
-    {
-      "id": "w6bu1h",
-      "title": "Weather, Fundamentals in Tug-of-War as Natural Gas Futures Seek Direction",
-      "title_vi": "Thời tiết, các nguyên tắc cơ bản trong cuộc giằng co khi tương lai khí đốt tự nhiên tìm hướng đi",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://naturalgasintel.com/news/weather-fundamentals-in-tug-of-war-as-natural-gas-futures-seek-direction/",
-      "source": "Natural Gas Intelligence",
-      "category": "energy",
-      "published": "2026-12-30 20:38"
-    },
-    {
-      "id": "m4zgz2",
-      "title": "Europe's Gas Prices Sink to Their Lowest Level Since August",
-      "title_vi": "Giá xăng ở châu Âu giảm xuống mức thấp nhất kể từ tháng 8",
-      "summary_vi": "Giá khí chuẩn của châu Âu chạm mức thấp nhất kể từ giữa tháng 8 do thời tiết ôn hòa và dòng LNG mạnh từ Mỹ làm giảm bớt lo ngại về nguồn cung, mặc dù lượng dự trữ vẫn ở mức thấp.",
-      "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_38m6ijabwh.jpg",
-      "link": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "category": "energy",
-      "published": "2026-12-30 20:30"
     }
   ]
 }

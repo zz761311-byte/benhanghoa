@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 13:01",
+  "updated_at": "2027-01-01 14:00",
   "items": [
     {
       "id": "iysu5z",
@@ -22,6 +22,17 @@
       "source": "OilPrice",
       "category": "macro",
       "published": "2027-01-01 05:00"
+    },
+    {
+      "id": "g9qrmd",
+      "title": "Trump administration announces 15% tariff on copper in 2027",
+      "title_vi": "Chính quyền Trump công bố mức thuế 15% đối với đồng vào năm 2027",
+      "summary_vi": "Thuế nhằm mục đích thúc đẩy sản xuất đồng trong nước, nhưng điều đó có thể mất nhiều năm.",
+      "image": "https://img.apmcdn.org/f7843e58f6b92e7c6b126637ba5675163b9a0c3e/widescreen/4417cb-20261231-copper-jumps-to-record-prices-2000.jpg",
+      "link": "https://www.marketplace.org/story/2026/12/31/how-new-copper-tariffs-might-affect-prices-in-2027",
+      "source": "Marketplace.org",
+      "category": "metal",
+      "published": "2027-01-01 04:39"
     },
     {
       "id": "16twnpe",
@@ -539,17 +550,6 @@
       "source": "Crude Oil Prices Today | OilPrice.com",
       "category": "energy",
       "published": "2026-12-30 20:30"
-    },
-    {
-      "id": "1rinddf",
-      "title": "2026 in Review: Coffee Science Challenges Conventional Wisdom",
-      "title_vi": "Đánh giá năm 2026: Những thách thức của khoa học cà phê Trí tuệ thông thường",
-      "summary_vi": "Trên nhiều lĩnh vực khoa học cà phê vào năm 2026, các nhà nghiên cứu đã nghiên cứu sâu hơn các câu hỏi xung quanh việc sản xuất, pha chế cà phê và sức khỏe con người, đồng thời thường thách thức lối suy nghĩ thông thường của ngành. Trong nghiên cứu nông nghiệp,...",
-      "image": "",
-      "link": "https://dailycoffeenews.com/2026/12/30/2026-in-review-coffee-science-challenges-conventional-wisdom/",
-      "source": "Daily Coffee News",
-      "category": "soft",
-      "published": "2026-12-30 20:24"
     }
   ]
 }

@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-01 16:55",
+  "updated_at": "2027-01-01 17:02",
   "items": [
+    {
+      "id": "1ybg0b5",
+      "title": "150 Refinery Hits, 3,550 km Deep: How Ukraine’s Strikes Drove Russian Oil Refining to a Historic Low",
+      "title_vi": "150 cuộc tấn công vào nhà máy lọc dầu, sâu 3.550 km: Các cuộc tấn công của Ukraine đã khiến hoạt động lọc dầu của Nga chạm mức thấp kỷ lục như thế nào",
+      "summary_vi": "Theo Serhii Misiura, Ukraine đang nhanh chóng mở rộng phạm vi và quy mô các cuộc tấn công sâu vào lãnh thổ Nga.",
+      "image": "https://static.kyivpost.com/storage/2027/01/01/9c408b2a63fc1b05ed30bf886533842b.jpg?w=1200&q=78&f=jpg&hash=vFYUwH7qEcclkxzFIJ6FqA",
+      "link": "https://www.kyivpost.com/post/94322",
+      "source": "Kyiv Post",
+      "category": "energy",
+      "published": "2027-01-01 15:12"
+    },
     {
       "id": "15uuqdi",
       "title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg - ABC News",
@@ -539,17 +550,6 @@
       "source": "U.S. Energy Information Administration (EIA) (.gov)",
       "category": "energy",
       "published": "2026-12-30 21:04"
-    },
-    {
-      "id": "1mvhy5g",
-      "title": "Aluminum price carves out fresh lows after Middle East smelter returns",
-      "title_vi": "Giá nhôm chạm mức thấp mới sau khi nhà máy luyện kim ở Trung Đông quay trở lại",
-      "summary_vi": "Nhiều nhà phân tích kỳ vọng sẽ có thặng dư trong năm tới do sản lượng tăng ở Indonesia và sự phục hồi sản xuất ở Trung Đông.",
-      "image": "https://www.mining.com/wp-content/uploads/2026/04/Al-Taweelah.jpg",
-      "link": "https://www.mining.com/web/aluminum-price-carves-out-fresh-lows-after-middle-east-smelter-returns/",
-      "source": "Mining.com",
-      "category": "metal",
-      "published": "2026-12-30 20:54"
     }
   ]
 }

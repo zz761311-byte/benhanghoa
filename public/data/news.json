@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 08:01",
+  "updated_at": "2027-01-01 09:01",
   "items": [
     {
       "id": "iysu5z",
@@ -33,6 +33,17 @@
       "source": "Farm Progress",
       "category": "agri",
       "published": "2027-01-01 04:14"
+    },
+    {
+      "id": "1qnauol",
+      "title": "Palladium Price January 4 2027",
+      "title_vi": "Giá Palladium ngày 4 tháng 1 năm 2027",
+      "summary_vi": "Hợp đồng tương lai palladium ngày 27 tháng 3 sẽ ra sao vào ngày 4 tháng 1 năm 2027? Được trả 1 USD cho mỗi hợp đồng khi dự đoán của bạn đúng hoặc 0 USD nếu dự đoán sai.",
+      "image": "https://robinhood.com/api/public/og/event?id=5dbcbef5-5a9e-43eb-9e53-e07b54410c75",
+      "link": "https://robinhood.com/us/en/prediction-markets/metals/events/palladium-price-january-4-2027-jan-04-2027/",
+      "source": "Robinhood",
+      "category": "metal",
+      "published": "2027-01-01 01:57"
     },
     {
       "id": "fee2tr",
@@ -539,17 +550,6 @@
       "source": "EnergyNow.com",
       "category": "macro",
       "published": "2026-12-30 20:17"
-    },
-    {
-      "id": "4d3d2h",
-      "title": "Alternative Routes for Middle East Oil and Gas Due to Hormuz Disruption",
-      "title_vi": "Các tuyến đường thay thế cho dầu khí Trung Đông do sự gián đoạn của Hormuz",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://energynow.com/2026/04/alternative-routes-for-middle-east-oil-and-gas-due-to-hormuz-disruption/",
-      "source": "EnergyNow.com",
-      "category": "energy",
-      "published": "2026-12-30 19:59"
     }
   ]
 }

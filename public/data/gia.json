@@ -1,5 +1,5 @@
 {
- "capNhat": "2027-01-01T08:12:44.363Z",
+ "capNhat": "2027-01-01T09:00:45.209Z",
  "nguon": "Yahoo Finance",
  "soMatHang": 18,
  "tyGia": {
@@ -19,7 +19,7 @@
    "Bông"
   ],
   "canhBao": [
-   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 326 giờ trước): Cacao"
+   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 327 giờ trước): Cacao"
   ]
  },
  "items": {
@@ -483,23 +483,23 @@
    ]
   },
   "ca-phe-arabica": {
-   "gia": 281.45,
+   "gia": 273.55,
    "dongCuaTruoc": 283.75,
-   "doi": -2.3,
-   "doiPhanTram": -0.81,
+   "doi": -10.2,
+   "doiPhanTram": -3.59,
    "caoTrongNgay": 284.85,
    "thapTrongNgay": 280.1,
    "cao52Tuan": 383.85,
    "thap52Tuan": 242.7,
-   "doiMotTuan": -3.99,
-   "doiMotThang": 4.11,
+   "doiMotTuan": -6.69,
+   "doiMotThang": 1.18,
    "doiMotNam": null,
    "khoiLuong30Phien": 116491,
    "tienTe": "USX",
    "tenHopDong": "Coffee May 27",
    "kyHan": "T5/27",
    "san": "ICE Futures",
-   "capNhat": "2026-12-31T18:29:55.000Z",
+   "capNhat": "2026-12-31T18:29:19.000Z",
    "duongGia": [
     280.95,
     282.05,
@@ -742,7 +742,7 @@
     "gia": 3577.6299,
     "lechSoVoiHopDong": 0.32,
     "nguon": "gold-api.com",
-    "capNhat": "2027-01-01T08:12:29Z"
+    "capNhat": "2027-01-01T09:00:29Z"
    }
   },
   "bac": {
@@ -799,7 +799,7 @@
     "gia": 42.2615,
     "lechSoVoiHopDong": 0.66,
     "nguon": "gold-api.com",
-    "capNhat": "2027-01-01T08:12:28Z"
+    "capNhat": "2027-01-01T09:00:28Z"
    }
   },
   "dong": {
@@ -907,7 +907,7 @@
     "gia": 1454.53,
     "lechSoVoiHopDong": -0.25,
     "nguon": "gold-api.com",
-    "capNhat": "2027-01-01T08:12:32Z"
+    "capNhat": "2027-01-01T09:00:32Z"
    }
   },
   "nhom": {

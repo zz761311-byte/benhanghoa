@@ -1,11 +1,11 @@
 {
- "capNhat": "2026-12-31T23:00:49.475Z",
+ "capNhat": "2027-01-01T00:00:44.322Z",
  "nguon": "Yahoo Finance",
  "soMatHang": 18,
  "tyGia": {
   "gia": 26005,
   "nguon": "Yahoo Finance (USD/VND)",
-  "capNhat": "2026-12-31T15:59:33.000Z"
+  "capNhat": "2026-12-31T23:18:56.000Z"
  },
  "sucKhoe": {
   "soCanLay": 18,
@@ -19,7 +19,7 @@
    "Bông"
   ],
   "canhBao": [
-   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 317 giờ trước): Cacao"
+   "1 mặt hàng đang hiện GIÁ CŨ quá 72 giờ (cũ nhất 318 giờ trước): Cacao"
   ]
  },
  "items": {
@@ -33,7 +33,7 @@
    "cao52Tuan": 119.48,
    "thap52Tuan": 55.76,
    "doiMotTuan": -0.36,
-   "doiMotThang": -6.68,
+   "doiMotThang": -7.3,
    "doiMotNam": 40.44,
    "khoiLuong30Phien": 5584936,
    "tienTe": "USD",
@@ -84,7 +84,7 @@
    "cao52Tuan": 126.1,
    "thap52Tuan": 59.45,
    "doiMotTuan": -0.59,
-   "doiMotThang": -4.78,
+   "doiMotThang": -5.32,
    "doiMotNam": 48.33,
    "khoiLuong30Phien": 611748,
    "tienTe": "USD",
@@ -135,7 +135,7 @@
    "cao52Tuan": 7.827,
    "thap52Tuan": 2.483,
    "doiMotTuan": -21.69,
-   "doiMotThang": -22.61,
+   "doiMotThang": -24.07,
    "doiMotNam": -26.83,
    "khoiLuong30Phien": 4862085,
    "tienTe": "USD",
@@ -186,7 +186,7 @@
    "cao52Tuan": 3.8232,
    "thap52Tuan": 1.6656,
    "doiMotTuan": 3.63,
-   "doiMotThang": -1.11,
+   "doiMotThang": -2.68,
    "doiMotNam": 46.93,
    "khoiLuong30Phien": 942930,
    "tienTe": "USD",
@@ -237,7 +237,7 @@
    "cao52Tuan": 544.5,
    "thap52Tuan": 398.5,
    "doiMotTuan": -0.9,
-   "doiMotThang": -0.95,
+   "doiMotThang": -1.61,
    "doiMotNam": 0.34,
    "khoiLuong30Phien": 3176023,
    "tienTe": "USX",
@@ -288,7 +288,7 @@
    "cao52Tuan": 1332.25,
    "thap52Tuan": 1022,
    "doiMotTuan": -0.8,
-   "doiMotThang": -0.18,
+   "doiMotThang": -0.35,
    "doiMotNam": 23.12,
    "khoiLuong30Phien": 3325587,
    "tienTe": "USX",
@@ -339,7 +339,7 @@
    "cao52Tuan": 377.6,
    "thap52Tuan": 286.4,
    "doiMotTuan": -0.29,
-   "doiMotThang": -6.88,
+   "doiMotThang": -6.45,
    "doiMotNam": 16.2,
    "khoiLuong30Phien": 969246,
    "tienTe": "USD",
@@ -390,7 +390,7 @@
    "cao52Tuan": 79.69,
    "thap52Tuan": 48.12,
    "doiMotTuan": 2.74,
-   "doiMotThang": 0.29,
+   "doiMotThang": -1.1,
    "doiMotNam": 23.94,
    "khoiLuong30Phien": 1011248,
    "tienTe": "USX",
@@ -492,9 +492,9 @@
    "cao52Tuan": 383.85,
    "thap52Tuan": 242.7,
    "doiMotTuan": -3.99,
-   "doiMotThang": 5.31,
+   "doiMotThang": 4.11,
    "doiMotNam": -19.3,
-   "khoiLuong30Phien": 117921,
+   "khoiLuong30Phien": 117926,
    "tienTe": "USX",
    "tenHopDong": "Coffee May 27",
    "kyHan": "T5/27",
@@ -543,7 +543,7 @@
    "cao52Tuan": 21.29,
    "thap52Tuan": 13.22,
    "doiMotTuan": -2.86,
-   "doiMotThang": -7.1,
+   "doiMotThang": -6.18,
    "doiMotNam": 13.26,
    "khoiLuong30Phien": 1855876,
    "tienTe": "USX",
@@ -698,7 +698,7 @@
    "cao52Tuan": 5586.2,
    "thap52Tuan": 3425.2,
    "doiMotTuan": -1.58,
-   "doiMotThang": -1.07,
+   "doiMotThang": -2.46,
    "doiMotNam": -17.33,
    "khoiLuong30Phien": 4364374,
    "tienTe": "USD",
@@ -742,7 +742,7 @@
     "gia": 3577.6299,
     "lechSoVoiHopDong": 0.32,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-31T23:00:28Z"
+    "capNhat": "2027-01-01T00:00:28Z"
    }
   },
   "bac": {
@@ -755,7 +755,7 @@
    "cao52Tuan": 121.3,
    "thap52Tuan": 40.052,
    "doiMotTuan": 0.27,
-   "doiMotThang": -0.6,
+   "doiMotThang": -3.84,
    "doiMotNam": -39.34,
    "khoiLuong30Phien": 64905,
    "tienTe": "USD",
@@ -799,7 +799,7 @@
     "gia": 42.2615,
     "lechSoVoiHopDong": 0.66,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-31T23:00:27Z"
+    "capNhat": "2027-01-01T00:00:27Z"
    }
   },
   "dong": {
@@ -812,7 +812,7 @@
    "cao52Tuan": 6.83,
    "thap52Tuan": 5.191,
    "doiMotTuan": 10.47,
-   "doiMotThang": 9.48,
+   "doiMotThang": 7.82,
    "doiMotNam": 7.03,
    "khoiLuong30Phien": 59047,
    "tienTe": "USD",
@@ -863,7 +863,7 @@
    "cao52Tuan": 2852.4,
    "thap52Tuan": 1241.4,
    "doiMotTuan": 5.22,
-   "doiMotThang": 12.06,
+   "doiMotThang": 9.71,
    "doiMotNam": -28.69,
    "khoiLuong30Phien": 13165,
    "tienTe": "USD",
@@ -907,7 +907,7 @@
     "gia": 1454.53,
     "lechSoVoiHopDong": -0.25,
     "nguon": "gold-api.com",
-    "capNhat": "2026-12-31T23:00:31Z"
+    "capNhat": "2027-01-01T00:00:32Z"
    }
   },
   "nhom": {
@@ -920,7 +920,7 @@
    "cao52Tuan": 4195,
    "thap52Tuan": 2567.25,
    "doiMotTuan": -6.86,
-   "doiMotThang": -10.79,
+   "doiMotThang": -11.27,
    "doiMotNam": -12.34,
    "khoiLuong30Phien": 14,
    "tienTe": "USD",

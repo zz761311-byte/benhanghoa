@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-03 01:01",
+  "updated_at": "2027-01-03 02:01",
   "items": [
+    {
+      "id": "xr1tma",
+      "title": "Iran’s Winter Energy Crisis Is Forcing Factories to Shut Down",
+      "title_vi": "Khủng hoảng năng lượng mùa đông ở Iran đang buộc các nhà máy phải đóng cửa",
+      "summary_vi": "Các đại diện lao động và ngành công nghiệp cho biết, việc cắt giảm điện và khí đốt ở Iran đang buộc các nhà sản xuất nhỏ phải đóng cửa và đẩy công nhân đến nhận trợ cấp thất nghiệp, khi cuộc khủng hoảng năng lượng vào mùa đông làm trầm trọng thêm căng thẳng đối với nền kinh tế vốn đã bị tàn phá bởi chiến tranh và lạm phát. Alireza Fathi, thành viên hội đồng quản trị",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-31_lozsxisdrw.jpg",
+      "link": "https://oilprice.com/Energy/Energy-General/Irans-Winter-Energy-Crisis-Is-Forcing-Factories-to-Shut-Down.html",
+      "source": "OilPrice",
+      "category": "macro",
+      "published": "2027-01-03 02:00"
+    },
     {
       "id": "oeu4r1",
       "title": "Europe Is Buying EVs While America Slams the Brakes",
@@ -66,6 +77,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2027-01-02 16:09"
+    },
+    {
+      "id": "1ln7cu3",
+      "title": "Why do Iran strikes raise US gas prices when the US makes its own oil? Oil has one world price",
+      "title_vi": "Tại sao các cuộc tấn công của Iran lại làm tăng giá xăng dầu của Mỹ khi Mỹ tự sản xuất dầu của mình? Dầu mỏ có một mức giá duy nhất trên toàn cầu",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.nacionale.com/en/articles/why-do-iran-strikes-raise-us-gas-prices-if-us-produces-its-own-oil",
+      "source": "Nacionale",
+      "category": "energy",
+      "published": "2027-01-02 12:43"
     },
     {
       "id": "5mpud7",
@@ -264,17 +286,6 @@
       "source": "Mining.com",
       "category": "metal",
       "published": "2027-01-01 07:52"
-    },
-    {
-      "id": "iysu5z",
-      "title": "Libya’s Oil Revival Faces a Crisis of Confidence",
-      "title_vi": "Sự hồi sinh dầu mỏ của Libya đối mặt với khủng hoảng niềm tin",
-      "summary_vi": "Với trữ lượng dầu thô đã được chứng minh lớn nhất châu Phi và các khu vực rộng lớn vẫn chưa được khám phá, Libya vẫn là một trong những biên giới hứa hẹn nhất của lục địa này về thăm dò dầu khí. Vòng cấp phép tháng 2 (ra mắt vào đầu năm 2025, lần đầu tiên sau 17 năm), đã thành công tốt đẹp. chục",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_xypzjn2brl.jpg",
-      "link": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
-      "source": "OilPrice",
-      "category": "energy",
-      "published": "2027-01-01 07:00"
     },
     {
       "id": "38rq7h",
@@ -539,17 +550,6 @@
       "source": "ThinkMarkets",
       "category": "metal",
       "published": "2026-12-31 20:42"
-    },
-    {
-      "id": "1t28ir6",
-      "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "title_vi": "Giá đồng tăng mạnh nhất kể từ tháng 7 năm 2025 sau mức thuế 15% của Trump",
-      "summary_vi": "Giá đồng kỳ hạn tăng sau khi Trump áp đặt mức thuế 15% của Mỹ đối với nhập khẩu đồng tinh chế từ ngày 1 tháng 1. Mức thuế này sẽ tăng lên 30% vào năm 2028.",
-      "image": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
-      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "source": "CNBC",
-      "category": "metal",
-      "published": "2026-12-31 19:52"
     }
   ]
 }

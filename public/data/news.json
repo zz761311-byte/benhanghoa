@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 11:01",
+  "updated_at": "2027-01-02 12:02",
   "items": [
     {
       "id": "5mpud7",
@@ -11,6 +11,17 @@
       "source": "Nacionale",
       "category": "energy",
       "published": "2027-01-02 09:42"
+    },
+    {
+      "id": "wpqjvo",
+      "title": "Oil prices set to rise on renewed Iran strikes, analysts say",
+      "title_vi": "Giá dầu chuẩn bị tăng do các cuộc tấn công mới nhằm vào Iran, các nhà phân tích cho biết",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.politico.com/news/2027/01/01/trump-iran-attacks-oil-prices-higher-01147270",
+      "source": "Politico",
+      "category": "energy",
+      "published": "2027-01-02 07:57"
     },
     {
       "id": "nru8dw",
@@ -539,17 +550,6 @@
       "source": "OilPrice",
       "category": "macro",
       "published": "2026-12-31 17:36"
-    },
-    {
-      "id": "qwiuhj",
-      "title": "Trump's 15% copper tariff sends prices soaring worldwide",
-      "title_vi": "Thuế đồng 15% của Trump khiến giá đồng tăng vọt trên toàn thế giới",
-      "summary_vi": "Washington sẽ áp thuế 15% đối với đồng tinh luyện nhập khẩu từ ngày 1 tháng 1 năm 2027, trong một động thái nhằm phục hồi sản xuất trong nước. Giá đồng kỳ hạn đã tăng tới 9% ở London và hơn 18% ở New York sau thông báo này.",
-      "image": "https://images.euronews.com/articles/stories/10/05/37/20/1200x675_cmsv2_d44a2b4a-6f36-5d1f-837a-0ffb7fcf541c-10053720.jpg",
-      "link": "https://www.euronews.com/2026/12/31/copper-prices-surge-worldwide-as-trump-imposes-15-import-tariff-raising-fears-of-supply-sh",
-      "source": "Euronews.com",
-      "category": "metal",
-      "published": "2026-12-31 17:30"
     }
   ]
 }

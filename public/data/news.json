@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 12:02",
+  "updated_at": "2027-01-02 13:01",
   "items": [
     {
       "id": "5mpud7",
@@ -253,6 +253,17 @@
       "source": "Farm Progress",
       "category": "agri",
       "published": "2027-01-01 04:14"
+    },
+    {
+      "id": "1fh8y7v",
+      "title": "Hoping to go to the Sugar Bowl to watch the Utes? It’ll cost you.",
+      "title_vi": "Muốn đến Sugar Bowl để xem Utes? Nó sẽ khiến bạn phải trả giá.",
+      "summary_vi": "Sẽ tốn bao nhiêu tiền để đến Sugar Bowl? Nó phụ thuộc vào phong cách du lịch ưa thích của bạn.",
+      "image": "https://www.sltrib.com/resizer/v2/Q7R5UGTY2FFLHGJCU5HBKIXGVI.JPG?auth=399d6467d1333b597beb54a35ef76c9f39bf2981a527fa207aee840b24adff2a&width=1200&height=630&quality=88&focal=1651,635",
+      "link": "https://www.sltrib.com/sports/utah-utes/2026/12/31/hoping-go-sugar-bowl-watch-utes/",
+      "source": "The Salt Lake Tribune",
+      "category": "soft",
+      "published": "2027-01-01 03:57"
     },
     {
       "id": "p6x5ri",
@@ -539,17 +550,6 @@
       "source": "Seeking Alpha",
       "category": "metal",
       "published": "2026-12-31 17:40"
-    },
-    {
-      "id": "lljjzb",
-      "title": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
-      "title_vi": "Các lệnh trừng phạt mới của châu Âu đối với Nga tiết lộ nỗi sợ hãi an ninh sâu sắc hơn",
-      "summary_vi": "Hai yếu tố then chốt hình thành quan điểm cốt lõi của sự lãnh đạo của tập thể an ninh 'Five Eyes' (Mỹ, Anh, Canada, Australia và New Zealand) và Liên minh châu Âu (EU) gồm 27 quốc gia thành viên liên quan đến Nga. Thứ nhất, phản ứng an ninh tập thể yếu kém trước hành động của Nga ở",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-31_jppdsvz0lb.jpg",
-      "link": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
-      "source": "OilPrice",
-      "category": "macro",
-      "published": "2026-12-31 17:36"
     }
   ]
 }

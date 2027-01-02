@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 10:32",
+  "updated_at": "2027-01-02 11:01",
   "items": [
     {
       "id": "5mpud7",
@@ -242,6 +242,17 @@
       "source": "Farm Progress",
       "category": "agri",
       "published": "2027-01-01 04:14"
+    },
+    {
+      "id": "p6x5ri",
+      "title": "Roundup: Copper tariffs / US population / Housing outlook",
+      "title_vi": "Tổng hợp: Thuế đồng / Dân số Hoa Kỳ / Triển vọng nhà ở",
+      "summary_vi": "Siết chặt kim loại: Chính quyền Trump sẽ áp dụng mức thuế 15% đối với hàng nhập khẩu đồng tinh chế bắt đầu từ thứ Sáu, tăng lên 30% vào tháng 1 năm 2028, trong nỗ lực tăng cường sản xuất trong nước và giải quyết các mối lo ngại về an ninh quốc gia. Thuế quan có thể làm tăng chi phí xây nhà, cơ sở hạ tầng điện, thiết bị và A",
+      "image": "https://s49408.pcdn.co/wp-content/uploads/2026/12/iStock-2160266748-scaled.jpg",
+      "link": "https://www.businessreport.com/roundup-copper-tariffs-us-population-housing-outlook/",
+      "source": "Baton Rouge Business Report",
+      "category": "metal",
+      "published": "2027-01-01 03:24"
     },
     {
       "id": "rdwqk7",
@@ -539,17 +550,6 @@
       "source": "Euronews.com",
       "category": "metal",
       "published": "2026-12-31 17:30"
-    },
-    {
-      "id": "1yqy0cd",
-      "title": "Copper prices are surging. Here are the winners and losers in Trump’s latest tariff action.",
-      "title_vi": "Giá đồng đang tăng cao. Dưới đây là người thắng và người thua trong hành động thuế quan mới nhất của Trump.",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMnlMVE1ZQTRXbWlmYldZeG9iR1JJZDZLNVlib1lpdmVxcnlwdmlWb1JSUUFPaGQ3bmNNcVo1V0o4ZExrWHo2aEZRZk5rWVl2ZnNZdUtJQTF5XzdVVUUtQjdJRXMyVms3aFNMUkdISWNhZ2J0VER0YUQyd3J2RXgwcnoxdFNGbmdzcS03aTloVnQwbjQ4Y3NuNTZKcEk3WGZWM243UUdfbF9UYllOQXZjRmZqT1lGQUJXQmZURXJtczNwVnoxRWptTXozLV9uUQ?oc=5",
-      "source": "MarketWatch",
-      "category": "metal",
-      "published": "2026-12-31 16:59"
     }
   ]
 }

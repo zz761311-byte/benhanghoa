@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-03 02:01",
+  "updated_at": "2027-01-03 03:01",
   "items": [
+    {
+      "id": "1xuax26",
+      "title": "Oil Prices Expected to Jump When Trading Resumes After Latest Iran Strikes",
+      "title_vi": "Giá dầu dự kiến ​​​​sẽ tăng khi giao dịch tiếp tục sau cuộc đình công mới nhất của Iran",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.nytimes.com/2027/01/02/business/oil-prices-iran-war-hormuz.html",
+      "source": "The New York Times",
+      "category": "energy",
+      "published": "2027-01-03 02:04"
+    },
     {
       "id": "xr1tma",
       "title": "Iran’s Winter Energy Crisis Is Forcing Factories to Shut Down",
@@ -11,6 +22,17 @@
       "source": "OilPrice",
       "category": "macro",
       "published": "2027-01-03 02:00"
+    },
+    {
+      "id": "1cipcuv",
+      "title": "Oil prices set to surge after U.S. and Israel strike Iran, bringing end to falling prices",
+      "title_vi": "Giá dầu tăng vọt sau khi Mỹ và Israel tấn công Iran, chấm dứt tình trạng giá giảm",
+      "summary_vi": "Một nhà phân tích trong ngành cho biết: “Điều lo lắng đối với thị trường dầu mỏ là Iran sẽ trả đũa bằng cách tấn công cơ sở hạ tầng năng lượng ở các nước láng giềng”.",
+      "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261210-strait-of-hormuz-ew-436p-2eed01.jpg",
+      "link": "https://www.nbcnews.com/business/energy/oil-prices-set-surge-us-israel-strike-iran-rcna617440",
+      "source": "NBC News",
+      "category": "energy",
+      "published": "2027-01-02 23:10"
     },
     {
       "id": "oeu4r1",
@@ -33,17 +55,6 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2027-01-02 20:57"
-    },
-    {
-      "id": "1e715tj",
-      "title": "Oil price seen surging towards $100 after US attacks on Iran",
-      "title_vi": "Giá dầu tăng vọt lên 100 USD sau khi Mỹ tấn công Iran",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/",
-      "source": "Reuters",
-      "category": "energy",
-      "published": "2027-01-02 19:22"
     },
     {
       "id": "q0jnrz",
@@ -275,6 +286,17 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "category": "energy",
       "published": "2027-01-01 15:08"
+    },
+    {
+      "id": "1g3m0to",
+      "title": "Natural Gas Price Forecast: Oversold Extreme Sets Up Potential Bounce",
+      "title_vi": "Dự báo giá khí đốt tự nhiên: Bán quá mức tạo ra tiềm năng phục hồi",
+      "summary_vi": "Khí đốt tự nhiên đạt mức thấp mới là 2,60 USD gần mức hỗ trợ tháng 8 trong bối cảnh chỉ số RSI bị bán quá mức nhiều nhất trong nhiều năm, khiến người bán nắm quyền kiểm soát trong khi các mức kháng cự chính xác định bất kỳ sự phục hồi nào.",
+      "image": "https://responsive.fxempire.com/v7/_fxempire_/2026/12/natural-gas-market-illustration-01-xtlikbju.jpg?width=1201",
+      "link": "https://www.fxempire.com/forecasts/article/natural-gas-price-forecast-oversold-extreme-sets-up-potential-bounce-1657208",
+      "source": "FXEmpire",
+      "category": "energy",
+      "published": "2027-01-01 13:00"
     },
     {
       "id": "1ovfb7a",
@@ -528,28 +550,6 @@
       "source": "World Grain",
       "category": "agri",
       "published": "2026-12-31 20:50"
-    },
-    {
-      "id": "1eagb26",
-      "title": "Continued Growth Forecast For Both Supply, Demand This Winter Heating Season | Cover Story | Magazine",
-      "title_vi": "Dự Báo Tiếp Tục Tăng Trưởng Cho Cả Cung, Cầu Trong Mùa Sưởi Ấm Mùa Đông Này | Truyện Bìa | Tạp chí",
-      "summary_vi": "WASHINGTON — Trong khi nguồn cung bổ sung mạnh mẽ, xuất khẩu khí đốt tự nhiên hóa lỏng ngày càng tăng và nhu cầu của ngành điện ngày càng tăng khiến các nhà sản xuất Hoa Kỳ tiếp tục tăng trưởng thị trường, lượng hàng tồn kho dồi dào và sản lượng sản xuất kỷ lục dự kiến ​​sẽ làm giảm xu hướng giá theo mùa, theo Natural Gas Supp",
-      "image": "https://www.aogr.com/uploads/general/img-1226-cs-social.png",
-      "link": "https://www.aogr.com/magazine/cover-story/continued-growth-forecast-for-both-supply-demand-this-winter-heating-season",
-      "source": "American Oil & Gas Reporter",
-      "category": "energy",
-      "published": "2026-12-31 20:45"
-    },
-    {
-      "id": "1ojcsa7",
-      "title": "Platinum (XPT/USD) CFD Trading",
-      "title_vi": "Giao dịch CFD Bạch kim (XPT/USD)",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://www.thinkmarkets.com/eu/instruments/commodities/platinum/",
-      "source": "ThinkMarkets",
-      "category": "metal",
-      "published": "2026-12-31 20:42"
     }
   ]
 }

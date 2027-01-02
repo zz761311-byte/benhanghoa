@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 23:01",
+  "updated_at": "2027-01-03 00:00",
   "items": [
     {
       "id": "oeu4r1",
@@ -530,6 +530,17 @@
       "published": "2026-12-31 20:45"
     },
     {
+      "id": "1ojcsa7",
+      "title": "Platinum (XPT/USD) CFD Trading",
+      "title_vi": "Giao dịch CFD Bạch kim (XPT/USD)",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.thinkmarkets.com/eu/instruments/commodities/platinum/",
+      "source": "ThinkMarkets",
+      "category": "metal",
+      "published": "2026-12-31 20:42"
+    },
+    {
       "id": "1t28ir6",
       "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
       "title_vi": "Giá đồng tăng mạnh nhất kể từ tháng 7 năm 2025 sau mức thuế 15% của Trump",
@@ -539,17 +550,6 @@
       "source": "CNBC",
       "category": "metal",
       "published": "2026-12-31 19:52"
-    },
-    {
-      "id": "1su1802",
-      "title": "Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981",
-      "title_vi": "Vàng kết thúc năm 2026 giảm 17%, bạc khiến giá giảm tồi tệ nhất kể từ năm 1981",
-      "summary_vi": "Vàng kết thúc năm 2026 với mức giảm giá tồi tệ nhất kể từ vụ sụp đổ năm 2013 trong khi giá bạc mất 40%, tệ nhất trong 4 thập kỷ trong dịp Tết này",
-      "image": "https://www.bullionvault.com/gold-news/sites/default/files/inline-images/2026-12-31-gold-silver-annual-price-change.png",
-      "link": "https://www.bullionvault.com/gold-news/gold-price-news/gold-silver-price-2026-123120261",
-      "source": "BullionVault",
-      "category": "metal",
-      "published": "2026-12-31 19:38"
     }
   ]
 }

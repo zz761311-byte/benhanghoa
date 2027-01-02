@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-02 22:01",
+  "updated_at": "2027-01-02 23:01",
   "items": [
+    {
+      "id": "oeu4r1",
+      "title": "Europe Is Buying EVs While America Slams the Brakes",
+      "title_vi": "Châu Âu đang mua xe điện trong khi Mỹ phanh gấp",
+      "summary_vi": "Khi giá năng lượng tiếp tục tăng, sự quan tâm của người tiêu dùng đối với xe điện (EV) cũng ngày càng tăng. Ở một số nơi trên thế giới, mức tiêu thụ đã tăng lên kể từ khi chiến tranh ở Iran bùng nổ và sự gián đoạn sau đó đối với chuỗi cung ứng năng lượng đã đẩy giá nhiên liệu tăng cao. thế nào",
+      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_vyt1h7r4cg.jpg",
+      "link": "https://oilprice.com/Energy/Energy-General/Europe-Is-Buying-EVs-While-America-Slams-the-Brakes.html",
+      "source": "OilPrice",
+      "category": "energy",
+      "published": "2027-01-02 23:00"
+    },
     {
       "id": "p8e8ei",
       "title": "Iran War Triggers Widespread Disruptions Across Gulf Energy Ports",
@@ -33,6 +44,17 @@
       "source": "OilPrice",
       "category": "energy",
       "published": "2027-01-02 16:42"
+    },
+    {
+      "id": "d7v04c",
+      "title": "2026 rewired the Middle East’s oil future. What's next? - Al-Monitor",
+      "title_vi": "Năm 2026 đã định hình lại tương lai dầu mỏ của Trung Đông. Tiếp theo là gì? - Màn hình Al",
+      "summary_vi": "Xung đột Mỹ-Iran đã gây ra sự gián đoạn lịch sử trên thị trường năng lượng, buộc các nhà sản xuất lớn nhất Trung Đông phải suy nghĩ lại về cách họ đưa dầu ra thị trường.",
+      "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/GettyImages-2273981240.jpg?h=130af06a&itok=-lOvSoB2",
+      "link": "https://www.al-monitor.com/originals/2026/12/2026-rewired-middle-easts-oil-future-whats-next",
+      "source": "Al-Monitor",
+      "category": "energy",
+      "published": "2027-01-02 16:20"
     },
     {
       "id": "1jjd5rx",
@@ -275,17 +297,6 @@
       "source": "Kitco",
       "category": "metal",
       "published": "2027-01-01 05:02"
-    },
-    {
-      "id": "1auy93m",
-      "title": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
-      "title_vi": "Đề xuất thuế quan 50% của Trump đe dọa ngành công nghiệp ô tô Bắc Mỹ",
-      "summary_vi": "Theo CBC, các nhà lãnh đạo ngành ô tô của Mỹ đang cùng với các đối tác Canada cảnh báo rằng đề xuất tăng thuế của Tổng thống Donald Trump có thể làm gián đoạn nghiêm trọng hoạt động sản xuất ở cả hai bên biên giới. Trump đe dọa vào tháng 8 sẽ tăng gấp đôi thuế nhập khẩu đối với Canada",
-      "image": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-12-30_8yqxld9bfs.jpg",
-      "link": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
-      "source": "OilPrice",
-      "category": "macro",
-      "published": "2027-01-01 05:00"
     },
     {
       "id": "g9qrmd",
@@ -539,17 +550,6 @@
       "source": "BullionVault",
       "category": "metal",
       "published": "2026-12-31 19:38"
-    },
-    {
-      "id": "bbedel",
-      "title": "Three copper stocks earn bullish Quant ratings as metal futures surge on tariff outlook (CPER)",
-      "title_vi": "Cổ phiếu của ba công ty đồng được xếp hạng tăng giá theo đánh giá định lượng khi hợp đồng tương lai kim loại tăng vọt do triển vọng thuế quan (CPER)",
-      "summary_vi": "",
-      "image": "",
-      "link": "https://seekingalpha.com/news/4687805-three-copper-stocks-earn-bullish-quant-ratings-as-metal-futures-surge-on-tariff-outlook",
-      "source": "Seeking Alpha",
-      "category": "metal",
-      "published": "2026-12-31 19:20"
     }
   ]
 }

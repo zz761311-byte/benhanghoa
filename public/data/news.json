@@ -1,6 +1,17 @@
 {
-  "updated_at": "2027-01-02 10:01",
+  "updated_at": "2027-01-02 10:32",
   "items": [
+    {
+      "id": "5mpud7",
+      "title": "Will gas prices go up after the new Iran strikes? Oil jumped 7% before they began, and markets reopen Sunday",
+      "title_vi": "Liệu giá xăng có tăng sau cuộc đình công mới của Iran? Dầu đã tăng 7% trước khi bắt đầu và thị trường mở cửa trở lại vào Chủ nhật",
+      "summary_vi": "",
+      "image": "",
+      "link": "https://www.nacionale.com/en/articles/will-gas-prices-go-up-after-new-iran-strikes-january-2027-oil-90-markets-reopen-sunday",
+      "source": "Nacionale",
+      "category": "energy",
+      "published": "2027-01-02 09:42"
+    },
     {
       "id": "nru8dw",
       "title": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
@@ -539,17 +550,6 @@
       "source": "MarketWatch",
       "category": "metal",
       "published": "2026-12-31 16:59"
-    },
-    {
-      "id": "1tq31bd",
-      "title": "Technical Analysis of Son La Sugar JSC (HOSE:SLS)",
-      "title_vi": "Phân tích kỹ thuật CTCP Đường Sơn La (HOSE:SLS)",
-      "summary_vi": "Những công cụ phân tích kỹ thuật nào có thể được sử dụng để phân tích CTCP Đường Sơn La? Kiểm tra các chỉ báo dao động, đường trung bình động và các chỉ báo kỹ thuật khác trên TradingView.",
-      "image": "https://s3-symbol-logo.tradingview.com/son-la-sugar-jsc--600.png",
-      "link": "https://www.tradingview.com/symbols/HOSE-SLS/technicals/",
-      "source": "TradingView",
-      "category": "soft",
-      "published": "2026-12-31 14:40"
     }
   ]
 }
